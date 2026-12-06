@@ -1,0 +1,40 @@
+# Terminología
+- Términos: Son los números o letras que componen a un elemento.
+- Elemento: Son el conjunto de dos o mas variables o números de una operación.
+- Monomios: Son una operación con un *elemento*: 2x.
+	- Binomio: Son operaciones con *dos* elementos: 2x + 3m.
+	- Trinomio: Lo mismo que las otras dos, pero tienen son tres elementos: 2x + 3m + 4e.
+	- Polinomios: Son operaciones con mas de 4 elementos: 2x + 3m + 4e + 5l + 6k.....
+	- Aclaro que se diferencian por sumas y restas.
+- Coeficiente: Es el numero que acompaña a la variable.
+- Variable: Representados con letras, son términos que pueden cambiar de valor, suelen ser el termino que buscamos despejar.
+- Exponente: Es el numero que indica por cuantas veces vamos a multiplicar ese número por si mismo.
+![[Pasted image 20260919174436.png|198]]
+
+# Reglas de algebra
+## Suma y resta
+Solo puedes sumar o restar los elementos que tengan las mismas variables y exponentes.
+## Multiplicación Y división
+Puedes combinar los elementos a pesar de que tengan diferentes variables o exponentes, en caso de multiplicar, sumas los exponentes y multiplicas los coeficientes. 
+Para la división restas los exponentes de la misma variable y divides o simplificas los coeficientes.
+## El uno siempre esta ahi
+Como dice el titulo, los términos y elementos suelen estar acompañados por el numero 1: $x$ = $1x$ $\mid$ $m + n + c$ = $1m + 1n + 1c$
+
+# Regla de los exponentes
+Los vemos como un numero que esta en la parte superior derecha de un elemento (como en la imagen), los exponentes indican cuantas veces vamos a multiplicar ese elemento por si mismo:
+$3^2$ = 3 $\cdot$ 3 = 9
+$m^3$ = m $\cdot$ m $\cdot$ m 
+## Reglas
+1. Si tienes un numero que no tiene exponente, significa que esta elevado a la 1: $m$ = $m^1$ 
+   No se suele poner por comodidad o pereza, pero sigue estando ahí.
+2. Si tenes una multiplicación con mismas variables, mantienes la variable y sumas sus exponentes:
+	   $m^a$ $\cdot$ $m^b$ = $m^{a+b}$ $\rightarrow$ m $\cdot$ $m^2$ = $m^3$  
+3. Si estas *dividiendo* los elementos, mantienes la variable y restas sus exponentes: $\frac {m^a}{m^b}$ = $m^{a-b}$
+	Aclaro que si el denominador es negativo, al momento de usar la regla, lo multiplicas por el - que acompaña b, ya que el exponente de la variable negativa toma el valor de b dentro de la formula.
+4. Paréntesis con potencia: Lo que haces es multiplicar los exponentes que estén *dentro* del paréntesis con el exponente del paréntesis:
+   $(x^a)^b$ = $x^{ab}$
+	Si tenes una suma o resta dentro del paréntesis, no repartes el exponente, primero resuelves la suma o resta, después con su resultado, siempre y cuando no quede con suma o resta, multiplicas los exponentes.
+
+
+
+

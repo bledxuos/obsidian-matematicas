@@ -80,6 +80,6 @@ La ecuación tiene valores absolutos en ambos lados de la igualdad, permite quit
    - $x =\frac{-4}{6}$
    - $x=\frac{-2}{3}$
 1. Caso (-B): 
-   - $\left|x+7\right| = -(3-5x)$
+   - $x+7 = -(3-5x)$
 1. 
 

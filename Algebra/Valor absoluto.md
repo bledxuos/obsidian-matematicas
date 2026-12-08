@@ -27,7 +27,7 @@ Si tu llegas a tener un caso donde "B" es igual a 0, lo único que tienes que ha
 $\left|3+6x\right|-9 = 0$
 Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
 - Respuesta: $x= \{1;-2\}$
-1. Caso (a):
+1. Caso (B):
    - $\left|3+6x\right|-9 = 0$
    - $3+6x = 9$
    - $6x = 9-3$

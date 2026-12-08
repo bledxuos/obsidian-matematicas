@@ -7,7 +7,7 @@ Si tomamos como ejemplo a: $\left|3+4x\right| = 4$ vamos a terminar con dos resu
 	- $4x = 4-3$
 	- $x = \frac {1}{4}$
 
-2. Caso 2 (-a):
+2. Caso 2 (-B):
 	- $\left|3+4x\right| = -4$
 	- $4x = -4-3$
 	- $4x = -7$

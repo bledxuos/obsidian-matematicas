@@ -20,4 +20,4 @@ Ahora, si el valor de **a termina siendo negativo desde el inicio**, no tendrá 
 
 # a = 0
 Si tu llegas a tener un caso donde a es igual a 0, lo unico que tienes que hacer es mover los digitos de un lado a otro, así despues podras aplicar la formula inicial ($|w| = a$  v  $|w| = -a$) y resolver adecuadamente:
-$\left|3+4x\right| = 4$
+$\left|3+4x\right| = \left|3+4x\right|$

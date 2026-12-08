@@ -84,5 +84,5 @@ La ecuación tiene valores absolutos en ambos lados de la igualdad, permite quit
    - $x+7 = -3+5x$
    - $x-5x = -3-7$
    - $-4x = -10$
-   - $x=\frac$
+   - $x=\frac{$
 

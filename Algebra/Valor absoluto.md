@@ -21,4 +21,4 @@ Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a
 Ahora, si el valor de **a termina siendo negativo desde el inicio**, no tendrá solución o su conjunto será vacío.
 
 # Polifactores
-Si tu llegas a tener un caso donde a es igual a 0, lo unico que tienes que hacer es mover los digitos de un lado a otro, así desp
+Si tu llegas a tener un caso donde a es igual a 0, lo unico que tienes que hacer es mover los digitos de un lado a otro, así despues podras aplic

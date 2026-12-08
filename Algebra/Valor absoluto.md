@@ -20,4 +20,4 @@ Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a
 # Conjunto vacio
 Ahora, si el valor de **a termina siendo negativo desde el inicio**, no tendrá solución o su conjunto será vacío.
 
-# polifactores
+# Polifactores

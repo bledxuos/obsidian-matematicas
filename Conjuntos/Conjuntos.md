@@ -69,7 +69,7 @@ Cuando tenemos un conjunto "A" que forma parte de un conjunto "B" se usa el sím
 Por ejemplo: Séase A todos los números primos: A =  \{2, 3, 5, 7...\} y B todos los números naturales B = \{x/x es un numero natural $\mathbb {N}$\}  
 ![[Pasted image 20260823212339.png|395]]
 Viendo esto entonces, podemos decir que 
-$A \subset B  \mid B \nsubset A $$
+$A \subset B  \mid B \nsubset A$
 Es decir, A es subconjunto de B, pero B no es subconjunto de A, ya que para ser subconjunto de A, tiene que ser un número primo.
 ##### Propiedades
 Si A, B y C son conjuntos: 

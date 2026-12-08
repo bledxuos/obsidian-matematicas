@@ -75,7 +75,7 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
 Para ambos casos es casi lo mismo, sin embargo, para lo que es suma, hay una desigualdad que también se conoce como desigualdad triangular:
 $\left|x+y\right| ≤ |x|+|y|$
 1. Ejemplo: $\left|4+2\right| ≤ |4|+|2|$
-   -  $\left|x+y\right| ≤ |x|+|y|$
+   -  $\left|6\right| ≤ |x|+|y|$
 1. 
 ### |A| = |B|
 Cuando se tiene la situación donde:

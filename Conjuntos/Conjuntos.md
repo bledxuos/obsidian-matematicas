@@ -25,7 +25,7 @@ Gráficamente los conjuntos se representan  por medio de figuras y sus elementos
 Si un conjunto tiene elementos, gráficamente se ponen dentro del área de la figura, pueden ser puntos, la misma figura o lo que sea, tampoco afecta el orden o el lugar donde se pongan, depende de como los quieras organizar:
 Séase C mi cuerpo, N lo que ella tiene, co mi corazon, p mis pulmones, c mi cerebro, d mi diafragma:
 $C = \{p, c, d\} \mid  N= \{co\} $
-$\therefore$ $co \notin C \mid co \in N $$  Gráficamente se vería así:
+$\therefore$ $co \notin C \mid co \in N$  Gráficamente se vería así:
 ![[Pasted image 20260820230922.png|542]]
 
 ### Determinación de conjuntos

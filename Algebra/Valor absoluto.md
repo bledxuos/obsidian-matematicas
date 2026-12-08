@@ -16,7 +16,7 @@ Si tomamos como ejemplo a: $\left|3+4x\right| = 4$ vamos a terminar con dos resu
 Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a $\frac {1}{4}$ o $\frac {-7}{4}$.
 
 # Propiedades
-## Valores de a
+## Valores de B
 Según el valor que tengas de a, tendrás 3 posibles casos como solución:
 - Si a es **positivo**  ($a>0$), tiene dos soluciones ($|w| = a$  v  $|w| = -a$).
 - Si es **cero** ($a=0$), tiene una solución.

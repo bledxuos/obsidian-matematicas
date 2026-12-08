@@ -17,7 +17,7 @@ $$ 4x = -7 $$
 $$ x = \frac {-7}{4}$$
 Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a $\frac {1}{4}$ o $\frac {-7}{4}$.
 
-# Conjunto vacio
+# Conjunto vacío
 Ahora, si el valor de **a termina siendo negativo desde el inicio**, no tendrá solución o su conjunto será vacío.
 
 # Polifactores

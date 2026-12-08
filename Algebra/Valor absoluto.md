@@ -67,4 +67,4 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
       - $6x-3x =-12+4$
       - $3x=-8$
       - $x=\frac {-8}{3}$
-  - Como vemos, el conjunto solución de x para este ejercicio es: $x=\{\frac {16}{9};\frac {-8}{3}\}$, donde ambas solucio
+  - Como vemos, el conjunto solución de x para este ejercicio es: $x=\{\frac {16}{9};\frac {-8}{3}\}$, donde ambas soluciones cumplen l

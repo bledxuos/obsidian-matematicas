@@ -83,7 +83,7 @@ Entonces:
 $x|$ 
 #### Union
 Si vamos a unir dos conjuntos, se usa la letra $\cup$, tal que así:
-Sea A y B dos conjuntos
+1. Sea A y B dos conjuntos
 - A = {1, 2, 3, 4}
 - B = {0, 5, 6, 7}
 La unión se define así:

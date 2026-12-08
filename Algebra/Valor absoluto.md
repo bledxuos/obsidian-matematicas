@@ -5,7 +5,7 @@ Caso 1 (a):
 1. $\left|3+4x\right| = 4$
 2. $3+4x = 4$
 3. $4x = 4-3$
-$x = \frac {1}{4}$
+4. $x = \frac {1}{4}$
 Caso 2 (-a):
 $$
 \left|3+4x\right| = -4

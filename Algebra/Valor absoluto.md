@@ -36,4 +36,4 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
    - $6x= -9-3$
    - $6x= -12$
    - $x= \frac{-12}{6}$
-   - 
+   - $x= -2$

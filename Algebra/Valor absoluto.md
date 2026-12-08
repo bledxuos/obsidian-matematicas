@@ -59,4 +59,4 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
       - $6x-4 =12-3x$
       - $6x+3x =12+4$
       - $9x=16$
-      - $x=\frac {16} $
+      - $x=\frac {16}{9} $

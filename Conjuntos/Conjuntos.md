@@ -99,7 +99,7 @@ A $\cup$ $\varnothing$ = A
 Si tenemos dos conjuntos: A = {0, 2, 4, 6} y B = {1, 2, 3, 4}, al momento de intersecarlos, solamente se hará con sus elementos en común, tal que así: $A \cap B = \{x \mid x \in A \land x \in B \}$
 La intersección del conjunto A y B seria así:
 ![[Pasted image 20260823221149.png]]
-$$ A \cap B = \{2, 4\}$
+$A \cap B = \{2, 4\}$
 Como tal, se intersecaron los dos elementos en común del conjunto A y B, que son 2 y 4, ya que ambos conjuntos comparten esos dos elementos.
 
 ---

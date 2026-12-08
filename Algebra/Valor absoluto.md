@@ -21,4 +21,4 @@ Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a
 Ahora, si el valor de **a termina siendo negativo desde el inicio**, no tendrá solución o su conjunto será vacío.
 
 # Polifactores
-Si tu llegas a tener un caso donde hay valores 
+Si tu llegas a tener un caso donde a es igual a 0, lo unico que tin

@@ -41,4 +41,4 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
    - $x= \frac{-12}{6}$
    - $x= -2$
 # Valor absoluto en ambos lados de la ecuación
-En el caso de que en una ecua
+En el caso de que en una ecuación teng

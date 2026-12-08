@@ -30,7 +30,7 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
    - $6x = 6$
    - $x = \frac {6}{6}$
    - $x = 1$
-1. Caso (-a)
+2. Caso (-a)
    - $\left|3+6x\right|-9 = 0$
    - $3+6x = -9$
    - $6x= -9-3$

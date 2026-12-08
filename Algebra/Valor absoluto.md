@@ -18,7 +18,7 @@ Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a
 # Conjunto vacío
 Ahora, si el valor de **a termina siendo negativo desde el inicio**, no tendrá solución o su conjunto será vacío.
 Esto sucede ya que el valor que tome $a$ debe ser mayor o igual a 0: $a\geq 0$, dependiendo del valor sucederán 3 casos distintos:
-- Si a es **positivo** ($a\geq 0$): Tiene dos soluciones.
+- Si a es **positivo**  ($a\geq 0$): Tiene dos soluciones.
 - Si es **cero** (): Tiene una solución.
 - Si es **negativo**: No tiene solución.
 

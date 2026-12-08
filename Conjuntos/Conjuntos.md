@@ -48,7 +48,8 @@ De igual forma, el lenguaje que se usa es el lenguaje proposicional:
 - $\land$ = Conjunción
 - $\leftrightarrow$ = Bicondicional
 
- Lenguaje de los conjuntos:	 -$\in$ = Es conjunto de
+ Lenguaje de los conjuntos:
+ -$\in$ = Es conjunto de
 	 - $\notin$ = No es conjunto de 
 	 - $\subset$ = Subconjunto de
 	 - $\nsubseteq$ =No es subconjunto de

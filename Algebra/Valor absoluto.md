@@ -1,5 +1,5 @@
 Lo que hace es transformar todas los dígitos a positivos o desprecia su signo y los deja positivos:
-$|A| = B$  v  $|w| = -a$.
+$|A| = B$  v  $|A| = -B$.
 Si tomamos como ejemplo a: $\left|3+4x\right| = 4$ vamos a terminar con dos resultados:
 1. Caso 1 (a):
 	- $\left|3+4x\right| = 4$

@@ -121,7 +121,7 @@ Denotado por el símbolo $\mathbb {I}$, son todos los números con *decimales in
 	Agregando que toda *raíz prima* será irracional: $\sqrt {3}$, $\sqrt {5}$, $\sqrt {7}$... 
 		
 ## Números reales
-Son *todos los conjuntos de números* ya mencionados antes, *exceptuando a los imaginarios*. Incluyendo entonces: $$ \mathbb {R} = \{\mathbb {N}, \mathbb {Z}, \mathbb {Q}, \mathbb {I}\}$$
+Son *todos los conjuntos de números* ya mencionados antes, *exceptuando a los imaginarios*. Incluyendo entonces: $ \mathbb {R} = \{\mathbb {N}, \mathbb {Z}, \mathbb {Q}, \mathbb {I}\}$
 En conclusión: $\mathbb {N}$ $\subset$ $\mathbb {Z}$ $\subset$ $\mathbb {Q}$ $\subset$ $\mathbb {I}$ $\subset$ $\mathbb {R}$   
 ## Números imaginarios
 También conocidos como números complejos, son aquellos números que se originan a partir de operaciones fregadas de hacer, como una raíz negativa: $\sqrt{-4}$ = $2i$    

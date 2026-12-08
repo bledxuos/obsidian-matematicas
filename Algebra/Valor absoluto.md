@@ -46,4 +46,4 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
 - Ejemplo: $\left|6x-4\right| =\left|12-3x \right|$
   1. Con restricción:
     - $\left|\frac{6x-4}{12-3x }\right| =\frac {\left|12-3x \right|}{\left|12-3x \right|}$
-    - $\frac{\left|6x-4\right|}{\left|12-3x\right|} =1$ 
+    - $\left|\frac{6x-4}{12-3x }\right| =1$ 

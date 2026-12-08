@@ -8,12 +8,10 @@ Si tomamos como ejemplo a: $\left|3+4x\right| = 4$ vamos a terminar con dos resu
 	- $x = \frac {1}{4}$
 
 2. Caso 2 (-a):
-$$
-\left|3+4x\right| = -4
-$$
-$$ 4x = -4-3$$
-$$ 4x = -7 $$
-$$ x = \frac {-7}{4}$$
+$\left|3+4x\right| = -4$
+$4x = -4-3$
+$4x = -7$
+$x = \frac {-7}{4}$
 Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a $\frac {1}{4}$ o $\frac {-7}{4}$.
 
 # Conjunto vacío

@@ -59,8 +59,8 @@ De igual forma, el lenguaje que se usa es el lenguaje proposicional:
 - $\supseteq$ = Superconjunto igual a 
 	- $\cup$ = Unión
 - $\cap$ = Intersección
-	- $\setminus$ = Diferencia de conjuntos
-	 - $\varnothing$ = Conjunto vacío
+- $\setminus$ = Diferencia de conjuntos
+- $\varnothing$ = Conjunto vacío
 - = Diferencia. Busca *lo que esta en el conjunto A, pero no el B*: A - B.
 - $A^c$ = Complemento, es todo lo que esta *fuera de A*.  
 - $\Delta$ = Diferencia simétrica, son los elementos que *no tienen en común* los conjuntos.

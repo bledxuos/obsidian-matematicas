@@ -73,7 +73,7 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
   - Como vemos, el conjunto solución de x para este ejercicio es: $x=\{\frac {16}{9};\frac {-8}{3}\}$, donde ambas soluciones cumplen la restricción $x \neq 4$.
 ### Suma y multiplicación
 Para ambos casos es casi lo mismo, sin embargo, para lo que es suma, hay una desigualdad que también se conoce como desigualdad triangular:
-$\left|{x}{y}\right|= |x|/|y|$
+$\left|\right|= |x|/|y|$
 ### |A| = |B|
 Cuando se tiene la situación donde:
  - $|A| = |B| \Leftrightarrow A = B$ o $A = -B$ 

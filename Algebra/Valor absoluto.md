@@ -43,4 +43,4 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
 # Valor absoluto en ambos lados de la ecuación
 En el caso de que en una ecuación tengas un valor absoluto en cada lado, lo que tienes que hacer es pasarlos a dividir a un lado para igualar a 0 y empezar los despejes de la variable para encontrar sus valores.
 Pero, también es necesario encontrar la restricción de la variable para asegurarse de que los valores de la variable sean correctos.
-$\left|6x-4$
+$\left|6x-4\right|$

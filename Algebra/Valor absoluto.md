@@ -3,8 +3,8 @@ $|w| = a$  v  $|w| = -a$.
 Si tomamos como ejemplo a: $\left|3+4x\right| = 4$ vamos a terminar con dos resultados:
 Caso 1 (a):
 1. $\left|3+4x\right| = 4$
-$3+4x = 4$
-$4x = 4-3$
+2. $3+4x = 4$
+3. $4x = 4-3$
 $x = \frac {1}{4}$
 Caso 2 (-a):
 $$

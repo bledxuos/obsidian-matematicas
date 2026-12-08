@@ -86,7 +86,7 @@ Sea A y B dos conjuntos
 A = {1, 2, 3, 4}
 B = {0, 5, 6, 7}
 La unión se define así:
-$$ A \cup B = \{x\mid x \in A \lor x\in B\} $$
+$A \cup B = \{x\mid x \in A \lor x\in B\} $$
 Es decir si los elementos del conjunto de A se unen con los del conjunto B, se suman como tal, agregándolos todos en un solo grupo, tal que así:
 ![[Pasted image 20260823214248.png]]
 $$ A \cup B = \{0, 1, 2, 3, 4, 5, 6, 7\} $$

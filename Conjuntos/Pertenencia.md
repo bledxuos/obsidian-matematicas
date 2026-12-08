@@ -1,6 +1,6 @@
 Se expresa con el símbolo 
 $\in$  
-$\in (complementa con otro símbolo de dinero).
+$\in (complementa con otro símbolo de dinero)$.
 Como tal, si "x" es elemento de "A" se escribe: x $\in$ A y se lee así: "x pertenece a A"
 .
 Si "x" no es un elemento de A se escribe así: x $\notin$ A y se lee así: "x No pertenece a A". Su comando es:

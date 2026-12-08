@@ -77,7 +77,7 @@ $\left|x+y\right| ≤ |x|+|y|$
 1. Ejemplo: $\left|4+2\right| ≤ |4|+|2|$
    -  $\left|6\right| ≤ 6$
    - $6 ≤ 6$
-1. Ejemplo: $\left|3x+5\right| ≤ |4|+|2|$
+1. Ejemplo: $\left|3x+5\right| ≤ |3x|+|5|$
 ### |A| = |B|
 Cuando se tiene la situación donde:
  - $|A| = |B| \Leftrightarrow A = B$ o $A = -B$ 

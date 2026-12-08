@@ -53,4 +53,4 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
       - $x=\frac {-12}{3}$
       - $x=-4$
       - x al tener el valor de la restricción sabremos si los resultados finales del valor absoluto son correctos o no.
-    - 
+    - Caso ()

@@ -49,7 +49,7 @@ De igual forma, el lenguaje que se usa es el lenguaje proposicional:
 	- $\leftrightarrow$ = Bicondicional
 
  Lenguaje de los conjuntos:
-	  -$\in$ = Es conjunto de
+	 -$\in$ = Es conjunto de
 	 - $\notin$ = No es conjunto de 
 	 - $\subset$ = Subconjunto de
 	 - $\nsubseteq$ =No es subconjunto de

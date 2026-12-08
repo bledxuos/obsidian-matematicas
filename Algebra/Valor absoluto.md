@@ -76,6 +76,7 @@ Para ambos casos es casi lo mismo, sin embargo, para lo que es suma, hay una des
 $\left|x+y\right| ≤ |x|+|y|$
 1. Ejemplo: $\left|4+2\right| ≤ |4|+|2|$
    -  $\left|6\right| ≤ 6$
+   - $6 ≤ 6$
 1. 
 ### |A| = |B|
 Cuando se tiene la situación donde:

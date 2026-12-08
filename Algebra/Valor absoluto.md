@@ -18,7 +18,7 @@ Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a
 # Propiedades
 ## Valores de B
 Según el valor que tengas de B, tendrás 3 posibles casos como solución:
-- Si  es **positivo**  ($a>0$), tiene dos soluciones ($|w| = a$  v  $|w| = -a$).
+- Si  es **positivo**  ($a>0$), tiene dos soluciones ($|A| = B$  v  $|A| = -B$).
 - Si es**cero** ($a=0$), tiene una solución.
 - Si es **negativo**: ($a<0$), no tiene solución.
 

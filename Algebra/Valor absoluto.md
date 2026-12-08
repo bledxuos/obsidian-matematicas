@@ -8,5 +8,5 @@ $$
 $$ 3+4x = 4$$
 $$ 4x = 4-3 $$
 $$ x = \frac {1}{4}$$
-Caso 2 (-)
+Caso 2 (-a)
 Si el valor de a termina siendo negativo desde el inicio, no tendra solución o su conjunto sera vacio.

@@ -49,5 +49,5 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
     - $\left|\frac{6x-4}{12-3x }\right| =1$ 
     - Se busca el valor de la restricción despejando solamente el valor de x en el denominador:
       - $12-3x=0$
-      - $-3x=$
+      - $-3x=-12$
     - 

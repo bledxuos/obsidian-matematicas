@@ -82,5 +82,5 @@ La ecuación tiene valores absolutos en ambos lados de la igualdad, permite quit
 1. Caso (-B): 
    - $x+7 = -(3-5x)$
    - $x+7 = -3+5x$
-   - $x = -3+5x$
+   - $x-4x = -3+5x$
 

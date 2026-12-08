@@ -105,7 +105,7 @@ Como tal, se intersecaron los dos elementos en común del conjunto A y B, que so
 
 ---
 # Conjunto de números
-	## Números naturales
+## Números naturales
 Son *todos los números positivos* desde el 1 hasta el infinito: 1, 2, 3, 4, 5....100.... 1000.... etc.
 Estos se denotan por el símbolo: $\mathbb {N}$ .
 No se cuenta el 0, según la definición. 

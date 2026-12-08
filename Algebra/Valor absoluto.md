@@ -42,7 +42,7 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
    - $x= -2$
 # Valor absoluto en ambos lados de la ecuación
 En el caso de que en una ecuación tengas un valor absoluto en cada lado, lo que tienes que hacer es pasarlos a dividir a un lado para igualar a 0 y empezar los despejes de la variable para encontrar sus valores.
-En ciertos casos, también es necesario encontrar la restricción de la variable para asegurarse de que los valores de la variable sean correctos:
+En ciertos casos, también es necesario encontrar la restricción de la variable siempre y cuandpara asegurarse de que los valores de la variable sean correctos:
 - Ejemplo: $\left|6x-4\right| =\left|12-3x \right|$
   - $\frac{\left|6x-4\right|}{\left|12-3x \right|} =\frac {\left|12-3x \right|}{\left|12-3x \right|}$
   - $\frac{\left|6x-4\right|}{\left|12-3x\right|} =1$ 

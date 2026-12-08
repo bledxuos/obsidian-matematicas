@@ -76,5 +76,5 @@ La ecuación tiene valores absolutos en ambos lados de la igualdad, permite quit
 1. Caso (B):
    - $x+7 =3-5x$
    - $x+5x =3-7$
-   - $6x =3-5x$
+   - $6x =x$
 

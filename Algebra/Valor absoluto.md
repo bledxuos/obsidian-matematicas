@@ -15,5 +15,5 @@ $$
 $$ 4x = -4-3$$
 $$ 4x = -7 $$
 $$ x = \frac {-7}{4}$$
-Como tal, vemos que tenemos un conjunto de soluciones, dond
+Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a 
 Si el valor de a termina siendo negativo desde el inicio, no tendra solución o su conjunto sera vacio.

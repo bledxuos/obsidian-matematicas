@@ -23,4 +23,4 @@ Si tu llegas a tener un caso donde a es igual a 0, lo único que tienes que hace
 $\left|3+6x\right|-9 = 0$
 Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
 - Respuesta: $x= \{1; -2\}$
-1. 
+1. Caso 

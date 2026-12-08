@@ -44,7 +44,7 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
 ### División de valores absolutos
 En el caso de que en una ecuación tengas un valor absoluto en cada lado, lo que tienes que hacer es pasarlos a dividir a un lado para igualar a 1, ya que al hacerlo, puedes aplicar la misma propiedad que en las potencias, raices y log que es encerrar los componentes de la división en el valor absoluto, para así empezar los despejes de la variable para encontrar sus valores.
 Su formula es:
-$\left|X/Y\right|=$
+$\left|X/Y\right|= ||||$
 En ciertos casos, también es necesario encontrar la restricción de la variable **siempre y cuando la variable este en el denominador**,  con el fin de asegurarse de que los valores de la variable sean correctos:
 - Ejemplo: $\left|6x-4\right| =\left|12-3x \right|$
   1. Con restricción:

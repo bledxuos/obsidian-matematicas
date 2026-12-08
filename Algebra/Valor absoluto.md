@@ -35,4 +35,4 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
    - $3+6x = -9$
    - $6x= -9-3$
    - $6x= -12$
-   - $6x= \frac{-12$
+   - $6x= \frac{-12}{6}$

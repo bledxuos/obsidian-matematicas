@@ -49,21 +49,21 @@ De igual forma, el lenguaje que se usa es el lenguaje proposicional:
 	- $\leftrightarrow$ = Bicondicional
 
  Lenguaje de los conjuntos:
-	 $\in$ = Es conjunto de
-	 $\notin$ = No es conjunto de 
-	 $\subset$ = Subconjunto de
-	 $\nsubseteq$ =No es subconjunto de
-	 $\subseteq$ = Subconjunto igual a
-	 $\nsubseteq$ = No es subconjunto igual de
-	 $\supset$ = Superconjunto 
-	 $\supseteq$ = Superconjunto igual a 
-	 $\cup$ = Unión
-	 $\cap$ = Intersección
-	 $\setminus$ = Diferencia de conjuntos
-	 $\varnothing$ = Conjunto vacío
+	 - $\in$ = Es conjunto de
+	 - $\notin$ = No es conjunto de 
+	 - $\subset$ = Subconjunto de
+	 - $\nsubseteq$ =No es subconjunto de
+	 - $\subseteq$ = Subconjunto igual a
+	 - $\nsubseteq$ = No es subconjunto igual de
+	 - $\supset$ = Superconjunto 
+	 - $\supseteq$ = Superconjunto igual a 
+	 - $\cup$ = Unión
+	 - $\cap$ = Intersección
+	 - $\setminus$ = Diferencia de conjuntos
+	 - $\varnothing$ = Conjunto vacío
 	 - = Diferencia. Busca *lo que esta en el conjunto A, pero no el B*: A - B.
-	$A^c$ = Complemento, es todo lo que esta *fuera de A*.  
-	$\Delta$ = Diferencia simétrica, son los elementos que *no tienen en común* los conjuntos.
+	- $A^c$ = Complemento, es todo lo que esta *fuera de A*.  
+	- $\Delta$ = Diferencia simétrica, son los elementos que *no tienen en común* los conjuntos.
 ### Operaciones entre conjuntos
 #### subconjunto de
 Cuando tenemos un conjunto "A" que forma parte de un conjunto "B" se usa el símbolo $\subset$ para indicar que el elemento A es subconjunto de B: $A \subset B$

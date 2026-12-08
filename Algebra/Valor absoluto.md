@@ -72,7 +72,7 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
       - $x=\frac {-8}{3}$
   - Como vemos, el conjunto solución de x para este ejercicio es: $x=\{\frac {16}{9};\frac {-8}{3}\}$, donde ambas soluciones cumplen la restricción $x \neq 4$.
 ### Suma y multiplicación
-Para ambos casos es casi lo mismo, sin 
+Para ambos casos es casi lo mismo, sin embargo, para lo que es 
 ### |A| = |B|
 Cuando se tiene la situación donde:
  - $|A| = |B| \Leftrightarrow A = B$ o $A = -B$ 

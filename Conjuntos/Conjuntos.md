@@ -53,9 +53,9 @@ De igual forma, el lenguaje que se usa es el lenguaje proposicional:
 	 - $\notin$ = No es conjunto de 
 	 - $\subset$ = Subconjunto de
 	 - $\nsubseteq$ =No es subconjunto de
-		 - $\subseteq$ = Subconjunto igual a
+	 - $\subseteq$ = Subconjunto igual a
 	 - $\nsubseteq$ = No es subconjunto igual de
-		 - $\supset$ = Superconjunto 
+	 - $\supset$ = Superconjunto 
 	 - $\supseteq$ = Superconjunto igual a 
 	 - $\cup$ = Unión
 	 - $\cap$ = Intersección

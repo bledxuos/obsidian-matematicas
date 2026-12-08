@@ -47,5 +47,5 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
   1. Con restricción:
     - $\left|\frac{6x-4}{12-3x }\right| =\frac {\left|12-3x \right|}{\left|12-3x \right|}$
     - $\left|\frac{6x-4}{12-3x }\right| =1$ 
-    - Se busca el valor de la restricción despejando solamente el valor de x en el denominad
+    - Se busca el valor de la restricción despejando solamente el valor de x en el denominador:
     - 

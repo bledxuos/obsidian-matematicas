@@ -17,7 +17,7 @@ Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a
 
 # Conjunto vacío
 Ahora, si el valor de **a termina siendo negativo desde el inicio**, no tendrá solución o su conjunto será vacío.
-Esto sucede ya que el valor que tome $a$ debe ser mayor o igual a 0: $a\geq 0$.
+Esto sucede ya que el valor que tome $a$ debe ser mayor o igual a 0: $a\geq 0$, 
 
 # a = 0
 Si tu llegas a tener un caso donde a es igual a 0, lo único que tienes que hacer es mover los dígitos de un lado a otro, así después podrás aplicar la formula inicial ($|w| = a$  v  $|w| = -a$) y resolver adecuadamente:

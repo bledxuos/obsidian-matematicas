@@ -55,4 +55,4 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
       - x al tener el valor de la restricción sabremos si los resultados finales del valor absoluto son correctos o no.
     - Caso (a):
       - $\left|\frac{6x-4}{12-3x }\right| =1$ 
-      - $6x-4 =1$ 
+      - $6x-4 =1() $ 

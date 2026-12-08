@@ -15,7 +15,7 @@ Si tomamos como ejemplo a: $\left|3+4x\right| = 4$ vamos a terminar con dos resu
 
 Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a $\frac {1}{4}$ o $\frac {-7}{4}$.
 
-# Conjunto vacío y condiciones
+# Valores de a
 Ahora, si el valor de **a termina siendo negativo desde el inicio**, no tendrá solución o su conjunto será vacío.
 Esto sucede ya que el valor que tome $a$ debe ser mayor o igual a 0: $a\geq 0$, dependiendo del valor sucederán 3 casos distintos:
 - Si a es **positivo**  ($a>0$): Tiene dos soluciones.

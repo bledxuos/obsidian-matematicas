@@ -84,7 +84,7 @@ $x|$
 #### Union
 Si vamos a unir dos conjuntos, se usa la letra $\cup$, tal que así:
 1. Sea A y B dos conjuntos
-- A = {1, 2, 3, 4}
+2. A = {1, 2, 3, 4}
 - B = {0, 5, 6, 7}
 La unión se define así:
 $A \cup B = \{x\mid x \in A \lor x\in B\}$

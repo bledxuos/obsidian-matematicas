@@ -23,7 +23,7 @@ Según el valor que tengas de B, tendrás 3 posibles casos como solución:
 - Si es **negativo**: ($B<0$), no tiene solución.
 
 ### Ecuación igualada a = 0
-Si tu llegas a tener un caso donde a es igual a 0, lo único que tienes que hacer es mover los dígitos de un lado a otro, así después podrás aplicar la formula inicial ($|w| = a$  v  $|w| = -a$) y resolver adecuadamente:
+Si tu llegas a tener un caso donde "B" es igual a 0, lo único que tienes que hacer es mover los dígitos de un lado a otro, así después podrás aplicar la formula inicial ($|w| = a$  v  $|w| = -a$) y resolver adecuadamente:
 $\left|3+6x\right|-9 = 0$
 Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
 - Respuesta: $x= \{1;-2\}$

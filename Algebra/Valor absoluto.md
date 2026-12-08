@@ -51,7 +51,7 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
       - $12-3x=0$
       - $-3x=-12$
       - $x=\frac {-12}{-3}$
-      - $x=-4$
+      - $x=4$
       - x al tener el valor de la restricción sabremos si los resultados finales del valor absoluto son correctos o no.
     - Caso (a):
       - $\left|\frac{6x-4}{12-3x }\right| =1$ 
@@ -67,4 +67,4 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
       - $6x-3x =-12+4$
       - $3x=-8$
       - $x=\frac {-8}{3}$
-  - Como vemos, el conjunto solución de x para este ejercicio es: $x=\{\frac {16}{9};\frac {-8}{3}\}$, donde ambas soluciones cumplen la restricción (-4).
+  - Como vemos, el conjunto solución de x para este ejercicio es: $x=\{\frac {16}{9};\frac {-8}{3}\}$, donde ambas soluciones cumplen la restricción (4).

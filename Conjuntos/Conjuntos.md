@@ -115,7 +115,7 @@ En otras palabras los números naturales se denotan así: $\mathbb {N}$: {1, $\i
 Representados con el símbolo $\mathbb {Z}$. Este conjunto incluye todos los *números* *negativos, el cero* y los números *positivos*: $\mathbb{Z}: {-\infty, 0, \infty}$.
 Inclusive tu puedes expresar todo numero entero como producto de dos racionales.
 ## Números racionales
-Denotados con el símbolo $\mathbb {Q}$, son todos los números que s*e pueden representar por medio de una fracción*, números que tienen una expresión con decimales periódicos o decimal cerrado: 4/9 = 0.$\overline{4}$ y 1/2 = 0.5. 
+Denotados con el símbolo $\mathbb {Q}$, son todos los números que s*e pueden representar por medio de una fracción*, números que tienen una expresión con decimales periódicos o decimal cerrado: 4/9 = $0.\overline{4}$ y 1/2 = 0.5. 
 Desde los números racionales ($\mathbb {Q}$) se empiezan a usar los decimales, hasta entonces no.
 ## NÚMEROS IRRACIONALES
 Denotado por el símbolo $\mathbb {I}$, son todos los números con *decimales infinitos sin un patrón* aparente o sin un limite de decimales, ni se pueden representar con fracciones, como: $\pi$, $e$, $\sqrt {2}$....    

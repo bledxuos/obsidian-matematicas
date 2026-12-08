@@ -85,4 +85,5 @@ La ecuación tiene valores absolutos en ambos lados de la igualdad, permite quit
    - $x-5x = -3-7$
    - $-4x = -10$
    - $x=\frac{10}{4}$
+   - 
 

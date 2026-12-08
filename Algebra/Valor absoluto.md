@@ -67,4 +67,4 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
       - $6x-3x =-12+4$
       - $3x=-8$
       - $x=\frac {-8}{3}$
-  - Como vemos, 
+  - Como vemos, los conjuntos de soluc

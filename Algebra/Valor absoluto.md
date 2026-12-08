@@ -78,4 +78,5 @@ La ecuación tiene valores absolutos en ambos lados de la igualdad, permite quit
    - $x+5x =3-7$
    - $6x =-4$
    - $x =\frac{-4}{6}$
+   - 
 

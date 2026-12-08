@@ -44,12 +44,11 @@ Como ya vimos en los ejemplos previos, los conjuntos tienen su propio lenguaje, 
 De igual forma, el lenguaje que se usa es el lenguaje proposicional:
 - $\not$   = Falso 
 - $\rightarrow$ = Condicional
-	- $\lor$ = Disyunción
+- $\lor$ = Disyunción
 - $\land$ = Conjunción
-	- $\leftrightarrow$ = Bicondicional
+- $\leftrightarrow$ = Bicondicional
 
- Lenguaje de los conjuntos:
-	 -$\in$ = Es conjunto de
+ Lenguaje de los conjuntos:	 -$\in$ = Es conjunto de
 	 - $\notin$ = No es conjunto de 
 	 - $\subset$ = Subconjunto de
 	 - $\nsubseteq$ =No es subconjunto de

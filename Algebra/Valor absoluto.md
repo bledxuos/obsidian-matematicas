@@ -20,7 +20,7 @@ Ahora, si el valor de **a termina siendo negativo desde el inicio**, no tendrá 
 Esto sucede ya que el valor que tome $a$ debe ser mayor o igual a 0: $a\geq 0$, dependiendo del valor sucederán 3 casos distintos:
 - Si a es **positivo**  ($a\geq 0$): Tiene dos soluciones.
 - Si es **cero** ($a=0$): Tiene una solución.
-- Si es **negativo**: (a<0) No tiene solución.
+- Si es **negativo**: ($a<0$) No tiene solución.
 
 # a = 0
 Si tu llegas a tener un caso donde a es igual a 0, lo único que tienes que hacer es mover los dígitos de un lado a otro, así después podrás aplicar la formula inicial ($|w| = a$  v  $|w| = -a$) y resolver adecuadamente:

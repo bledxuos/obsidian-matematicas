@@ -25,4 +25,4 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
 - Respuesta: $x= \{1; -2\}$
 1. Caso (a):
    - $\left|3+6x\right|-9 = 0$
-   - $\left|3+6x\right|-9 = 9$
+   - $\left|3+6x\right = 9$

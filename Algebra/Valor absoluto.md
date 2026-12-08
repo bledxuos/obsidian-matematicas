@@ -32,4 +32,4 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
    - $x = 1$
 1. Caso (-a)
    - $\left|3+6x\right|-9 = 0$
-   - $\left|3+6x = -$
+   - $3+6x = -$

@@ -112,7 +112,7 @@ No se cuenta el 0, según la definición.
 En otras palabras los números naturales se denotan así: $\mathbb {N}$: {1, $\infty$}
 	Aclaración: Si tu buscas la diferencia de dos números naturales, es posible que den un numero negativo.
 ## Números enteros
-Representados con el símbolo $\mathbb {Z}$. Este conjunto incluye todos los *números* *negativos, el cero* y los números *positivos*: $\mathbb{Z}: {-\infty, 0, \infty}.
+Representados con el símbolo $\mathbb {Z}$. Este conjunto incluye todos los *números* *negativos, el cero* y los números *positivos*: $\mathbb{Z}: {-\infty, 0, \infty}$.
 Inclusive tu puedes expresar todo numero entero como producto de dos racionales.
 ## Números racionales
 Denotados con el símbolo $\mathbb {Q}$, son todos los números que s*e pueden representar por medio de una fracción*, números que tienen una expresión con decimales periódicos o decimal cerrado: 4/9 = 0.$\overline{4}$ y 1/2 = 0.5. 

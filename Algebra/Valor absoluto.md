@@ -50,5 +50,5 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
     - Se busca el valor de la restricción despejando solamente el valor de x en el denominador:
       - $12-3x=0$
       - $-3x=-12$
-      - x
+      - $x$
     - 

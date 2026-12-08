@@ -26,4 +26,4 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
 1. Caso (a):
    - $\left|3+6x\right|-9 = 0$
    - $3+6x = 9$
-   - $3+6x = 9$
+   - $6x = 9-3$

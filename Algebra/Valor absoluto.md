@@ -81,5 +81,5 @@ La ecuación tiene valores absolutos en ambos lados de la igualdad, permite quit
    - $x=\frac{-2}{3}$
 1. Caso (-B): 
    - $x+7 = -(3-5x)$
-1. 
+   - $x+7 = -(3+5x$
 

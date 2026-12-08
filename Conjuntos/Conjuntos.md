@@ -67,7 +67,7 @@ De igual forma, el lenguaje que se usa es el lenguaje proposicional:
 ### Operaciones entre conjuntos
 #### subconjunto de
 Cuando tenemos un conjunto "A" que forma parte de un conjunto "B" se usa el símbolo $\subset$ para indicar que el elemento A es subconjunto de B: $A \subset B$
-Por ejemplo: Séase A todos los números primos: A =  \{2, 3, 5, 7...\} y B todos los números naturales $B = \{x/x \text{ es un numero natural} \mathbb {N}\}$  
+Por ejemplo: Séase A todos los números primos: A =  \{2, 3, 5, 7...\} y B todos los números naturales $B = \{x/x \text{ es un numero natural } \mathbb {N}\}$  
 ![[Pasted image 20260823212339.png|395]]
 Viendo esto entonces, podemos decir que 
 $A \subset B  \mid B \nsubset A$

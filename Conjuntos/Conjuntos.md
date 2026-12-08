@@ -57,7 +57,7 @@ De igual forma, el lenguaje que se usa es el lenguaje proposicional:
 - $\nsubseteq$ = No es subconjunto igual de
 - $\supset$ = Superconjunto 
 - $\supseteq$ = Superconjunto igual a 
-	- $\cup$ = Unión
+- $\cup$ = Unión
 - $\cap$ = Intersección
 - $\setminus$ = Diferencia de conjuntos
 - $\varnothing$ = Conjunto vacío

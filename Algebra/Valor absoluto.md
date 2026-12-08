@@ -30,4 +30,4 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
    - $6x = 6$
    - $x = \frac {6}{6}$
    - $x = 1$
-1. Caso ()
+1. Caso (-a)

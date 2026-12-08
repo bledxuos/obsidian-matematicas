@@ -4,5 +4,6 @@ Si tomamos como ejemplo a: $\left|3+4x\right| = 4$ vamos a terminar con dos resu
 Caso 1 = a:
 $$
 \left|3+4x\right| = 4
+3+4x = 4
 $$
 Si el valor de a termina siendo negativo desde el inicio, no tendra solución o su conjunto sera vacio.

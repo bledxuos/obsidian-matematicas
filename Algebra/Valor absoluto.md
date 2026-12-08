@@ -79,6 +79,7 @@ La ecuación tiene valores absolutos en ambos lados de la igualdad, permite quit
    - $6x =-4$
    - $x =\frac{-4}{6}$
    - $x=\frac{-2}{3}$
-1. Caso (-B): $\left|x+7\right| = -(\left|3-5x \right|)$
-2. 
+1. Caso (-B): 
+   - $\left|x+7\right| = -(\left|3-5x \right|)$
+1. 
 

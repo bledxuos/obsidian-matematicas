@@ -70,4 +70,4 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
       - $x=\frac {-8}{3}$
   - Como vemos, el conjunto solución de x para este ejercicio es: $x=\{\frac {16}{9};\frac {-8}{3}\}$, donde ambas soluciones cumplen la restricción $x \neq 4$.
 ### |A| = |B|
-Esta es una forma mas rápida de resolver los ejercicios cuando se tienen valores absolutos en ambos lados de la igualdad y no se quiere hacer divisiones, consiste en quitar los valores absolutos y despues despejar la variable.:
+Esta es una forma mas rápida de resolver los ejercicios cuando se tienen valores absolutos en ambos lados de la igualdad y no se quiere hacer divisiones, consiste en quitar los valores absolutos y después despejar la variable:

@@ -51,9 +51,9 @@ De igual forma, el lenguaje que se usa es el lenguaje proposicional:
  Lenguaje de los conjuntos:
  - $\in$ = Es conjunto de
  - $\notin$ = No es conjunto de 
-		 - $\subset$ = Subconjunto de
-		 - $\nsubseteq$ =No es subconjunto de
-		 - $\subseteq$ = Subconjunto igual a
+	 - $\subset$ = Subconjunto de
+	 - $\nsubseteq$ =No es subconjunto de
+	 - $\subseteq$ = Subconjunto igual a
 		 - $\nsubseteq$ = No es subconjunto igual de
 		 - $\supset$ = Superconjunto 
 		 - $\supseteq$ = Superconjunto igual a 

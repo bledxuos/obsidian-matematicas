@@ -72,4 +72,4 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
 ### |A| = |B|
 Cuando se tiene la situación donde:
  - $|A| = |B| \Leftrightarrow A = B$ o $A = -B$ 
-La ecuaciose tienen valores absolutos en ambos lados de la igualdad y no se quiere hacer divisiones, consiste en quitar los valores absolutos y después despejar la variable: $\left|x+7\right| =\left|3-5x \right|$ 
+La ecuació tienen valores absolutos en ambos lados de la igualdad y no se quiere hacer divisiones, consiste en quitar los valores absolutos y después despejar la variable: $\left|x+7\right| =\left|3-5x \right|$ 

@@ -42,11 +42,11 @@ Séase C mi cuerpo, N lo que ella tiene, co mi corazon, p mis pulmones, c mi cer
 ### Lenguaje de los conjuntos
 Como ya vimos en los ejemplos previos, los conjuntos tienen su propio lenguaje, que al inicio no se entiende nada y es confuso, pero ya una vez entendiendo todo, sigue siendo lo mismo, no cambia....
 De igual forma, el lenguaje que se usa es el lenguaje proposicional:
-	$\not$   = Falso 
-	$\rightarrow$ = Condicional
-	$\lor$ = Disyunción
-	$\land$ = Conjunción
-	$\leftrightarrow$ = Bicondicional
+	- $\not$   = Falso 
+	- $\rightarrow$ = Condicional
+	- $\lor$ = Disyunción
+	- $\land$ = Conjunción
+	- $\leftrightarrow$ = Bicondicional
 
  Lenguaje de los conjuntos:
 	 $\in$ = Es conjunto de

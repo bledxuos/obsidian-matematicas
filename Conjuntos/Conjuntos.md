@@ -1,7 +1,7 @@
 Los conjuntos son la agrupación de diferentes elementos que poseen características similares o no, pero que forman un grupo como tal, como numeros, frutas, vehiculos, etc. 
 ==Dentro de los conjuntos== podemos tener otros conjuntos (subconjuntos ($\subseteq$)), por ejemplo, una tienda seria el conjunto A, mientras que sus productos serian su subconjunto, lo que esta dentro del mismo. 
 Los conjuntos los podemos representar alfabéticamente o por medio de palabras, según sea conveniente, dentro del caso de la tienda, se usaría la letra "T" de "Tienda" para representar el conjunto inicial, mientras que sus productos podrían ser representados por la letra "P".
-1.  Partes de un conjunto:
+- Partes de un conjunto:
 	 1. Conjunto(s): Es el grupo como tal de ciertos elementos. Estos se expresan con letras ==mayúsculas==.  
 	 2. Elemento(s): Son las cosas que integran uno o mas conjuntos. A diferencia de los conjuntos, estos se expresan con letras ==minúsculas==.
 	 3. [[Pertenencia]]: Es la característica o relación que **vincula** un elemento con un conjunto.

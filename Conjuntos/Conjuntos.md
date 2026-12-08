@@ -80,7 +80,7 @@ Si A, B y C son conjuntos:
 Agregando que, dos conjuntos pueden ser iguales siempre y cuando estos sean subconjuntos del otro: A $\subseteq$ B y B $\subseteq$ A, por ejemplo:
 A = \{Los órganos de una célula animal\} y B = \{mitocondria, aparato de golgi\}
 Entonces:
-$$x|$$ 
+$x|$ 
 #### Union
 Si vamos a unir dos conjuntos, se usa la letra $\cup$, tal que así:
 Sea A y B dos conjuntos

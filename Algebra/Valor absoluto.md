@@ -17,7 +17,7 @@ Como tal, vemos que tenemos un conjunto de soluciones, donde x puede ser igual a
 
 # Valores de a
 
-Según el valorsto sucede ya que el valor que tome $a$ debe ser mayor o igual a 0: $a\geq 0$, dependiendo del valor sucederán 3 casos distintos:
+Según el valor que tengas de a, tendras sto sucede ya que el valor que tome $a$ debe ser mayor o igual a 0: $a\geq 0$, dependiendo del valor sucederán 3 casos distintos:
 - Si a es **positivo**  ($a>0$), tiene dos soluciones ($|w| = a$  v  $|w| = -a$).
 - Si es **cero** ($a=0$), tiene una solución.
 - Si es **negativo**: ($a<0$), no tiene solución.

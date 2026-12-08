@@ -7,5 +7,5 @@ $$
 $$
 $$ 3+4x = 4$$
 $$ 4x = 4-3 $$
-$$ 3+4x = \frac {1}{4}$$
+$$ x = \frac {1}{4}$$
 Si el valor de a termina siendo negativo desde el inicio, no tendra solución o su conjunto sera vacio.

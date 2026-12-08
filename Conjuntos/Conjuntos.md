@@ -4,7 +4,7 @@ Los conjuntos los podemos representar alfabéticamente o por medio de palabras, 
 1.  Partes de un conjunto:
 	 Conjunto(s): Es el grupo como tal de ciertos elementos. Estos se expresan con letras ==mayúsculas==.  
 	 Elemento(s): Son las cosas que integran uno o mas conjuntos. A diferencia de los conjuntos, estos se expresan con letras ==minúsculas==.
-	 1. [[Pertenencia]]: Es la característica o relación que **vincula** un elemento con un conjunto.
+	 [[Pertenencia]]: Es la característica o relación que **vincula** un elemento con un conjunto.
 Por ultimo, en todo conjunto *siempre* esta el *conjunto vacío*, siempre....
 ## formas de conjuntos
 Sabiendo esto entonces, podemos dar paso a la siguiente forma de ver los conjuntos de diferentes formas:

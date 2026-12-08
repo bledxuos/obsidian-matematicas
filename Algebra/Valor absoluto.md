@@ -88,3 +88,4 @@ Ejemplo: $\left|x+7\right| =\left|3-5x \right|$
    - $x=\frac{10}{4}$
    - $x=\frac{5}{2}$
 El conjunto solución de x es $x=\{\frac{-2}{3};\frac{5}{2}\}$.
+## Suma y multiplicació

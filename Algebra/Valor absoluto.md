@@ -71,5 +71,4 @@ En ciertos casos, también es necesario encontrar la restricción de la variable
   - Como vemos, el conjunto solución de x para este ejercicio es: $x=\{\frac {16}{9};\frac {-8}{3}\}$, donde ambas soluciones cumplen la restricción $x \neq 4$.
 ### |A| = |B|
 Cuando se tiene la situación donde:
- - $|A| = |B| \Leftrightarrow A = B$ o $A = -B$ 
- Los ejercicios cuando se tienen valores absolutos en ambos lados de la igualdad y no se quiere hacer divisiones, consiste en quitar los valores absolutos y después despejar la variable: $\left|x+7\right| =\left|3-5x \right|$ 
+ - $|A| = |B| \Leftrightarrow A = B$ o $A = -B$  se tienen valores absolutos en ambos lados de la igualdad y no se quiere hacer divisiones, consiste en quitar los valores absolutos y después despejar la variable: $\left|x+7\right| =\left|3-5x \right|$ 

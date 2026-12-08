@@ -28,4 +28,4 @@ Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
    - $3+6x = 9$
    - $6x = 9-3$
    - $6x = 6$
-   - $3+6x = \frac {6}{6}$
+   - $x = \frac {6}{6}$

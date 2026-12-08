@@ -75,5 +75,5 @@ Cuando se tiene la situación donde:
 La ecuación tiene valores absolutos en ambos lados de la igualdad, permite quitar los valores absolutos y después despejar la variable: $\left|x+7\right| =\left|3-5x \right|$ 
 1. Caso (B):
    - $x+7 =3-5x$
-   - $x+7 =3-5x$
+   - $x =3-7$
 

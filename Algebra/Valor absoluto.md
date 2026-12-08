@@ -22,4 +22,4 @@ Ahora, si el valor de **a termina siendo negativo desde el inicio**, no tendrá 
 Si tu llegas a tener un caso donde a es igual a 0, lo único que tienes que hacer es mover los dígitos de un lado a otro, así después podrás aplicar la formula inicial ($|w| = a$  v  $|w| = -a$) y resolver adecuadamente:
 $\left|3+6x\right|-9 = 0$
 Como recomendación, has el ejercicio tu mismo y después comparas la respuesta:
-- Respuesta: $x
+- Respuesta: $

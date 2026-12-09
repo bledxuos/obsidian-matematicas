@@ -78,7 +78,7 @@ $\left|x+y\right| ≤ |x|+|y|$
    -  $\left|6\right| ≤ 6$
    - $6 ≤ 6$
 2. Ejemplo: $\left|3x+5\right| ≤ |3x|+|5|$
-   -  Primero hay que conocer los valores 
+   -  Primero hay que conocer los valores de cada inter
 ### |A| = |B|
 Cuando se tiene la situación donde:
  - $|A| = |B| \Leftrightarrow A = B$ o $A = -B$ 

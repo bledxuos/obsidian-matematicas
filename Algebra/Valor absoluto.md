@@ -110,7 +110,7 @@ Donde también, el producto es igual en ambas partes, estando dentro del valor a
 - Ejemplo: $\left|4\cdot 3\right|=|4|\cdot|3|$
   Respuesta: 12 = 12
   - Solución:
-    - Se liberar
+    - Se liberan los valores abso
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

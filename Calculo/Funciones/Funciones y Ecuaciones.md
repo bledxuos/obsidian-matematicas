@@ -16,9 +16,9 @@ Dentro de las funciones tenemos 3 formas diferentes de verlas:
 
 ## Como graficar una función
 Sabiendo que: 
-$f(x) = x = y $
+$f(x) = x = y$
 Tomamos el valor de x ^ y para ponerlos en la grafica o tabla:
-$\therefore$  $$ f(x) = 2x^2 $$
+$\therefore$  $f(x) = 2x^2 $$
 
 | x      | 1   | 2   | 3   | 4   |
 | ------ | --- | --- | --- | --- |

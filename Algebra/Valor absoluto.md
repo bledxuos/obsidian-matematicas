@@ -137,3 +137,5 @@ El conjunto solución de x es $x=\{\frac{-2}{3};\frac{5}{2}\}$.
 Como el valor final de f siempre será positivo a pesar del valor de x, la función toma esa esa forma triangular.
 ![[Pasted image 20261208204611.png]]
 
+Su formula es:
+$$

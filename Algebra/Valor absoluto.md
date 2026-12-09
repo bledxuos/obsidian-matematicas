@@ -84,7 +84,7 @@ $\left|x+y\right| ≤ |x|+|y|$
    - Como ya se tiene el intervalo de la ecuación $\frac {-5}{3}$ y 0, lo que toca hacer es ver cual es el numero dentro de la recta real que satisface la ecuación, haciendo que tengamos 3 casos: 
      1. $(-\infty, -\tfrac{5}{3})$ Se tienen en cuenta los números inferiores a $\frac {-5}{3}$.
      2. $[-\tfrac{5}{3}, 0)$ Son los números que están en el intervalo encontrado.
-     3. $[0, +\infty)$ Se tienen en cuenta los nún
+     3. $[0, +\infty)$ Se tienen en cuenta los números m
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

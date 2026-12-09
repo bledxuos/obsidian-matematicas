@@ -97,7 +97,7 @@ $\left|x+y\right| ≤ |x|+|y|$
 	     $3x+5+3x-5 ≤ +3x+5-3x-5 \rightarrow 6x≤0$
 	   - Despejamos la variable dividiendo 6 en cada lado, lo que nos deja con: $x≤0$, que como vemos, sigue estando dentro del intervalo y no lo sobrepasa.	
 	1. $(-\infty, -\tfrac{5}{3})$ Con este 3x y 3x+5 son negativos, puesto que son inferiores a 0: 3x > 0 y 3x+5 > 0.
-	   -  Procedemos a quitarles sus valores absolutos y ca: $\left|3x+5\right|$, |3x|y |5| $\rightarrow$ 3x+5, 3x y 5
+	   -  Procedemos a quitarles sus valores absolutos y a cambiarles el signo: $\left|3x+5\right|$, |3x|y |5| $\rightarrow$ 3x+5, 3x y 5
 	
 
 ### |A| = |B|

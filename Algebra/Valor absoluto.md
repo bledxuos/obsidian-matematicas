@@ -79,7 +79,7 @@ $\left|x+y\right| ≤ |x|+|y|$
    - $6 ≤ 6$
 2. Ejemplo: $\left|3x+5\right| ≤ |3x|+|5|$
    -  Primero hay que conocer los valores de cada intervalo al despejar:
-     - 3x = 0 se despeja la x, quedandonos con que: x = 0
+     - 3x = 0 se despeja la x, quedándonos con que: x = 0. A lo c
 ### |A| = |B|
 Cuando se tiene la situación donde:
  - $|A| = |B| \Leftrightarrow A = B$ o $A = -B$ 

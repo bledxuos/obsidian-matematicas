@@ -138,4 +138,4 @@ Como el valor final de f siempre será positivo a pesar del valor de x, la funci
 ![[Pasted image 20261208204611.png]]
 
 Su formula es:
-$y=||$
+$y=|x|$

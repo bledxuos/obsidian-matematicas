@@ -15,7 +15,8 @@ Dentro de las funciones tenemos 3 formas diferentes de verlas:
 - Biyectiva: Es la unión de las funciones inyectivas y sobreyectivas, es decir: Si o si todos sus elementos de llegada deben ser imagen de al menos un elemento del conjunto de entrada y al menos uno de ellos es imagen de 2 o mas elementos entrada.
 
 ## Como graficar una función
-Sabiendo que: $ f(x) = x = y $$
+Sabiendo que: 
+$f(x) = x = y $
 Tomamos el valor de x ^ y para ponerlos en la grafica o tabla:
 $\therefore$  $$ f(x) = 2x^2 $$
 

@@ -1,6 +1,7 @@
 # Funciones
 Las funciones son un proceso matemático en el cual se calculan ciertos valores según el valor que se le de a "x", en otras palabras: Es una regla general aplicada a las conjuntos (A y B), donde el valor de x estará en función al valor dado. Ósea metemos algo y nos dan algo: 
 $f(x)$  = y
+
 Donde:
 f Es el nombre de la función, su letra puede cambiar: f, g, h, t... Pero si te dan un valor de $f(x)$  para que lo evalúes en $g(x)$ no se puede porque sus funciones son diferentes.
 x Es la variable independiente que según su valor sustituirá todas las "x" del otro lado de la operación, también se le conoce como "**[^1]dominio**".

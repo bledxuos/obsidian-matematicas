@@ -111,7 +111,7 @@ Donde también, el producto es igual en ambas partes, estando dentro del valor a
   Respuesta: 12 = 12
   - Solución:
     - Se liberan los valores absolutos y se multiplican:
-      $\left|4\cdot 3\right|$ y $|4|\cdot|3|$ $\rightarrow$ $4\cdot3 = 4\cdot3$ = 12 
+      $\left|4\cdot 3\right|$ y $|4|\cdot|3|$ $\rightarrow$ $4\cdot3 = 4\cdot3$ = 12=12. 
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

@@ -80,6 +80,7 @@ $\left|x+y\right| ≤ |x|+|y|$
 2. Ejemplo: $\left|3x+5\right| ≤ |3x|+|5|$
    -  Primero hay que conocer los valores de cada intervalo al despejar:
      - 3x = 0 se despeja la x, quedándonos con que: x = 0. A lo cual, si x es mayor o igual a 0, no cambia de signo, si es menor de 0, x es negativo.
+     - 
 ### |A| = |B|
 Cuando se tiene la situación donde:
  - $|A| = |B| \Leftrightarrow A = B$ o $A = -B$ 

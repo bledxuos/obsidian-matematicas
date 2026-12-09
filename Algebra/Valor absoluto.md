@@ -91,7 +91,7 @@ $\left|x+y\right| ≤ |x|+|y|$
 	   - Luego se resuelve la desigualdad, restando 3x+5 a cada lado de la ecuación: 
 	     - $3x+5 -3x-5 ≤ 3x+5-3x-5 = 0≤0$
 	     Viendo que el intervalo cumple al no estar por debajo de 0, confirmamos que todos los reales positivos satisfacen la ecuación.
-	1.  $[-\tfrac{5}{3}, 0)$
+	2.  $[-\tfrac{5}{3}, 0)$
 	- 
 
 ### |A| = |B|

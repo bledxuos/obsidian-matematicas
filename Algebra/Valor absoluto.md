@@ -109,7 +109,7 @@ $\left|x\cdot y\right|=|x|\cdot|y|$
 Donde también, el producto es igual en ambas partes, estando dentro del valor absoluto o separados:
 - Ejemplo: $\left|4\cdot 3\right|=|4|\cdot|3|$
   Respuesta: 12 = 12
-  -
+  - Soluci´´on
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

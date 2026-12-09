@@ -95,7 +95,8 @@ $\left|x+y\right| ≤ |x|+|y|$
 	   - Como 3x < 0 su valor es negativo, a lo cual, cuando se quite su valor absoluto será -, los demás siguen iguales: $\left|3x+5\right|$, |3x|y |5| $\rightarrow$ 3x+5, -3x y 5
 	   - Ahora se resuelve normal, teniendo que sumar 3x y restar 5 a ambos lados de la ecuación:
 	     $3x+5+3x-5 ≤ +3x+5-3x-5 \rightarrow 6x≤0$
-	   - Despejamos la variable dividiendo 6 en cada lado, lo que nos deja con: $x≤0$, que como vemos, sigue estando dentro del intervalo y no lo sobrepasa.	- 
+	   - Despejamos la variable dividiendo 6 en cada lado, lo que nos deja con: $x≤0$, que como vemos, sigue estando dentro del intervalo y no lo sobrepasa.	
+	
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

@@ -29,7 +29,7 @@ O la otra forma seria poniendo los resultados dentro de una grafica.
 
 ## Tipos de Funciones
 ### Función general o lineal
-$$ y = mx + b $$
+$y = mx + b$
 Donde m es la pendiente 
 Donde b es el punto de corte
 - Para poder calcular M usamos la ==diferencia== de y: $\Delta$y = $y_2$ - $y_1$ y con x: $\Delta$x = $x_2$ - $x_1$ 

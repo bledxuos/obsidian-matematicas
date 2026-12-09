@@ -38,7 +38,7 @@ Donde b es el punto de corte
 	- Si m = 0: La recta sera horizontal.
 	- Si m < 0: La recta baja, es decir: ira de derecha a izquierda (<-).
 - Para saber el valor de b miramos el punto donde las ==2 rectas se unen== (en x ^ y )
-	Para encontrar su valor usamos la misma formula, pero en este caso despejando "y", quedando así: $$b = y-mx$$
+	- Para encontrar su valor usamos la misma formula, pero en este caso despejando "y", quedando así: $$b = y-mx$$
 ![[Pasted image 20260903223250.png|293]]
 ### Funciones cuadráticas o parabólicas
 Formula: $$ y= ax^2 + bx + c $$

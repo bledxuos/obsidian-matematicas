@@ -88,7 +88,7 @@ $\left|x+y\right| ≤ |x|+|y|$
    -  Ahora se revisan los intervalos en cada factor para ver cual cumple:
 	1. $[0,+\infty)$ Como x es mayor a 0, 3x+5 $\ge 0$  y $3x \ge 0$.
 	   - Posteriormente quitamos los valores de cada factor sin cambiar su signo (ya que son mayores o iguales a 0): $\left|3x+5\right|$, |3x|y |5| $\rightarrow$ 3x+5, 3x y 5
-	   - Luego se resuelve la desigualdad
+	   - Luego se resuelve la desigualdad 
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

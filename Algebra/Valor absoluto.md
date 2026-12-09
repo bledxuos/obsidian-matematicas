@@ -90,7 +90,7 @@ $\left|x+y\right| ≤ |x|+|y|$
 	   - Posteriormente quitamos los valores de cada factor sin cambiar su signo (ya que son mayores o iguales a 0): $\left|3x+5\right|$, |3x|y |5| $\rightarrow$ 3x+5, 3x y 5
 	   - Luego se resuelve la desigualdad, restando 3x+5 a cada lado de la ecuación: 
 	     - $3x+5 -3x-5 ≤ 3x+5-3x-5 = 0≤0$
-	     Viendo que la ecuac
+	     Viendo que la desigu
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

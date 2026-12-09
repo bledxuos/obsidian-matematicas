@@ -141,4 +141,4 @@ Su formula es:
 $y=|x|$ 
 ---
 En conclusión, sus propiedades son similares con las potencias, raíces, logaritmos y raíces en lo que respecta a la suma, división y multiplicación.
-Con el valor absoluto tendremos el valor positivo de dicho digito a pesar de que sea negativo, ya que su función es tomar el digito nada mas en su
+Con el valor absoluto tendremos el valor positivo de dicho digito a pesar de que sea negativo, ya que su función es tomar el digito nada mas en su forma "base"

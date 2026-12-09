@@ -133,6 +133,6 @@ Ejemplo: $\left|x+7\right| =\left|3-5x \right|$
    - $x=\frac{5}{2}$
 El conjunto solución de x es $x=\{\frac{-2}{3};\frac{5}{2}\}$.
 
-# Función f
+# Función f|x|
 ![[Pasted image 20261208204611.png]]
 

@@ -85,7 +85,7 @@ $\left|x+y\right| ≤ |x|+|y|$
      1. $(-\infty, -\tfrac{5}{3})$ Se tienen en cuenta los números inferiores a $\frac {-5}{3}$.
      2. $[-\tfrac{5}{3}, 0)$ Son los números que están en el intervalo encontrado.
      3. $[0, +\infty)$ Se tienen en cuenta los números mayores a 0.
-    Se usa infijn
+     4. 
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

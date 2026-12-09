@@ -104,7 +104,8 @@ $\left|x+y\right| ≤ |x|+|y|$
 	   $(-\infty, -\tfrac{5}{3}) \cup [-\tfrac{5}{3}, 0) \cup [0, +\infty) = \mathbb{R}$ o lo que seria $x=\{-\infty,+\infty\}$ 
    - Respuesta, todos los reales:  $x=\{-\infty,+\infty\}$
 
-Con la multiplicación es casi lo mismo, pero 
+Con la multiplicación es casi lo mismo, pero sin desigualdades:
+
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

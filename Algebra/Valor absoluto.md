@@ -96,7 +96,7 @@ $\left|x+y\right| ≤ |x|+|y|$
 	   - Ahora se resuelve normal, teniendo que sumar 3x y restar 5 a ambos lados de la ecuación:
 	     $3x+5+3x-5 ≤ +3x+5-3x-5 \rightarrow 6x≤0$
 	   - Despejamos la variable dividiendo 6 en cada lado, lo que nos deja con: $x≤0$, que como vemos, sigue estando dentro del intervalo y no lo sobrepasa.	
-	1. $(-\infty, -\tfrac{5}{3})$ Con este  
+	1. $(-\infty, -\tfrac{5}{3})$ Con este 3x y 3x 
 	
 
 ### |A| = |B|

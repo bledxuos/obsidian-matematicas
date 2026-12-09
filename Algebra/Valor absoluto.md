@@ -92,7 +92,7 @@ $\left|x+y\right| ≤ |x|+|y|$
 	     - $3x+5 -3x-5 ≤ 3x+5-3x-5 = 0≤0$
 	     Viendo que el intervalo cumple al no estar por debajo de 0, confirmamos que todos los reales positivos satisfacen la ecuación.
 	2.  $[-\tfrac{5}{3}, 0)$ Ahora 3x < 0 pero 3x+5 $\ge$ 0 se mantiene igual.
-	   - Como 3x < 0 su valor es negativo, a lo cual, cuando se quite su valor absoluto sera -, los demas siguen
+	   - Como 3x < 0 su valor es negativo, a lo cual, cuando se quite su valor absoluto sera -, los demas siguen iguales: 
 	- 
 
 ### |A| = |B|

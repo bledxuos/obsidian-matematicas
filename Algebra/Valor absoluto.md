@@ -134,6 +134,6 @@ Ejemplo: $\left|x+7\right| =\left|3-5x \right|$
 El conjunto solución de x es $x=\{\frac{-2}{3};\frac{5}{2}\}$.
 
 # Función (f|x|)
-
+Como el valor final de f siempre sera positivo a pesar del valor de x, la función toma ese caracteristico
 ![[Pasted image 20261208204611.png]]
 

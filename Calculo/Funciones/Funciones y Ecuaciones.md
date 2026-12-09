@@ -12,7 +12,7 @@ Donde:
 Dentro de las funciones tenemos 3 formas diferentes de verlas:
  - Inyectiva: Son aquellas funciones donde cada elemento de llegada (El resultado/ codominio/rango) les corresponde un termino del conjunto de entrada (Dominio/variable independiente), correspondiéndoles como ==máximo 1 elemento==, pero les puede sobrar un elemento sin imagen. Se pueden identificar fácilmente cuando la función ==siempre== sube o siempre baja, como las lineales, cubicas o hiperbólicas y sus valores no se repiten dentro de las graficas.
 - Sobreyectiva: En este a todos los elementos del conjunto de llegada le corresponde ==mínimo 1 elemento== del conjunto de entrada (al igual que su rango es igual al codominio), pero puede tener mas de uno. En las graficas se identifican fácilmente porque sus elementos pueden estar en graficas que pueden ==subir o bajar varias veces abarcando todo el eje y==, algunas que no son sobreyectivas son las hipérboles.
-	 - Biyectiva: Es la unión de las funciones inyectivas y sobreyectivas, es decir: Si o si todos sus elementos de llegada deben ser imagen de al menos un elemento del conjunto de entrada y al menos uno de ellos es imagen de 2 o mas elementos entrada.
+- Biyectiva: Es la unión de las funciones inyectivas y sobreyectivas, es decir: Si o si todos sus elementos de llegada deben ser imagen de al menos un elemento del conjunto de entrada y al menos uno de ellos es imagen de 2 o mas elementos entrada.
 
 ## Como graficar una función
 Sabiendo que: $$ f(x) = x = y $$

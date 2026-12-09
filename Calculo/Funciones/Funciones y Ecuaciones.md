@@ -4,7 +4,7 @@ Las funciones son un proceso matemático en el cual se calculan ciertos valores 
 
 Donde:
 - f Es el nombre de la función, su letra puede cambiar: f, g, h, t... Pero si te dan un valor de $f(x)$  para que lo evalúes en $g(x)$ no se puede porque sus funciones son diferentes.
-	- x Es la variable independiente que según su valor sustituirá todas las "x" del otro lado de la operación, también se le conoce como "**[^1]dominio**".
+- x Es la variable independiente que según su valor sustituirá todas las "x" del otro lado de la operación, también se le conoce como "**[^1]dominio**".
 - y Es la variable dependiente que va cambiando su valor según el valor asignado a "x", esta a su vez es conocido como "[^2]Rango" o "Codominio".
 - La imagen de los conjuntos son prácticamente el resultado del valor de entrada.
 - El grado de la función se dará por el exponente mas alto.

@@ -107,7 +107,7 @@ $\left|x+y\right| ≤ |x|+|y|$
 Con la multiplicación es casi lo mismo, pero sin desigualdades:
 $\left|x\cdot y\right|=|x|\cdot|y|$ 
 Donde también, el producto es igual en ambas partes, estando dentro del valor absoluto o separados:
-- Ejemplo: 
+- Ejemplo: $\left|x\cdot y\right|=|x|\cdot|y|$ 
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

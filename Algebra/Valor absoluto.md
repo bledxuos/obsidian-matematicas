@@ -141,4 +141,4 @@ Su formula es:
 $y=|x|$ 
 ---
 En conclusión, sus propiedades son similares con las potencias, raíces, logaritmos y raíces en lo que respecta a la suma, división y multiplicación.
-Con el
+Con el valor absolut

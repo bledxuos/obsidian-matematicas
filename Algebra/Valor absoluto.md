@@ -98,7 +98,7 @@ $\left|x+y\right| ≤ |x|+|y|$
 	   - Despejamos la variable dividiendo 6 en cada lado, lo que nos deja con: $x≤0$, que como vemos, sigue estando dentro del intervalo y no lo sobrepasa.	
 	1. $(-\infty, -\tfrac{5}{3})$ Con este 3x y 3x+5 son negativos, puesto que son inferiores a 0: 3x > 0 y 3x+5 > 0.
 	   -  Procedemos a quitarles sus valores absolutos y a cambiarles el signo: $\left|3x+5\right|$ y |3x|$\rightarrow$ -3x-5, -3x. |5| $\rightarrow$ 5.
-	   - Luego operamos normal, sumando 3x a cada lado de la ecuación: 
+	   - Luego operamos normal, sumando 3x a cada lado de la ecuación: $3x+5 -3x-5 ≤ 3x+5-3x-5 = 0≤0$
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

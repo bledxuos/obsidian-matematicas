@@ -86,7 +86,8 @@ $\left|x+y\right| ≤ |x|+|y|$
      2. $[-\tfrac{5}{3}, 0)$ Son los números que están en el intervalo encontrado.
      3. $[0, +\infty)$ Se tienen en cuenta los números mayores a 0.
    -  Ahora se revisan los intervalos en cada factor para ver cual cumple:
-	1. $[0,+\infty)$ Como x es mayor a 0, 3x+5 $\ge 0$  y $3x \ge 0$ 
+	1. $[0,+\infty)$ Como x es mayor a 0, 3x+5 $\ge 0$  y $3x \ge 0$.
+	   - Posteriormente quitamos los valores de cada factor sin cambiar su signo (ya que son mayores o iguales a 0)
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

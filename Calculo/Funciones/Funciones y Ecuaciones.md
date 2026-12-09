@@ -2,11 +2,11 @@
 Las funciones son un proceso matemático en el cual se calculan ciertos valores según el valor que se le de a "x", en otras palabras: Es una regla general aplicada a las conjuntos (A y B), donde el valor de x estará en función al valor dado. Ósea metemos algo y nos dan algo: 
 - $f(x)$  = y
 Donde:
-f Es el nombre de la función, su letra puede cambiar: f, g, h, t... Pero si te dan un valor de $f(x)$  para que lo evalúes en $g(x)$ no se puede porque sus funciones son diferentes.
-x Es la variable independiente que según su valor sustituirá todas las "x" del otro lado de la operación, también se le conoce como "**[^1]dominio**".
-y Es la variable dependiente que va cambiando su valor según el valor asignado a "x", esta a su vez es conocido como "[^2]Rango" o "Codominio".
-La imagen de los conjuntos son prácticamente el resultado del valor de entrada.
-El grado de la función se dará por el exponente mas alto.
+- f Es el nombre de la función, su letra puede cambiar: f, g, h, t... Pero si te dan un valor de $f(x)$  para que lo evalúes en $g(x)$ no se puede porque sus funciones son diferentes.
+- x Es la variable independiente que según su valor sustituirá todas las "x" del otro lado de la operación, también se le conoce como "**[^1]dominio**".
+- y Es la variable dependiente que va cambiando su valor según el valor asignado a "x", esta a su vez es conocido como "[^2]Rango" o "Codominio".
+- La imagen de los conjuntos son prácticamente el resultado del valor de entrada.
+- El grado de la función se dará por el exponente mas alto.
 
 Dentro de las funciones tenemos 3 formas diferentes de verlas:
 	1. Inyectiva: Son aquellas funciones donde cada elemento de llegada (El resultado/ codominio/rango) les corresponde un termino del conjunto de entrada (Dominio/variable independiente), correspondiéndoles como ==máximo 1 elemento==, pero les puede sobrar un elemento sin imagen. Se pueden identificar fácilmente cuando la función ==siempre== sube o siempre baja, como las lineales, cubicas o hiperbólicas y sus valores no se repiten dentro de las graficas.

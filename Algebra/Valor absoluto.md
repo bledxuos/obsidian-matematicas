@@ -105,7 +105,7 @@ $\left|x+y\right| ≤ |x|+|y|$
    - Respuesta, todos los reales:  $x=\{-\infty,+\infty\}$
 
 Con la multiplicación es casi lo mismo, pero sin desigualdades:
-$\left|x\cdot y\right|=||$
+$\left|x\cdot y\right|=|x|\cdot||$
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

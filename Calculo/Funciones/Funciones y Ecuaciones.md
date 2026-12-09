@@ -23,8 +23,10 @@ $\therefore$  $f(x) = 2x^2$
 | x      | 1   | 2   | 3   | 4   |
 | ------ | --- | --- | --- | --- |
 | $f(x)$ | 2   | 8   | 18  | 32  |
+
 También se puede escribir en parejas ordenadas:
 $f(x) = \{(1, 2), (2, 8), (3, 18), (4, 32)...\}$
+
 O la otra forma seria poniendo los resultados dentro de una grafica.
 
 ## Tipos de Funciones

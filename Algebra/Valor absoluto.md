@@ -101,7 +101,7 @@ $\left|x+y\right| ≤ |x|+|y|$
 	   - Luego operamos normal, sumando 3x a cada lado de la ecuación: $-3x-5+3x ≤ 3x+5-3x \rightarrow -5≤5$ 
 	   - Este intervalo es verdadero ya que no depende del valor de x.
 	3. Como ya se comprobó los 3 posibles intervalos, simplemente se unen:
-	   $(-\infty, -\tfrac{5}{3}) \cup [-\tfrac{5}{3}, 0) \cup [0, +\infty) = \mathbb{R}$ o lo que seria $x=\{$$(-\infty, -\tfrac{5}{3}) \cup [-\tfrac{5}{3}, 0) \cup [0, +\infty) = \mathbb{R$
+	   $(-\infty, -\tfrac{5}{3}) \cup [-\tfrac{5}{3}, 0) \cup [0, +\infty) = \mathbb{R}$ o lo que seria $x=\{$$(-\infty, -\tfrac{5}{3}) \cup [-\tfrac{5}{3}, 0) \cup [0, +\infty$
 
 ### |A| = |B|
 Cuando se tiene la situación donde:

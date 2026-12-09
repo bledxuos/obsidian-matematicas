@@ -140,4 +140,5 @@ Como el valor final de f siempre será positivo a pesar del valor de x, la funci
 Su formula es:
 $y=|x|$ 
 ---
-En conclusión, sus propiedades son similares con las potencias, raíces, logaritmos y racies en lo que respecta a la suma, división y multiplicación.
+En conclusión, sus propiedades son similares con las potencias, raíces, logaritmos y raíces en lo que respecta a la suma, división y multiplicación.
+Con el

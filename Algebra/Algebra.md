@@ -37,7 +37,7 @@ $m^3$ = m $\cdot$ m $\cdot$ m
 
 ---
 # Ecuaciones
-Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser pupirinices, con la llegada de las variables a las ecuaciones aritméticas que íbamos manejando. 
+Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser pupirinices, con la llegada de las variables a las ecuaciones aritméticas que íbamos manejando. Pasamos de tener una 
 
 
 

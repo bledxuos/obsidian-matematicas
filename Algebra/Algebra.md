@@ -35,6 +35,9 @@ $m^3$ = m $\cdot$ m $\cdot$ m
    $(x^a)^b$ = $x^{ab}$
 	Si tenes una suma o resta dentro del paréntesis, no repartes el exponente, primero resuelves la suma o resta, después con su resultado, siempre y cuando no quede con suma o resta, multiplicas los exponentes.
 
+---
+
+
 
 
 

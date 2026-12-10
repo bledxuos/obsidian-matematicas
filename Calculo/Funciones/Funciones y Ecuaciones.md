@@ -37,7 +37,7 @@ Donde b es el punto de corte
 - Para poder calcular M usamos la ==diferencia== de y: $\Delta$y = $y_2$ - $y_1$ y con x: $\Delta$x = $x_2$ - $x_1$ 
 	  $\therefore$ $\frac{\Delta{y}}{\Delta{x}}$
 	- Si m > 0: La pendiente sube de izquierda a derecha (->).
-	- Si m = 0: La recta sera horizontal.
+	- Si m = 0: La recta será horizontal.
 	- Si m < 0: La recta baja, es decir: ira de derecha a izquierda (<-).
 - Para saber el valor de b miramos el punto donde las ==2 rectas se unen== (en x ^ y )
 	- Para encontrar su valor usamos la misma formula, pero en este caso despejando "y", quedando así: $$b = y-mx$$

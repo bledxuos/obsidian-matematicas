@@ -37,7 +37,7 @@ $m^3$ = m $\cdot$ m $\cdot$ m
 
 ---
 # Ecuaciones
-Este es el momento donde nuestras vidas dejaron de ser felices, puesto que a las ecuaciones aritmeticas 
+Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser pupirinices,  las ecuaciones aritmeticas
 
 
 

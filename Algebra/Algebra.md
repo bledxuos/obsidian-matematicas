@@ -14,6 +14,8 @@
 # Reglas de algebra
 ## Suma y resta
 Solo puedes sumar o restar los elementos que tengan las mismas variables y exponentes.
+Dentro de sus propiedades tenemos:
+- Propiedad aditiva: 
 ## Multiplicación Y división
 Puedes combinar los elementos a pesar de que tengan diferentes variables o exponentes, en caso de multiplicar, sumas los exponentes y multiplicas los coeficientes. 
 Para la división restas los exponentes de la misma variable y divides o simplificas los coeficientes.

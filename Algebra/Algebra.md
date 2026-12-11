@@ -66,3 +66,4 @@ Aunque no es necesario, se recomienda comprobar el resultado con la igualdad par
 - 6 = 6
 
 
+

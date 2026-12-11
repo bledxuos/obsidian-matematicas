@@ -54,6 +54,6 @@ Al momento de despejar la variable deseada, en este caso será x:
 3. El despeje de x es. $x=\frac{d+c-a}{b}$ 
 Lo que se hizo dentro del despeje es pasar de un lado a otro las variables con su reciproco opuesto, que también se conoce como: "paso b al otro lado de la ecuación a dividir", "paso "a" al otro lado de la ecuación restando", etc.
 Literalmente es el mismo proceso pero resumido.
-
+- Ejemplo: 
 
 

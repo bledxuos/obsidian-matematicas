@@ -77,7 +77,7 @@ Bajo la misma ecuación se obtiene la formula cuadrática despejando x:
 De ahí nace la mitica formula cuadratica, la cual tiene el discriminante ($\sqrt{b^2-4ac}$) nos permite saber la cantidad de soluciones que tiene la ecuación:
 1. Si el discriminante es mayor a 0 (x>0), hay 2 soluciones distintas.
 2. Si el discriminante es 0, tiene una solución posible.
-3. 
+	1. Si el discriminante es menor a 0 (x<0)
 
 
 

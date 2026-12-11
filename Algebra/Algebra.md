@@ -74,7 +74,7 @@ Bajo la misma ecuación se obtiene la formula cuadrática despejando x:
 + Ahora se factoriza la ecuación:  $(x+\frac{b}{a})^2=\frac{b^2-4ac}{4a^2}$ 
 + Se usa raíz para quitar la potencia de x: $x+\frac{b}{a}=±\frac{\sqrt{b^2-4ac}}{2a}$ 
 + Por ultimo, se despeja x: $x=\frac{-b±\sqrt{b^2-4ac}}{2a}$  
-De ahí nace la mitica formula cuadratica, la cual tiene el discriminante ($\sqrt{b^2-4ac}$) nos permite saber la cantidad 
+De ahí nace la mitica formula cuadratica, la cual tiene el discriminante ($\sqrt{b^2-4ac}$) nos permite saber la cantidad de soluciones que tiene una ecuacio
 
 
 

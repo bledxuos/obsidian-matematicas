@@ -42,7 +42,7 @@ Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser p
 
 Dentro de los valores que pueden tomar las variables se conocen como **conjunto solución (C.S)**, es usual verlos cuando hay mas de 2 soluciones para una ecuación:
 - Ejemplo: $|2x+4|=1$ 
-  - Su C.S es $x=\{\frac{5}{2}\}$
+  - Su C.S es $x=\{\frac{5}{2}, \}$
 
 
 

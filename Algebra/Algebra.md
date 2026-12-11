@@ -40,7 +40,7 @@ $m^3$ = m $\cdot$ m $\cdot$ m
 Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser pupirinices, con la llegada de las variables a las ecuaciones aritméticas que íbamos manejando. Pasamos de tener una igualdad matemáticas entre dos expresiones (a=b ; 2+2=4) a tener ahora incógnitas o variables dentro de las expresiones, las cuales pueden tomar cualquier valor (Conjunto solución) y se representan por medio de las letras, usualmente son: x, y, z.
 - Ejemplo: $3x=6$.
 
-Dentro de los valores que pueden tomar las variables se conocen como conjunto solución (C.S)
+Dentro de los valores que pueden tomar las variables se conocen como **conjunto solución (C.S)**
 
 
 

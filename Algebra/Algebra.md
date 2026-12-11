@@ -73,7 +73,7 @@ Bajo la misma ecuación se obtiene la formula cuadrática despejando x:
 + Se completa el cuadrado sumando $(\frac{b}{a})^2$: $x^2+\frac{b}{a}x+(\frac{b}{a})^2=\frac{-c}{a}+(\frac{b}{a})^2$.
 + Ahora se factoriza la ecuación:  $(x+\frac{b}{a})^2=\frac{b^2-4ac}{4a^2}$ 
 + Se usa raíz para quitar la potencia de x: $x+\frac{b}{a}=\frac{\sqrt{b^2-4ac}}{2a}$ 
-+ Por ultimo, se despeja x: 
++ Por ultimo, se despeja x: $x+\=\frac{\sqrt{b^2-4ac}}{2a}$ 
 
 
 

@@ -71,7 +71,7 @@ Bajo la misma ecuación se obtiene la formula cuadrática despejando x:
 + Se pasa C a restar al otro lado: $ax^2+bx =-c$
 + Se divide a en la ecuación: $x^2+\frac{b}{a}x=\frac{-c}{a}$ 
 + Se completa el cuadrado sumando $(\frac{b}{a})^2$: $x^2+\frac{b}{a}x+(\frac{b}{a})^2=\frac{-c}{a}+(\frac{b}{a})^2$.
-+ Ahora se factoriza la ecuación: $(\frac{b}{a})^2$: $(x+\frac{b}{a})=\frac{-c}{a}+(\frac{b}{a})^2$.
++ Ahora se factoriza la ecuación: $(\frac{b}{a})^2$: $(x+\frac{b}{a})^2=\frac{-c}{a}+(\frac{b}{a})^2$.
 
 
 

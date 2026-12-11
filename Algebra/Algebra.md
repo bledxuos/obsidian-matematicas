@@ -52,6 +52,6 @@ Al momento de despejar la variable deseada, en este caso será x:
 1. Restamos a ambos lados a y sumamos a ambos lados c, con el fin de poder quitarlos del lado de la ecuación donde esta la variable a despejar (x): $a-a+bx-c+c=d+c-a \rightarrow bx=d+c-a$ 
 2. Dividimos a ambos lados de la ecuación b: $\frac {bx}{b} = \frac{d+c-a}{b} \rightarrow x=\frac{d+c-a}{b}$ 
 3. El despeje de x es. $x=\frac{d+c-a}{b}$ 
-Lo que se hizo dentro del despeje es pasar de un lado a otro las variables con su reciproco opuesto, o lo
+Lo que se hizo dentro del despeje es pasar de un lado a otro las variables con su reciproco opuesto, qur
 
 

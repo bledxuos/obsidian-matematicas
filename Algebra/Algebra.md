@@ -65,7 +65,7 @@ Aunque no es necesario, se recomienda comprobar el resultado con la igualdad par
 - 2-1+5 = 6
 - 6 = 6
 ## Ecuación cuadrática
-Es lo mismo que la lineal, pero tiene 
+Es lo mismo que la lineal, pero tiene al
 
 
 

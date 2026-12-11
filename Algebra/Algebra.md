@@ -48,6 +48,7 @@ Dentro de los valores que pueden tomar las variables se conocen como **conjunto 
 ## Ecuaciones lineales
 Son lineales ya que todos sus términos están elevados a 1:
 $a+bx-c = d$
-Al momento de despejar la variable deseada, en este caso será x
+Al momento de despejar la variable deseada, en este caso será x:
+1. 
 
 

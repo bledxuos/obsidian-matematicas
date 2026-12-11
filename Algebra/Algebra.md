@@ -58,6 +58,6 @@ Literalmente es el mismo proceso pero resumido.
   - Respuesta: 0.5
     - Proceso:
       1. 4x-1+5 = 6 $\rightarrow$ 4x+4 = 6
-      2. 4x
+      2. 4x = 6 - 
 
 

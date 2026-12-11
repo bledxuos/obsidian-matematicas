@@ -56,5 +56,6 @@ Lo que se hizo dentro del despeje es pasar de un lado a otro las variables con s
 Literalmente es el mismo proceso pero resumido.
 - Ejemplo: 4x-1+5 = 6
   - Respuesta: 0.5
+    Pro
 
 

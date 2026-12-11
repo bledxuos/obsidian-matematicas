@@ -63,6 +63,6 @@ Literalmente es el mismo proceso pero resumido.
 Aunque no es necesario, se recomienda comprobar el resultado con la igualdad para rectificar que sea correcta la respuesta:
 - 4(0.5) -1+5 = 6
 - 2-1+5 = 6
-- 6
+- 6 = 6
 
 

@@ -59,6 +59,7 @@ Literalmente es el mismo proceso pero resumido.
     - Proceso:
       1. 4x-1+5 = 6 $\rightarrow$ 4x+4 = 6
       2. 4x = 6 - 4 $\rightarrow$ 4x = 2
-      3. x = $\frac {2}{4}$ = $\frac {1}{2}$ = 0.5   
+      3. x = $\frac {2}{4}$ = $\frac {1}{2}$ = 0.5
+Aunque no es necesario, se recomienda comprobar el resultado 
 
 

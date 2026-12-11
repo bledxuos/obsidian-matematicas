@@ -57,6 +57,7 @@ Literalmente es el mismo proceso pero resumido.
 - Ejemplo: 4x-1+5 = 6
   - Respuesta: 0.5
     - Proceso:
-      1. 4x-1+5 = 6 $\rightarrow$ 4x+4 = 
+      1. 4x-1+5 = 6 $\rightarrow$ 4x+4 = 6
+      2. 
 
 

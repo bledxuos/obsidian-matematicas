@@ -48,4 +48,3 @@ Dentro de los valores que pueden tomar las variables se conocen como **conjunto 
 
 
 
-

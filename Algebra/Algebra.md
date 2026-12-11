@@ -82,3 +82,5 @@ De ahí nace la mítica formula cuadrática, la cual tiene el discriminante ($\s
 
 
 
+
+

@@ -46,6 +46,6 @@ Dentro de los valores que pueden tomar las variables se conocen como **conjunto 
 - Ejemplo: $|2x+4|=1$ 
   - Su C.S es $x=\{\frac{-5}{2},\frac{-3}{2}\}$
 ## Ecuaciones lineales
-
+Son lineales ya que todos sus terminos tienen potencia 
 
 

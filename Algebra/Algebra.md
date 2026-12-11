@@ -66,7 +66,7 @@ Aunque no es necesario, se recomienda comprobar el resultado con la igualdad par
 - 6 = 6
 ## Ecuación cuadrática
 Es lo mismo que la lineal, pero tiene al menos una variable elevada al cuadrado:
-$ax^2$
+$ax^2+bx+c =c$
 
 
 

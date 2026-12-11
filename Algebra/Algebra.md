@@ -41,7 +41,7 @@ Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser p
 - Ejemplo: $3x=6$.
 
 Dentro de los valores que pueden tomar las variables se conocen como **conjunto solución (C.S)**, es usual verlos cuando hay mas de 2 soluciones para una ecuación:
-- Ejemplo: 
+- Ejemplo: $||$
 
 
 

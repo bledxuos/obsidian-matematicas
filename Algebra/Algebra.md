@@ -37,9 +37,10 @@ $m^3$ = m $\cdot$ m $\cdot$ m
 
 ---
 # Ecuaciones
-Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser pupirinices, con la llegada de las variables a las ecuaciones aritméticas que íbamos manejando. Pasamos de tener una igualdad matemáticas entre dos expresiones (a=b ; 2+2=4) a tener ahora incógnitas o variables dentro de las expresiones, las cuales pueden tomar cualquier valor (según el caso) y se representan por medio de las letras, usualmente son: x, y, z.
+Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser pupirinices, con la llegada de las variables a las ecuaciones aritméticas que íbamos manejando. Pasamos de tener una igualdad matemáticas entre dos expresiones (a=b ; 2+2=4) a tener ahora incógnitas o variables dentro de las expresiones, las cuales pueden tomar cualquier valor (Conjunto solución) y se representan por medio de las letras, usualmente son: x, y, z.
 - Ejemplo: $3x=6$.
-- 
+
+
 
 
 

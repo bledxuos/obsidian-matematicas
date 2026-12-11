@@ -69,7 +69,7 @@ Es lo mismo que la lineal, pero tiene al menos una variable elevada al cuadrado:
 $ax^2+bx+c =0$
 Bajo la misma ecuación se obtiene la formula cuadrática despejando x:
 + $ax^2+bx =-c$
-+ 
++ Se 
 
 
 

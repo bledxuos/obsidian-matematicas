@@ -49,6 +49,6 @@ Dentro de los valores que pueden tomar las variables se conocen como **conjunto 
 Son lineales ya que todos sus términos están elevados a 1:
 $a+bx-c = d$
 Al momento de despejar la variable deseada, en este caso será x:
-1. Restamos a ambos lados a y sumamos a ambos lados c, con el fin de poder quitarlos del lado de la ecuación donde esta la variable a despejar (x): $a-a+bx-c+c=d+c-a$
+1. Restamos a ambos lados a y sumamos a ambos lados c, con el fin de poder quitarlos del lado de la ecuación donde esta la variable a despejar (x): $a-a+bx-c+c=d+c-a \r$
 
 

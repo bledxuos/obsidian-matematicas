@@ -68,8 +68,8 @@ Aunque no es necesario, se recomienda comprobar el resultado con la igualdad par
 Es lo mismo que la lineal, pero tiene al menos una variable elevada al cuadrado:
 $ax^2+bx+c =0$
 Bajo la misma ecuación se obtiene la formula cuadrática despejando x:
-+ Se pasa C a restar al otro lado $ax^2+bx =-c$
-+ Se 
++ Se pasa C a restar al otro lado: $ax^2+bx =-c$
++ Se divide a en
 
 
 

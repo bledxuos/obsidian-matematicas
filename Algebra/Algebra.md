@@ -15,7 +15,7 @@
 ## Suma y resta
 Solo puedes sumar o restar los elementos que tengan las mismas variables y exponentes.
 Dentro de sus propiedades tenemos:
-- Propiedad aditiva: La forma en la que se suman los factores NO afecta el resultado: $a+b=c+b$, la 
+- Propiedad aditiva: La forma en la que se suman los factores NO afecta el resultado: $a+b=c+b$, la condición es que tene
 ## Multiplicación Y división
 Puedes combinar los elementos a pesar de que tengan diferentes variables o exponentes, en caso de multiplicar, sumas los exponentes y multiplicas los coeficientes. 
 Para la división restas los exponentes de la misma variable y divides o simplificas los coeficientes.

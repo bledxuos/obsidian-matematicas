@@ -75,7 +75,7 @@ Bajo la misma ecuación se obtiene la formula cuadrática despejando x:
 + Ahora se factoriza la ecuación:  $(x+\frac{b}{a})^2=\frac{b^2-4ac}{4a^2}$ 
 + Se usa raíz para quitar la potencia de x: $x+\frac{b}{a}=±\frac{\sqrt{b^2-4ac}}{2a}$ 
 + Por ultimo, se despeja x: $x=\frac{-b±\sqrt{b^2-4ac}}{2a}$  
-De ahí nace la mitica formula cuadratica, la cual tiene el discriminante ($\sqrt{b^2-4ac}$) nos permite saber la cantidad de soluciones que tiene la ecuación:
+De ahí nace la mítica formula cuadrática, la cual tiene el discriminante ($\sqrt{b^2-4ac}$) nos permite saber la cantidad de soluciones que tiene la ecuación:
 1. Si el discriminante es mayor a 0 (x>0), hay 2 soluciones distintas.
 2. Si el discriminante es 0, tiene una solución posible.
 3. Si el discriminante es menor a 0 (x<0), no tiene soluciones reales.

@@ -47,6 +47,6 @@ Dentro de los valores que pueden tomar las variables se conocen como **conjunto 
   - Su C.S es $x=\{\frac{-5}{2},\frac{-3}{2}\}$
 ## Ecuaciones lineales
 Son lineales ya que todos sus términos están elevados a 1:
-$a+bx+$
+$a+bx-c$
 
 

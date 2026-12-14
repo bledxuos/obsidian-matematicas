@@ -81,7 +81,8 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
 ## Logaritmos
 Estos nos permiten encontrar la potencia de un termino cuando tenemos la base y el resultado de dicha potencia, permiten bajar las potencias y mas:
 $\log_z{y}=x$
-Es como la raíz, pero ahora buscamos al índice.
+Es como la raíz, pero ahora buscamos al índice, donde:
+
 
 ---
 # Ecuaciones

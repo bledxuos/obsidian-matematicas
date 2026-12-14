@@ -10,7 +10,7 @@ Los conjuntos se pueden representar alfabéticamente o por medio de palabras, se
 
 1. **Conjunto(s):** es el grupo de ciertos elementos. Se expresan con letras mayúsculas.
 2. **Elemento(s):** son los objetos que integran uno o más conjuntos. Se expresan con letras minúsculas.
-3. **[[Pertenencia]]:** es la relación que vincula un elemento con un conjunto.
+3. **[Pertenencia](Pertenencia.md):** es la relación que vincula un elemento con un conjunto.
 
 Por último, en todo conjunto siempre está presente el *conjunto vacío*.
 
@@ -33,7 +33,7 @@ Por último, en todo conjunto siempre está presente el *conjunto vacío*.
 
 Gráficamente, los conjuntos se representan por medio de figuras y sus elementos se colocan dentro de ellas. Con los diagramas de Venn-Euler se representan generalmente con círculos:
 
-![[Pasted image 20260820230042.png|502]]
+![Diagrama de Venn-Euler](../Adjuntos/Pasted%20image%2020260820230042.png)
 
 Si un conjunto tiene elementos, gráficamente se colocan dentro del área de la figura.
 
@@ -44,7 +44,7 @@ Ejemplo: sea $C$ mi cuerpo, $N$ lo que ella tiene, $co$ mi corazón, $p$ mis pul
 
 Representación gráfica:
 
-![[Pasted image 20260820230922.png|542]]
+![Ejemplo de conjuntos](../Adjuntos/Pasted%20image%2020260820230922.png)
 
 ### Determinación de conjuntos
 
@@ -96,7 +96,7 @@ Cuando un conjunto $A$ forma parte de un conjunto $B$, se usa el símbolo $\subs
 
 Por ejemplo: sea $A$ el conjunto de números primos, $A = \{2, 3, 5, 7, \ldots\}$, y $B$ el conjunto de números naturales, $B = \{x \mid x \text{ es un número natural } \mathbb{N}\}$.
 
-![[Pasted image 20260823212339.png|395]]
+![Subconjunto](../Adjuntos/Pasted%20image%2020260823212339.png)
 
 Entonces:
 
@@ -127,7 +127,7 @@ La unión se define así:
 
 $A \cup B = \{x \mid x \in A \lor x \in B\}$
 
-![[Pasted image 20260823214248.png]]
+![Unión de conjuntos](../Adjuntos/Pasted%20image%2020260823214248.png)
 
 $A \cup B = \{0, 1, 2, 3, 4, 5, 6, 7\}$
 
@@ -142,7 +142,7 @@ Si tenemos dos conjuntos: $A = \{0, 2, 4, 6\}$ y $B = \{1, 2, 3, 4\}$, al inters
 
 $A \cap B = \{x \mid x \in A \land x \in B\}$
 
-![[Pasted image 20260823221149.png]]
+![Intersección de conjuntos](../Adjuntos/Pasted%20image%2020260823221149.png)
 
 $A \cap B = \{2, 4\}$
 

@@ -1,4 +1,4 @@
-	# Valor absoluto
+# Valor absoluto
 
 El valor absoluto transforma un número a su valor no negativo; es decir, toma su magnitud sin considerar el signo.
 
@@ -207,7 +207,7 @@ $$
 
 Como el resultado de $f(x)=|x|$ siempre es no negativo, su gráfica tiene forma de «V».
 
-![Gráfica del valor absoluto](../Adjuntos/Pasted%20image%2020261208204611.png)
+![[Pasted image 20261208204611.png]]
 
 Su fórmula es:
 

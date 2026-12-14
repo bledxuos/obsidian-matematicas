@@ -107,10 +107,8 @@ Los casos son:
    y = x^2 + 5x + 6
    $$
    al factorizar, se obtiene:
-   $$
-   x_1 = -3 \mid x_2 = -2
-   $$
-2. **Una solución:** ocurre cuando al factorizar se obtiene el mismo valor dos veces. Por ejemplo:
+   - $x_1 = -3 \mid x_2 = -2$
+1. **Una solución:** ocurre cuando al factorizar se obtiene el mismo valor dos veces. Por ejemplo:
    - $y = x^2 + 4x + 4$
    al factorizar:
    - $x_1 = -2 \mid x_2 = -2$

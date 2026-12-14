@@ -25,7 +25,7 @@ $$
 L \cdot L = L^2
 $$
 
-![[Pasted image 20260723190614.png]]
+![Área del cuadrado](../Adjuntos/Pasted%20image%2020260723190614.png)
 
 ### Rectángulo
 
@@ -35,7 +35,7 @@ $$
 A = B \cdot H
 $$
 
-![[Pasted image 20260723191429.png]]
+![Área del rectángulo](../Adjuntos/Pasted%20image%2020260723191429.png)
 
 ### Triángulo
 
@@ -45,7 +45,7 @@ $$
 A = \frac{b \cdot h}{2}
 $$
 
-![[Pasted image 20260723214055.png]]
+![Área del triángulo](../Adjuntos/Pasted%20image%2020260723214055.png)
 
 Si es un triángulo isósceles, acutángulo u otro tipo diferente de triángulo rectángulo, primero encuentra su altura y luego aplica la fórmula. Para encontrar la altura puedes usar el teorema de Pitágoras:
 
@@ -57,11 +57,11 @@ $$
 
 Un triángulo rectángulo puede verse como la mitad de un rectángulo. Si duplicas y reflejas el triángulo, obtienes un rectángulo:
 
-![[Pasted image 20260723214301.png]]
+![Triángulo como mitad de un rectángulo](../Adjuntos/Pasted%20image%2020260723214301.png)
 
 En triángulos no rectángulos también se puede trazar la altura para formar triángulos rectángulos y aplicar la misma lógica.
 
-![[Pasted image 20260723215259.png]]
+![Triángulo descompuesto en rectángulos](../Adjuntos/Pasted%20image%2020260723215259.png)
 
 En conclusión: el área del triángulo es la mitad del área de un rectángulo equivalente.[^1]
 
@@ -82,7 +82,7 @@ Donde:
   $$
 - $a$, $b$, $c$: lados del triángulo.
 
-![[Pasted image 20260723222622.png]]
+![Fórmula de Herón](../Adjuntos/Pasted%20image%2020260723222622.png)
 
 [^1]: Es como el meme: «Todos los caminos llevan a Roma»; aquí, muchos caminos llevan al rectángulo.
 
@@ -101,7 +101,7 @@ Donde:
 
 Para calcular su perímetro, multiplica la longitud de un lado por $4$ ($L \cdot 4$).
 
-![[Rombo|86]]
+![Rombo](../Excalidraw/Rombo.md)
 
 ## Romboide
 
@@ -171,7 +171,7 @@ $$
 
 Donde $n$ es la cantidad de lados del polígono.
 
-![[Pasted image 20260725223612.png]]
+![Polígono regular](../Adjuntos/Pasted%20image%2020260725223612.png)
 
 ---
 
@@ -179,7 +179,7 @@ Donde $n$ es la cantidad de lados del polígono.
 
 Si una circunferencia es tangente a una recta, el radio en el punto de tangencia forma un ángulo de $90°$ con la recta:
 
-![[Pasted image 20260918172337.png|192]]
+![Circunferencia tangente](../Adjuntos/Pasted%20image%2020260918172337.png)
 
 En algunos problemas, se puede descomponer la figura en triángulos ($a, b, c, \ldots$) y sumar sus áreas. Por ejemplo:
 
@@ -237,6 +237,6 @@ $$
 
 # Figuras geométricas
 
-![[Figuras geometricas|712]]
+![Figuras geométricas](../Excalidraw/Figuras%20geometricas.md)
 
 [^2]: Los prismas son figuras tridimensionales con largo, alto y ancho.

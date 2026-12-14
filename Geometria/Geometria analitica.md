@@ -87,7 +87,7 @@ $$
 A_e = \pi \cdot a \cdot b
 $$
 
-![[Pasted image 20260905171630.png]]
+![Elipse](../Adjuntos/Pasted%20image%2020260905171630.png)
 
 ### Hipérbolas
 
@@ -101,4 +101,4 @@ Donde:
 
 - $k$ es la constante.
 
-![[Pasted image 20260905172143.png]]
+![Hipérbola](../Adjuntos/Pasted%20image%2020260905172143.png)

@@ -40,7 +40,8 @@ $m^3$ = m $\cdot$ m $\cdot$ m
    Esto aplica para cualquier proceso matemático que se este haciendo dentro del paréntesis, séase suma, resta, multiplicación, división, raíces, logaritmos, etc.
 6. Si tienes potencia 0, el producto es 1: $3^0=1$  
 
-# Reglas de las raices
+# Reglas de las raíces
+
 
 ---
 # Ecuaciones

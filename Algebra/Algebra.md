@@ -88,7 +88,7 @@ Es como la raíz, pero ahora buscamos al índice, donde:
 Por ejemplo: $\log_3{9}=2$, el resultado es 2 ya que si elevamos 3 al cuadrado, obtendremos 9.
 ### Condiciones
 z > 0 
-
+z $\nonq$
 
 ---
 # Ecuaciones

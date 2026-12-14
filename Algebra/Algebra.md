@@ -81,7 +81,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
    Ejemplo de suma: $4\sqrt[x]{y} + 5\sqrt[x]{y} = 4+5\sqrt[x]{y}=9\sqrt[x]{y}$ 
 ## Logaritmos
 Estos nos permiten encontrar la potencia de un termino cuando tenemos la base y el resultado de dicha potencia, permiten bajar las potencias y mas:
-$\log_z{y}=x$ 
+$\log_z{y}=x$ $\leftirghtarrow$ 
 Es como la raíz, pero ahora buscamos al índice, donde:
 - z es la base del logaritmo.
 - y es el resultado de haber elevado x veces a y. También se conoce como argumento.
@@ -138,9 +138,9 @@ Bajo la misma ecuación se obtiene la formula cuadrática despejando x:
 + Se usa raíz para quitar la potencia de x: $x+\frac{b}{a}=±\frac{\sqrt{b^2-4ac}}{2a}$ 
 + Por ultimo, se despeja x: $x=\frac{-b±\sqrt{b^2-4ac}}{2a}$  
 De ahí nace la mítica formula cuadrática, la cual tiene el discriminante ($\sqrt{b^2-4ac}$) nos permite saber la cantidad de soluciones que tiene la ecuación:
-	1. Si el discriminante es mayor a 0 (x>0), hay 2 soluciones distintas.
-	2. Si el discriminante es 0, tiene una solución posible.
-	3. Si el discriminante es menor a 0 (x<0), no tiene soluciones reales.
+1. Si el discriminante es mayor a 0 (x>0), hay 2 soluciones distintas.
+2. Si el discriminante es 0, tiene una solución posible.
+3. Si el discriminante es menor a 0 (x<0), no tiene soluciones reales.
 
 
 

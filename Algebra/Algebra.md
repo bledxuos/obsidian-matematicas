@@ -51,7 +51,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
 - Signo radical: Es el signo de la raíz y señala la operación.
 - Radicando: Es el numero que se extrae de la raíz.
 - Vinculo: Este agrupa el radicando.
-- Resultado: Es la raíz o el resultado 
+- Resultado: Es la raíz o el resultado que elevado al numero que indique el índice da como resultado el radicando.
 
 ---
 # Ecuaciones

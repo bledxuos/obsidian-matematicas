@@ -65,7 +65,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
 - Mecánicas:
   - Si tenemos una multiplicación dentro del radicando, entonces podemos separarle o juntarle: $\sqrt[x]{ya}=\sqrt[x]{y}\sqrt[x]{a}$
     Como condición, si o si debe ser una multiplicación y ambos índices deben ser iguales.
-  - Si se tiene una división y las raíces tienen el mismo índice, se pueden juntar o separar: $\sqrt{\frac{2}{a}}$  
+  - Si se tiene una división y las raíces tienen el mismo índice, se pueden juntar o separar: $\sqrt{\frac{y}{a}}$  
 
 ---
 # Ecuaciones

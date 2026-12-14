@@ -1,21 +1,28 @@
-¿Qué son los ángulos?
-Es la unión de dos semirrectas que forman una figura.
-De los ángulos se tienen 2 formas de ángulos;
-	 x<90°: Son conocidos como los ángulos *agudos*
-	 90°: Son los *ángulos* rectos.
-	 90° < x < 180°: Estos son los dichosos ángulos obtusos.
+# Ángulos
 
+## ¿Qué son los ángulos?
 
-## Angulos suplementarios
+Un ángulo es la abertura formada por la unión de dos semirrectas que parten de un mismo vértice.
 
-Dentro de las figuras geométricas, tenemos los dichosos ángulos suplementarios, los cuales *siempre* su suma dará 180°, es decir:
-$$\alpha+ \beta = 180°     $$
+Según su medida, los ángulos se clasifican así:
+
+- $x < 90°$: ángulo **agudo**.
+- $x = 90°$: ángulo **recto**.
+- $90° < x < 180°$: ángulo **obtuso**.
+
+## Ángulos suplementarios
+
+Dentro de las figuras geométricas, los ángulos suplementarios son aquellos cuya suma siempre da $180°$:
+
+$$
+\alpha + \beta = 180°
+$$
 
 Imagen de referencia:
 ![[Pasted image 20261119183124.png]]
-Cuando se dice "recta" hace referencia a la línea de una figura.
-A su vez, al momento de sumar, se tiene en cuenta el valor de los ángulos, mas no se suman de forma individual.
 
-## Angulos complementarios
+Cuando se menciona una «recta», se hace referencia a la línea que forma la figura. Al momento de sumar, se tiene en cuenta el valor total de los ángulos.
 
-Con la sumatoria de sus ángulos dará 90°
+## Ángulos complementarios
+
+Los ángulos complementarios son aquellos cuya suma da $90°$.

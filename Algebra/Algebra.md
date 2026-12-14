@@ -45,7 +45,7 @@ $m^3$ = m $\cdot$ m $\cdot$ m
 Las raíces lo que se encargan de hacer es de encontrar la potencia de un numero: $\sqrt {4}=2$
 La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4, que es precisamente lo que busca la raíz.
 ### Partes de la raíz
-
+![[Drawing 2026-12-14 14.59.03.excalidraw]]
 
 ---
 # Ecuaciones

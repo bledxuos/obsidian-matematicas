@@ -41,3 +41,10 @@ usage: '{"usedTokens":56437,"contextWindow":200000,"updatedAt":1797290467104}'
 - Notas vacías (sin contenido que corregir): [[Calculo/Funciones/reglas de sustitución y acatamiento de procesos matematicos]], [[Estadistica/Combinaciones y permutaciones/Permutación/permutación lineal]], [[Estadistica/Combinaciones y permutaciones/Permutación/Permutación con repetición]], [[Estadistica/Combinaciones y permutaciones/Permutación/Permutación con k menor que n]], [[Estadistica/Combinaciones y permutaciones/Permutación/Permutación circular]], [[Estadistica/Combinaciones y permutaciones/Permutación/nos permite ordenar las secuencias dadas]].
 <!-- copilot-message {"tools":["glob (search)","read (read): Algebra/Algebra.md","read (read): Algebra/Valor absoluto.md","read (read): Links para estudiar pal icfes.md","read (read): Calculo/Introducción al calculo.md","read (read): Geometria/Geometria analitica.md","read (read): Conjuntos/Conjuntos.md","read (read): Calculo/Funciones/Funciones y Ecuaciones.md","read (read): Calculo/Funciones/formula general.md","read (read): Calculo/Funciones/metodo de despeje.md","read (read): Calculo/Funciones/reglas de sustitución y acatamiento de procesos matematicos.md","read (read): Estadistica/Probabilidad.md","read (read): Conjuntos/Pertenencia.md","read (read): Geometria/Perímetros, Áreas y Volúmenes.md","read (read): Geometria/Trigonometria/Angulos.md","read (read): Geometria/Trigonometria/Funciones trigonométricas.md","read (read): Geometria/Trigonometria/Ley del Seno Y Coseno.md","read (read): Estadistica/Combinaciones y permutaciones/Combinación/Combinación.md","read (read): Estadistica/Combinaciones y permutaciones/Permutación/Permutación.md","read (read): Estadistica/Combinaciones y permutaciones/Permutación/permutación lineal.md","[21 more tool calls]"]} -->
 [Timestamp: 2026/12/14 18:14:09]
+
+**user**: Ayudame adaptando los bloques matematicos a github
+<!-- copilot-message {"notes":["Calculo/Funciones/Funciones y Ecuaciones.md"]} -->
+[Timestamp: 2026/12/14 18:28:38]
+
+**ai**: 
+[Timestamp: 2026/12/14 18:28:38]

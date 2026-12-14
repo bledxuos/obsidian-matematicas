@@ -42,7 +42,9 @@ Otra forma es representar los puntos en una gráfica.
 
 ### Función lineal
 
-- $y = mx + b$
+$$
+y = mx + b
+$$
 
 Donde:
 
@@ -53,7 +55,9 @@ Para calcular $m$ se usa la diferencia de $y$ y de $x$:
 
 $\Delta y = y_2 - y_1$ y $\Delta x = x_2 - x_1$
 
-- $m = \frac{\Delta y}{\Delta x}$
+$$
+m = \frac{\Delta y}{\Delta x}
+$$
 
 - Si $m > 0$: la pendiente sube de izquierda a derecha.
 - Si $m = 0$: la recta es horizontal.
@@ -61,7 +65,9 @@ $\Delta y = y_2 - y_1$ y $\Delta x = x_2 - x_1$
 
 Para hallar $b$, se observa el punto donde la recta corta al eje $y$. También se puede despejar:
 
-- $b = y - mx$
+$$
+b = y - mx
+$$
 
 ![[Pasted image 20260903223250.png|293]]
 
@@ -69,7 +75,9 @@ Para hallar $b$, se observa el punto donde la recta corta al eje $y$. También s
 
 Fórmula:
 
-- $y = ax^2 + bx + c$
+$$
+y = ax^2 + bx + c
+$$
 
 - Si $a > 0$: la parábola abre hacia arriba (forma de «U»).
 - Si $a < 0$: la parábola abre hacia abajo (forma de «n»).
@@ -78,28 +86,42 @@ Esta función permite encontrar el punto más alto o más bajo de la parábola, 
 
 Para calcular el valor de $x$ del vértice se usa:
 
-- $x = \frac{-b}{2a}$
+$$
+x = \frac{-b}{2a}
+$$
 
 #### Raíces o ceros
 
 Al analizar una función cuadrática, puede ocurrir que:
 
-- $f(x) = y = 0$
+$$
+f(x) = y = 0
+$$
 
 Esto permite encontrar los puntos donde la parábola corta al eje $x$. Para saber si la parábola tiene una, dos o ninguna solución real, se puede resolver mediante la [[formula general]] o cualquier otro [[metodo de despeje]].
 
 Los casos son:
 
 1. **Dos soluciones:** si tenemos la ecuación
-   - $y = x^2 + 5x + 6$
+   $$
+   y = x^2 + 5x + 6
+   $$
    al factorizar, se obtiene:
-   - $x_1 = -3 \mid x_2 = -2$
+   $$
+   x_1 = -3 \mid x_2 = -2
+   $$
 2. **Una solución:** ocurre cuando al factorizar se obtiene el mismo valor dos veces. Por ejemplo:
-   - $y = x^2 + 4x + 4$
+   $$
+   y = x^2 + 4x + 4
+   $$
    al factorizar:
-   - $x_1 = -2 \mid x_2 = -2$
+   $$
+   x_1 = -2 \mid x_2 = -2
+   $$
 3. **No tiene solución real:** se identifica fácilmente con la fórmula general. Si el discriminante
-   - $\sqrt{b^2 - 4ac}$
+   $$
+   \sqrt{b^2 - 4ac}
+   $$
    da un valor negativo, no tendrá solución dentro de los números reales ($\mathbb{R}$), ya que involucra números complejos.
 
 ### Relaciones de Vieta
@@ -108,11 +130,15 @@ Son formas rápidas de relacionar las soluciones con los coeficientes de la ecua
 
 Para la **suma de las soluciones**:
 
-- $x_1 + x_2 = \frac{-b}{a}$
+$$
+x_1 + x_2 = \frac{-b}{a}
+$$
 
 Para el **producto de las soluciones**:
 
-- $x_1 \cdot x_2 = \frac{c}{a}$
+$$
+x_1 \cdot x_2 = \frac{c}{a}
+$$
 
 ![[Pasted image 20260903223453.png|176]]
 
@@ -120,7 +146,9 @@ Para el **producto de las soluciones**:
 
 Fórmula:
 
-- $f(x) = ax^3$
+$$
+f(x) = ax^3
+$$
 
 - Si $a > 0$: la gráfica crece de izquierda a derecha.
 - Si $a < 0$: la gráfica decrece de izquierda a derecha.
@@ -145,7 +173,9 @@ Donde $A(x)$ representa el área asociada y se relaciona con el logaritmo natura
 
 Si se conoce el área y se quiere hallar $x$, se usa la función exponencial:
 
-- $x = e^{A(x)}$
+$$
+x = e^{A(x)}
+$$
 
 ![[Pasted image 20260903224156.png|336]]
 
@@ -155,7 +185,9 @@ Las funciones son, en esencia, una «máquina» que sigue ciertas reglas: ingres
 
 Por ejemplo:
 
-- $f(x) = 23x^2 + 3$
+$$
+f(x) = 23x^2 + 3
+$$
 
 Si cambiamos el valor de $x$, obtendremos un resultado que puede graficarse:
 
@@ -167,11 +199,11 @@ Si cambiamos el valor de $x$, obtendremos un resultado que puede graficarse:
 
 En este caso, es una función cuadrática con $a > 0$, por lo que su gráfica forma una parábola cóncava hacia arriba.
 
-- $f(x) = y$
+$$
+f(x) = y
+$$
 
 En resumen: la variable dependiente depende de la variable independiente.
-
-----
 
 [^1]: Dominio: conjunto de valores de entrada permitidos para $x$.
 [^2]: Rango: conjunto de valores de salida que toma la función.

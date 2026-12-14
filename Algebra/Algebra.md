@@ -36,6 +36,7 @@ $m^3$ = m $\cdot$ m $\cdot$ m
 4. Paréntesis con potencia: Lo que haces es multiplicar los exponentes que estén *dentro* del paréntesis con el exponente del paréntesis:
    $(x^a)^b$ = $x^{ab}$
 	Si tenes una suma o resta dentro del paréntesis, no repartes el exponente, primero resuelves la suma o resta, después con su resultado, siempre y cuando no quede con suma o resta, multiplicas los exponentes.
+5. 
 
 ---
 # Ecuaciones

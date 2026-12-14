@@ -61,7 +61,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
   - Si $y<0$ y x es par, su raíz no es un numero real, es un numero imaginario ($\mathbb{i}$).
     Por ejemplo: $\sqrt{-4}=2\mathbb{i}$.
   - Si $y=0$ su raíz será 0.
-    
+    Por ejemplo: 
 
 ---
 # Ecuaciones

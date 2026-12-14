@@ -56,7 +56,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
 - Condiciones:
   - Si $y > 0$, entonces su raíz (z) es un numero real positivo: $z^x=y$. 
   Por ejemplo: $\sqrt{4}= 2^2=4$
-  
+  - 
 
 ---
 # Ecuaciones

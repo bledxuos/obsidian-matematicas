@@ -95,7 +95,7 @@ z no puede ser 1
 3. $\log_z{(y\cdot v)} = \log_z{y}+\log_z{v}$  Para usar esta propiedad, si o si deben tener la misma base, no se puede separa el logaritmo si su interior tiene una suma o resta: $\log_z{(y\pm v)}$ 
 4. $\log_z{\frac {y}{v}} = \log_z{y} - \log_z{v}$ 
 5. $\log_z{y^b}= b\log_z{y}$
-6. $\log_z{y} = \frac{\log_b{y}}{\log_b{z}}$ Esta propiedad se conoce como cambio de base, donde al
+6. $\log_z{y} = \frac{\log_b{y}}{\log_b{z}}$ Esta propiedad se conoce como cambio de base, donde la base 
 ---
 # Ecuaciones
 Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser pupirinices, con la llegada de las variables a las ecuaciones aritméticas que íbamos manejando. Pasamos de tener una igualdad matemáticas entre dos expresiones (a=b ; 2+2=4) a tener ahora incógnitas o variables dentro de las expresiones, las cuales pueden tomar cualquier valor (Conjunto solución) y se representan por medio de las letras, usualmente son: x, y, z.

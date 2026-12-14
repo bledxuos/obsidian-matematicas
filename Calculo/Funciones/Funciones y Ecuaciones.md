@@ -86,9 +86,7 @@ Esta función permite encontrar el punto más alto o más bajo de la parábola, 
 
 Para calcular el valor de $x$ del vértice se usa:
 
-$$
-x = \frac{-b}{2a}
-$$
+- $x = \frac{-b}{2a}$
 
 #### Raíces o ceros
 

@@ -169,13 +169,11 @@ Dentro de las hipérbolas también se puede estudiar el área bajo la curva. Por
 
 Donde $A(x)$ representa el área asociada y se relaciona con el logaritmo natural:
 
-$A(x) = \ln(x)$
+- $A(x) = \ln(x)$
 
 Si se conoce el área y se quiere hallar $x$, se usa la función exponencial:
 
-$$
-x = e^{A(x)}
-$$
+- $x = e^{A(x)}$
 
 ![[Pasted image 20260903224156.png|336]]
 

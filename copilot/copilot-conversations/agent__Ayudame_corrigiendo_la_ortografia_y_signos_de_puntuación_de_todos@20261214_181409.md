@@ -69,3 +69,10 @@ Si quieres, aplico el mismo formato de bloques matemáticos compatibles con GitH
 Si vas a publicar estas notas en GitHub, también ten en cuenta que los wikilinks (`[[...]]`) y embeds (`![[...]]`) son de Obsidian y no los renderiza GitHub igual.
 <!-- copilot-message {"tools":["grep (search): .","grep (search): Geometria","grep (search): Estadistica","grep (search): Conjuntos","read (read): Geometria/Geometria analitica.md"]} -->
 [Timestamp: 2026/12/14 18:30:33]
+
+**user**: Si, lo tengo en cuenta y puedes hacer esa adaptacion en la carpeta de conjuntos?
+<!-- copilot-message {"notes":["Calculo/Funciones/Funciones y Ecuaciones.md"]} -->
+[Timestamp: 2026/12/14 18:32:08]
+
+**ai**: 
+[Timestamp: 2026/12/14 18:32:08]

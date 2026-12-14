@@ -48,7 +48,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
 ![[Partes de la raíz]]
 
 - Índice: Indica cuantas veces ese numero debe multiplicarse por si mismo para crear el radicando.
-- Signo radical: Es el signo de la raíz y señala la operación, si el índice es 2, no se pone, por eso es com
+- Signo radical: Es el signo de la raíz y señala la operación, si el índice es 2, no se pone, por eso es común ver raíces sin 
 - Radicando: Es el numero que se extrae de la raíz.
 - Vinculo: Este agrupa el radicando.
 - Resultado: Es la raíz o el resultado que elevado al numero que indique el índice da como resultado el radicando.

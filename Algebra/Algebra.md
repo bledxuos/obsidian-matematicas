@@ -84,7 +84,8 @@ $\log_z{y}=x$
 Es como la raíz, pero ahora buscamos al índice, donde:
 - z es la base del logaritmo.
 - y es el resultado de haber elevado x veces a y.
-- x es la potencia que buscamos
+- x es la potencia que buscamos.
+Por
 
 ---
 # Ecuaciones

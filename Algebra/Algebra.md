@@ -74,7 +74,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
         Pero si $y<0$ y x es impar, se mantendrá su signo: $\sqrt[x]{-y^x} =-y$
         Pero si $y<0$ y x es par, la raíz tendrá valor absoluto: $\sqrt[x]{-y^x}=|-y|=y$
     * El proceso de simplificar los índices nace ya que los índices pueden ser representados también como una división, permitiendo aplicar sus propiedades: $\sqrt[x]{y^b}= y^{\frac{b}{x}}$, por eso la propiedades 1 a 2 de las propiedades de los índices se simplifican.
-    * Por ultimo, es posible ver aberraciones donde en el índice hayan operaciones como sumas, restas, potencias, etc. Puede pasar, en caso de, la resuelves primero y después resuelves la raíz: $\sqrt[x-b]{y}$ o $\sqrt[xb]{y}$ o $\sqrt[x^b]{y}$ o $\sqrt[\frac{x}{b}]{y}$ o $\sqrt[x^b]{y}$ o $\sqrt[x]{y  
+    * Por ultimo, es posible ver aberraciones donde en el índice hayan operaciones como sumas, restas, potencias, etc. Puede pasar, en caso de, la resuelves primero y después resuelves la raíz: $\sqrt[x-b]{y}$ o $\sqrt[xb]{y}$ o $\sqrt[x^b]{y}$ o $\sqrt[\frac{x}{b}]{y}$ o $\sqrt[x^b]{y}$ o $\sqrt[\log{x}]{y  
 5. Si sumas o restas las raíces, lo que haces es sumar o restar sus raíces, siempre y cuando tengan el mismo índice y radicando: $s\sqrt[x]{y}\pm i\sqrt[x]{y} = (s\pm i)\sqrt[x]{y}$ 
    Ejemplo de resta: $3\sqrt[x]{y} - 4\sqrt[x]{y} = 3-4\sqrt[x]{y} = \sqrt[x]{y}$
    Ejemplo de suma: $4\sqrt[x]{y} + 5\sqrt[x]{y} = 4+5\sqrt[x]{y}=9\sqrt[x]{y}$ 

@@ -59,9 +59,7 @@ Donde el valor de x dara 0 como resultado de la función (osea del valor "y"). E
 2. Tiene ==una== solución: Sucede cuando al haber factorizado, sus resultados son el mismo o directamente solo da uno, por ejemplo:  $$ y = x^2 + 4x + 4 $$
    Al haberle factorizado nos dara el siguiente resultado: $$ x_1 = 2 | x_2 = 2 $$
    En el cual, los dos valores siguen siendo el mismo.
-$$
 3. ==No== tiene solución: Para este tipo de casos se identifica mas sencillamente con una formula general, ya que en la parte de la raíz, si el resultado de: $$\sqrt{b^2 - 4ac} $$
-$$
    Nos da un valor negativo, como -2, -3, -5... No tendrá solución dentro de los números reales ($\mathbb {R}$) ya que involucra los números imaginarios ($\mathbb{I}$).
 ### Relaciones de Vieta
 Son formas rápidas que te permiten encontrar las soluciones de una forma mas rapida, la primera formula es: Si quieres saber el resultado de la **suma de sus soluciones** 

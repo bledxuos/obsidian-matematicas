@@ -63,7 +63,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
   4. Si $y=0$ su raíz será 0.
     Por ejemplo: $\sqrt{0}=0$ 
 - Mecánicas:
-  1. Si tenemos una multiplicación dentro del radicando, entonces podemos separarle o juntarle: $\sqrt[x]{ya}=\sqrt[x]{y}\sqrt[x]{a}$
+  1. Si tenemos una multiplicación dentro del radicando, entonces podemos separarle o juntarle: $\sqrt[x]{ya}=\sqrt[x]{y}\cdot\sqrt[x]{a}$
     Como condición, si o si debe ser una multiplicación y ambos índices deben ser iguales.
   2. Si se tiene una división y las raíces tienen el mismo índice, se pueden juntar o separar: $\sqrt[x]{\frac{y}{a}}= \frac{\sqrt[x]{y}}{\sqrt[x]{a}}$ 
   3. Si tienes una raíz dentro de otra raíz, multiplicas sus índices: $\sqrt[x]{\sqrt[b]{y}}=\sqrt[xb]{y}$ 

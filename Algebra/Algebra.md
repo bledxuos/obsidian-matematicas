@@ -83,7 +83,7 @@ Estos nos permiten encontrar la potencia de un termino cuando tenemos la base y 
 $\log_z{y}=x$
 Es como la raíz, pero ahora buscamos al índice, donde:
 - z es la base del logaritmo.
-- y es el resultado de haber elevado x veces 
+- y es el resultado de haber elevado x veces a y
 
 ---
 # Ecuaciones

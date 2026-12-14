@@ -58,9 +58,9 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
     Por ejemplo: $\sqrt{4}= 2^2=4$
   2. Si $y < 0$ y x es impar, su raíz (z) es un numero real negativo: $z^x=-y$
     Por ejemplo: $\sqrt[3]{-27}=-3$, ya que $(-3)^3=-27$.
-  - Si $y<0$ y x es par, su raíz no es un numero real, es un numero imaginario ($\mathbb{i}$).
+  3. Si $y<0$ y x es par, su raíz no es un numero real, es un numero imaginario ($\mathbb{i}$).
     Por ejemplo: $\sqrt{-4}=2\mathbb{i}$.
-  - Si $y=0$ su raíz será 0.
+  4. Si $y=0$ su raíz será 0.
     Por ejemplo: $\sqrt{0}=0$ 
 - Mecánicas:
   - Si tenemos una multiplicación dentro del radicando, entonces podemos separarle o juntarle: $\sqrt[x]{ya}=\sqrt[x]{y}\sqrt[x]{a}$

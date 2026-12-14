@@ -23,7 +23,7 @@ Para la división restas los exponentes de la misma variable y divides o simplif
 Como dice el titulo, los términos y elementos suelen estar acompañados por el numero 1: $x$ = $1x$ $\mid$ $m + n + c$ = $1m + 1n + 1c$
 
 # El trio
-Los llame así ya que literalmente los 3 se complementan entre si, el exponente busca saber el producto de haber multiplicado tantas veces x numero, las raíces buscan revertir el proceso de la po
+Los llame así ya que literalmente los 3 se complementan entre si, el exponente busca saber el producto de haber multiplicado tantas veces x numero, las raíces buscan revertir el proceso de la potencia y los logaritmos 
 ## exponentes
 Los vemos como un numero que esta en la parte superior derecha de un elemento (como en la imagen), los exponentes indican cuantas veces vamos a multiplicar ese elemento por si mismo:
 $3^2$ = 3 $\cdot$ 3 = 9

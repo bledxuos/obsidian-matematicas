@@ -86,7 +86,7 @@ Es como la raíz, pero ahora buscamos al índice, donde:
 - y es el resultado de haber elevado x veces a y. También se conoce como argumento.
 - x es la potencia que buscamos.
 Por ejemplo: $\log_3{9}=2$, el resultado es 2 ya que si elevamos 3 al cuadrado, obtendremos 9.
-Al momento de leer los log, los leemos de la siguiente manera: "logaritmo en base z de y es igual a x"
+Al momento de leer los log, los leemos de la siguiente manera: "logaritmo en base z de y es igual a x" o "logaritmo de x"
 ### Condiciones
 z > 0 
 z no puede ser 1

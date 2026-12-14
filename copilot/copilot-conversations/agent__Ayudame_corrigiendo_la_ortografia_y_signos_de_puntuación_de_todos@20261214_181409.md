@@ -55,3 +55,10 @@ usage: '{"usedTokens":64079,"contextWindow":200000,"updatedAt":1797290983277}'
 Si quieres, aplico el mismo formato de bloques matemáticos compatibles con GitHub al resto de notas de la bóveda.
 <!-- copilot-message {"tools":["grep (search): Calculo/Funciones/Funciones y Ecuaciones.md","read (read): Calculo/Funciones/Funciones y Ecuaciones.md","write (edit): Calculo/Funciones/Funciones y Ecuaciones.md"]} -->
 [Timestamp: 2026/12/14 18:28:38]
+
+**user**: Si, hazlo en todos los archivos tambien porfavor
+<!-- copilot-message {"notes":["Calculo/Funciones/Funciones y Ecuaciones.md"]} -->
+[Timestamp: 2026/12/14 18:30:33]
+
+**ai**: 
+[Timestamp: 2026/12/14 18:30:33]

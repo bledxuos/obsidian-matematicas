@@ -86,7 +86,7 @@ Es como la raíz, pero ahora buscamos al índice, donde:
 - y es el resultado de haber elevado x veces a y.
 - x es la potencia que buscamos.
 Por ejemplo: $\log_3{9}=2$, el resultado es 2 ya que si elevamos 3 al cuadrado, obtendremos 9.
-Al momento de leer las rai
+Al momento de leer los log, los leemos de la siguiente man
 ### Condiciones
 z > 0 
 z no puede ser 1

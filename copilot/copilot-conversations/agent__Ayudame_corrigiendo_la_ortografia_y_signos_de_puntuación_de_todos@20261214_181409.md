@@ -83,3 +83,10 @@ Si vas a publicar estas notas en GitHub, también ten en cuenta que los wikilink
 Nota: en GitHub se pierde el ancho que Obsidian permitía en los embeds (por ejemplo `|502`), pero los enlaces e imágenes funcionan correctamente. Obsidian también reconoce estos enlaces/imágenes Markdown.
 <!-- copilot-message {"tools":["read (read): Conjuntos/Conjuntos.md","read (read): Conjuntos/Pertenencia.md","glob (search)","edit (edit): Conjuntos/Conjuntos.md"]} -->
 [Timestamp: 2026/12/14 18:32:08]
+
+**user**: Has esa adaptación de las imagenes y archivos multimedia agregados en cada archivo porfavor
+<!-- copilot-message {"notes":["Calculo/Funciones/Funciones y Ecuaciones.md"]} -->
+[Timestamp: 2026/12/14 18:34:04]
+
+**ai**: 
+[Timestamp: 2026/12/14 18:34:04]

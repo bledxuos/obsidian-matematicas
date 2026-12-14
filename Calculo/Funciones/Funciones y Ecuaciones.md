@@ -94,9 +94,7 @@ $$
 
 Al analizar una función cuadrática, puede ocurrir que:
 
-$$
-f(x) = y = 0
-$$
+- $f(x) = y = 0$
 
 Esto permite encontrar los puntos donde la parábola corta al eje $x$. Para saber si la parábola tiene una, dos o ninguna solución real, se puede resolver mediante la [[formula general]] o cualquier otro [[metodo de despeje]].
 

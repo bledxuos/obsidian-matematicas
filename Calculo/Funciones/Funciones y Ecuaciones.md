@@ -159,7 +159,7 @@ $$
 
 Fórmula:
 
-$f(x) = \frac{1}{x}, \quad x \neq 0$
+- $f(x) = \frac{1}{x}, \quad x \neq 0$
 
 Es una curva que se ubica en cuadrantes opuestos del plano cartesiano. Si decrece de izquierda a derecha en los cuadrantes correspondientes, se relaciona con una proporcionalidad inversa.
 

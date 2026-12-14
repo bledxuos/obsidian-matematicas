@@ -37,7 +37,7 @@ $m^3$ = m $\cdot$ m $\cdot$ m
    $(x^a)^b$ = $x^{ab}$
 	Si tenes una suma o resta dentro del paréntesis, no repartes el exponente, primero resuelves la suma o resta, después con su resultado, siempre y cuando no quede con suma o resta, multiplicas los exponentes.
 5. Cuando hay un paréntesis con diferentes términos, lo que se hace es usar la propiedad distributiva y elevas cada numero a esa potencia: $(ab^2)^2=a^2b^4$ 
-   Esto aplica para cualquier proceso matemático que se este haciendo dentro del parentesis, sease suma, resta, multiplicación, división, raíces, logaritmos, etc.
+   Esto aplica para cualquier proceso matemático que se este haciendo dentro del paréntesis, sease suma, resta, multiplicación, división, raíces, logaritmos, etc.
 6. Si tienes potencia 0, el producto es 1: $3^0=1$  
 
 ---

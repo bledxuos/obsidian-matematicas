@@ -103,9 +103,7 @@ Esto permite encontrar los puntos donde la parábola corta al eje $x$. Para sabe
 Los casos son:
 
 1. **Dos soluciones:** si tenemos la ecuación
-   $$
-   y = x^2 + 5x + 6
-   $$
+   - $y = x^2 + 5x + 6$
    al factorizar, se obtiene:
    - $x_1 = -3 \mid x_2 = -2$
 1. **Una solución:** ocurre cuando al factorizar se obtiene el mismo valor dos veces. Por ejemplo:

@@ -42,7 +42,7 @@ $m^3$ = m $\cdot$ m $\cdot$ m
 6. Si tienes potencia 0, el producto es 1: $3^0=1$  
 
 ## Raíces
-Las ra
+Las raíces lo que se encargan de ahc
 
 ---
 # Ecuaciones

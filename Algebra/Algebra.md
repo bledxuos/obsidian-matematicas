@@ -90,7 +90,7 @@ Por ejemplo: $\log_3{9}=2$, el resultado es 2 ya que si elevamos 3 al cuadrado, 
 z > 0 
 z no puede ser 1
 ### Propiedades
-1. $\log_z{1}=0$ sucede que al tener como resultado de la potencia 1, ps e 
+1. $\log_z{1}=0$ sucede que al tener como resultado de la potencia 1, ps la base fue elevada a 0. 
 
 ---
 # Ecuaciones

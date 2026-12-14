@@ -7,7 +7,7 @@ model: '{"baseModelId":"opencode/big-pickle","effort":null}'
 tags:
   - copilot-conversation
 topic: "Ortografía y puntuación de archivos"
-usage: '{"usedTokens":56437,"contextWindow":200000,"updatedAt":1797290467104}'
+usage: '{"usedTokens":64079,"contextWindow":200000,"updatedAt":1797290983277}'
 ---
 
 **user**: Ayudame corrigiendo la ortografia y signos de puntuación de todos los archivos por favor, de ser necesario, dales cohesion, te doy todos los permisos que necesites
@@ -46,6 +46,12 @@ usage: '{"usedTokens":56437,"contextWindow":200000,"updatedAt":1797290467104}'
 <!-- copilot-message {"notes":["Calculo/Funciones/Funciones y Ecuaciones.md"]} -->
 [Timestamp: 2026/12/14 18:28:38]
 
-**ai**: 
-<!-- copilot-message {"tools":["grep (search): Calculo/Funciones/Funciones y Ecuaciones.md","read (read): Calculo/Funciones/Funciones y Ecuaciones.md"]} -->
+**ai**: Adapté los bloques matemáticos de [[Calculo/Funciones/Funciones y Ecuaciones]] para que se vean bien en GitHub (y sigan funcionando en Obsidian):
+
+- Los bloques `$$ ... $$` quedaron en líneas propias, con línea en blanco antes y después.
+- Las expresiones en línea se mantuvieron como `$...$`.
+- Aproveché para dejar aplicada la versión corregida de esa nota (había quedado una versión anterior sin los ajustes de ortografía).
+
+Si quieres, aplico el mismo formato de bloques matemáticos compatibles con GitHub al resto de notas de la bóveda.
+<!-- copilot-message {"tools":["grep (search): Calculo/Funciones/Funciones y Ecuaciones.md","read (read): Calculo/Funciones/Funciones y Ecuaciones.md","write (edit): Calculo/Funciones/Funciones y Ecuaciones.md"]} -->
 [Timestamp: 2026/12/14 18:28:38]

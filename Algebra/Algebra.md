@@ -63,7 +63,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
   - Si $y=0$ su raíz será 0.
     Por ejemplo: $\sqrt{0}=0$ 
 - Mecánicas:
-  - Si tenemos una multipli$\sqrt[x]{ya}=\sqrt[x]{y}\sqrt[x]{a}$
+  - Si tenemos una multiplicacó$\sqrt[x]{ya}=\sqrt[x]{y}\sqrt[x]{a}$
 
 ---
 # Ecuaciones

@@ -130,15 +130,11 @@ Son formas rápidas de relacionar las soluciones con los coeficientes de la ecua
 
 Para la **suma de las soluciones**:
 
-$$
-x_1 + x_2 = \frac{-b}{a}
-$$
+- $x_1 + x_2 = \frac{-b}{a}$
 
 Para el **producto de las soluciones**:
 
-$$
-x_1 \cdot x_2 = \frac{c}{a}
-$$
+- $x_1 \cdot x_2 = \frac{c}{a}$
 
 ![[Pasted image 20260903223453.png|176]]
 

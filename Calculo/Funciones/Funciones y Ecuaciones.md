@@ -183,9 +183,7 @@ Las funciones son, en esencia, una «máquina» que sigue ciertas reglas: ingres
 
 Por ejemplo:
 
-$$
-f(x) = 23x^2 + 3
-$$
+- $f(x) = 23x^2 + 3$
 
 Si cambiamos el valor de $x$, obtendremos un resultado que puede graficarse:
 

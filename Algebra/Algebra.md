@@ -91,7 +91,8 @@ z > 0
 z no puede ser 1
 ### Propiedades
 1. $\log_z{1}=0$ Sucede que al tener como resultado de la potencia 1, ps la base fue elevada a 0.
-2. $\log_a{a}=1$ Es así ya que estas elevando 
+2. $\log_a{a}=1$ Es así ya que estas elevando la base a 1.
+3. 
 
 ---
 # Ecuaciones

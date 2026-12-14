@@ -13,7 +13,7 @@ Si quieres convertir de grados a radianes o viceversa, puedes usar una regla de 
 
 Se definen en un triángulo rectángulo:
 
-![[Pasted image 20260910222356.png|158]]
+![Triángulo rectángulo](../../Adjuntos/Pasted%20image%2020260910222356.png)
 
 El triángulo rectángulo tiene un ángulo de $90°$. Además, posee otros dos ángulos.
 
@@ -24,7 +24,7 @@ Para identificar C.O. y C.A., se debe establecer un ángulo base. Usando el áng
 - C.O.: cateto opuesto al ángulo.
 - C.A.: cateto adyacente al ángulo.
 
-![[Pasted image 20260910223340.png|193]]
+![Catetos y ángulo de referencia](../../Adjuntos/Pasted%20image%2020260910223340.png)
 
 Las razones trigonométricas principales son: seno, coseno y tangente (también existen secante, cosecante y cotangente).
 
@@ -56,11 +56,11 @@ Existen diferentes formas de recordarlos:
 
 Nota: para $\tan(30°)$ suele aparecer $\frac{1}{\sqrt{3}}$, que racionalizado queda $\frac{\sqrt{3}}{3}$.
 
-![[Pasted image 20260910221545.png]]
+![Razones trigonométricas](../../Adjuntos/Pasted%20image%2020260910221545.png)
 
 SOH - CAH - TOA
 
-![[Pasted image 20260910224208.png]]
+![SOH CAH TOA](../../Adjuntos/Pasted%20image%2020260910224208.png)
 
 Observaciones:
 
@@ -71,7 +71,7 @@ $$
 x^2 + y^2 = 1
 $$
 
-![[Pasted image 20260910230201.png]]
+![Círculo unitario](../../Adjuntos/Pasted%20image%2020260910230201.png)
 
 ---
 
@@ -89,7 +89,7 @@ Si alguna de estas condiciones no se cumple, el triángulo no se puede formar.
 
 Otra regla importante es que los lados se ubican de manera contraria al ángulo opuesto:
 
-![[Pasted image 20261101213521.png|358]]
+![Lados opuestos a los ángulos](../../Adjuntos/Pasted%20image%2020261101213521.png)
 
 Ejemplo con ángulos: $\alpha = 107°$, $\beta = 43°$ y $\Omega = 30°$.
 

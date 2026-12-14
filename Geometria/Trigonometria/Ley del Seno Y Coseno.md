@@ -34,7 +34,7 @@ $$
 
 Primero se asignan los ángulos a cada vértice. **Ojo**: si en un vértice nombras el ángulo $A$, su lado opuesto será $a$. Lo mismo aplica para los otros dos ángulos.
 
-![[Pasted image 20260828232948.png|296]]
+![Triángulo para ley del seno](../../Adjuntos/Pasted%20image%2020260828232948.png)
 
 ---
 

@@ -19,7 +19,7 @@ $$
 $$
 
 Imagen de referencia:
-![[Pasted image 20261119183124.png]]
+![Ángulos suplementarios](../../Adjuntos/Pasted%20image%2020261119183124.png)
 
 Cuando se menciona una «recta», se hace referencia a la línea que forma la figura. Al momento de sumar, se tiene en cuenta el valor total de los ángulos.
 

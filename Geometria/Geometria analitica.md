@@ -2,7 +2,7 @@
 
 Nacida gracias a los aportes de René Descartes y Pierre de Fermat (y con antecedentes en Euclides), la geometría analítica surgió de la necesidad de resolver problemas como determinar dónde caerá la bala de un cañón. Para ello se creó el plano cartesiano, que permite establecer relaciones entre dos o más variables con el fin de representar el espacio.
 
-![[Pasted image 20260905162200.png]]
+![Plano cartesiano](../Adjuntos/Pasted%20image%2020260905162200.png)
 
 En este caso se tiene un plano de dos dimensiones (arriba-abajo y derecha-izquierda).
 

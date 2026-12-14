@@ -1,49 +1,104 @@
-Nacida gracias a Euclides, se creo a partir de la necesidad de tener que calcular ciertos problemas como: Saber en donde caera la bala de un cañon... Para resolver esa duda se creo el [plano cartesiano], que nos permite establecer 2 relaciones o mas, con el fin de poder representar el mundo:
+# Geometría analítica
+
+Nacida gracias a los aportes de René Descartes y Pierre de Fermat (y con antecedentes en Euclides), la geometría analítica surgió de la necesidad de resolver problemas como determinar dónde caerá la bala de un cañón. Para ello se creó el plano cartesiano, que permite establecer relaciones entre dos o más variables con el fin de representar el espacio.
+
 ![[Pasted image 20260905162200.png]]
-En este caso se tiene un plano de 2 dimensiones (arriba y abajo, derecha e izquierda) y cuadrado. 
-La distancia en la geometria sera siempre positiva (a no ser de que se contemple la Geo. proyectiva).
-Sabiendo eso entonces, si necesitas sacar la distancia de dos puntos de un plano, lo unico que tienes que hace es sacarle un pitagoras.
 
-$$ \frac {(x-h)^2}{-4a} = (y-k)  $$
+En este caso se tiene un plano de dos dimensiones (arriba-abajo y derecha-izquierda).
+
+La distancia en la geometría euclidiana siempre será positiva (a no ser que se contemple la geometría proyectiva).
+
+Si necesitas calcular la distancia entre dos puntos en un plano, puedes usar el teorema de Pitágoras.
+
+$$
+\frac{(x-h)^2}{-4a} = (y-k)
+$$
+
 Donde:
-x: Coordenada horizontal.
-h: desface horizontal. (posición) 
-	Si es negativa ira a la derecha
-	Si es positiva ira a la izquierda
-y: Es el punto vertical o directriz
-k: Es el desface vertical (posición)
-a: 
-## Parabolas
-$$ (x- h) = \frac {1} {4a} \cdot (x-h)^2 $$
-Si a es mayor a cero ira a la izquierda, si es menor a la derecha.
-Parabola vertical:
-$$  (y- h) = \frac {1} {4a} \cdot (y-h)^2 $$  Donde si la directriz a, es mayor a cero sube, si es menor a 0 baja.
 
-## Circulo
-Son todos los puntos que comparte una hipotenusa al hacer un triangulo, es decir, su radio es igual en todos los lados.
-$$ \frac {x^2}{a^2} + \frac {r^2}{r^2} = 1 $$
+- $x$: coordenada horizontal.
+- $h$: desfase horizontal (posición).
+  - Si es negativo, se desplaza a la derecha.
+  - Si es positivo, se desplaza a la izquierda.
+- $y$: punto vertical o directriz.
+- $k$: desfase vertical (posición).
+- $a$: parámetro que determina la apertura y orientación.
+
+## Parábolas
+
+$$
+(x - h) = \frac{1}{4a} \cdot (x-h)^2
+$$
+
+Si $a$ es mayor que cero, abre hacia un lado; si es menor que cero, abre hacia el lado contrario.
+
+Parábola vertical:
+
+$$
+(y - h) = \frac{1}{4a} \cdot (y-h)^2
+$$
+
+Donde, si $a$ es mayor que cero, la parábola abre hacia arriba; si es menor que cero, abre hacia abajo.
+
+## Círculo
+
+Un círculo está formado por todos los puntos que equidistan de un centro; es decir, su radio es igual en todas las direcciones.
+
+$$
+\frac{x^2}{a^2} + \frac{r^2}{r^2} = 1
+$$
+
 ### Elipses
-Todos los circulos son elipses, pero menos ovalados. 
-Esta posee 2 puntos que se denominan focos (f).
-La formula para las elipses son:
-$$ \frac {x^2}{a^2} + \frac {y^2}{b^2} = 1 $$
+
+Todo círculo es una elipse, pero no toda elipse es un círculo.
+
+La elipse posee dos puntos denominados focos ($f$).
+
+La fórmula de la elipse es:
+
+$$
+\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1
+$$
+
 Donde:
-a: Es el eje x (semieje mayor, en caso de)
-b: Es el eje y (semi eje menor)
-Sabiendo eso podemos sacar el centro de la elipse con la siguiente formula:
-a > b
-$$ C^2 = a^2 - b^2$$
-Es bastante importante que a sea mayor que b, ya que si es menor, dara una raiz imaginaria, algo que no debe dar, en ese caso, solo se deben cambiar de lugares:
-a < b
-$$  C^2 = b^2 - a^2 $$
-Para calcular su area es multiplicando pi por sus semi ejes:
-$$ A_e = \pi \cdot a \cdot b $$
+
+- $a$: semieje en el eje $x$ (semieje mayor, según el caso).
+- $b$: semieje en el eje $y$ (semieje menor, según el caso).
+
+Con esto se puede calcular la distancia focal con la siguiente relación:
+
+Si $a > b$:
+
+$$
+c^2 = a^2 - b^2
+$$
+
+Es importante que $a$ sea mayor que $b$ en esta forma; si $b$ es mayor, se deben cambiar de lugar:
+
+Si $b > a$:
+
+$$
+c^2 = b^2 - a^2
+$$
+
+Para calcular su área se multiplica $\pi$ por sus semiejes:
+
+$$
+A_e = \pi \cdot a \cdot b
+$$
 
 ![[Pasted image 20260905171630.png]]
 
-### Hiperbolas
-Esta al igual que las elipses tienen 2 focos, tienen asintotas (funciones reales) sin embargo la resta de estos dos es igual a una cosntante:
-$$ zf_1 - zf_2 = k $$
-Donde: 
-k es la constante. 
+### Hipérbolas
+
+Al igual que las elipses, las hipérbolas tienen dos focos y asíntotas. La diferencia de las distancias desde cualquier punto de la hipérbola a los dos focos es constante:
+
+$$
+|zf_1 - zf_2| = k
+$$
+
+Donde:
+
+- $k$ es la constante.
+
 ![[Pasted image 20260905172143.png]]

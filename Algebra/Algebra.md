@@ -43,7 +43,7 @@ $m^3$ = m $\cdot$ m $\cdot$ m
 
 ## Raíces
 Las raíces lo que se encargan de hacer es de encontrar la potencia de un numero: $\sqrt {4}=2$
-La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4, que es prec
+La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4, que es precísamente lo que busca la raíz
 
 ---
 # Ecuaciones

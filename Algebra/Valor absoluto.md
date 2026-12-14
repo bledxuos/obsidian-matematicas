@@ -200,7 +200,7 @@ Esta propiedad permite eliminar los valores absolutos y resolver la ecuación.
 El conjunto solución es:
 
 $$
-x = {-\frac{2}{3},\; \frac{5}{2}\right}
+x = \{-\frac{2}{3},\; \frac{5}{2}\right\}
 $$
 
 # Función $f(x)=|x|$

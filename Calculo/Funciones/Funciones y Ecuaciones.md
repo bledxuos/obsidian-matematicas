@@ -55,9 +55,7 @@ Para calcular $m$ se usa la diferencia de $y$ y de $x$:
 
 $\Delta y = y_2 - y_1$ y $\Delta x = x_2 - x_1$
 
-$$
-m = \frac{\Delta y}{\Delta x}
-$$
+- $m = \frac{\Delta y}{\Delta x}$
 
 - Si $m > 0$: la pendiente sube de izquierda a derecha.
 - Si $m = 0$: la recta es horizontal.

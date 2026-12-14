@@ -199,5 +199,7 @@ En este caso, es una función cuadrática con $a > 0$, por lo que su gráfica fo
 
 En resumen: la variable dependiente depende de la variable independiente.
 
+----
+
 [^1]: Dominio: conjunto de valores de entrada permitidos para $x$.
 [^2]: Rango: conjunto de valores de salida que toma la función.

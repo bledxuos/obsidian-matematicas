@@ -6,6 +6,8 @@ sessionId: "ses_d892ad29fffeP9NXSnoEHhvfRE"
 model: '{"baseModelId":"opencode/big-pickle","effort":null}'
 tags:
   - copilot-conversation
+topic: "Ortografía y puntuación de archivos"
+usage: '{"usedTokens":56437,"contextWindow":200000,"updatedAt":1797290467104}'
 ---
 
 **user**: Ayudame corrigiendo la ortografia y signos de puntuación de todos los archivos por favor, de ser necesario, dales cohesion, te doy todos los permisos que necesites
@@ -29,6 +31,13 @@ tags:
 - [[Estadistica/Combinaciones y permutaciones/Permutación/Permutación]]
 - [[Geometria/Geometria analitica]]
 - [[Geometria/Perímetros, Áreas y Volúmenes]]
-- [[Geometria/
+- [[Geometria/Trigonometria/Angulos]]
+- [[Geometria/Trigonometria/Funciones trigonométricas]]
+- [[Geometria/Trigonometria/Ley del Seno Y Coseno]]
+
+**No modifiqué:**
+- Archivos de `copilot/` (conversaciones/skills del sistema).
+- Archivos de `Excalidraw/` (`.md` generados por Excalidraw), para no romper su formato.
+- Notas vacías (sin contenido que corregir): [[Calculo/Funciones/reglas de sustitución y acatamiento de procesos matematicos]], [[Estadistica/Combinaciones y permutaciones/Permutación/permutación lineal]], [[Estadistica/Combinaciones y permutaciones/Permutación/Permutación con repetición]], [[Estadistica/Combinaciones y permutaciones/Permutación/Permutación con k menor que n]], [[Estadistica/Combinaciones y permutaciones/Permutación/Permutación circular]], [[Estadistica/Combinaciones y permutaciones/Permutación/nos permite ordenar las secuencias dadas]].
 <!-- copilot-message {"tools":["glob (search)","read (read): Algebra/Algebra.md","read (read): Algebra/Valor absoluto.md","read (read): Links para estudiar pal icfes.md","read (read): Calculo/Introducción al calculo.md","read (read): Geometria/Geometria analitica.md","read (read): Conjuntos/Conjuntos.md","read (read): Calculo/Funciones/Funciones y Ecuaciones.md","read (read): Calculo/Funciones/formula general.md","read (read): Calculo/Funciones/metodo de despeje.md","read (read): Calculo/Funciones/reglas de sustitución y acatamiento de procesos matematicos.md","read (read): Estadistica/Probabilidad.md","read (read): Conjuntos/Pertenencia.md","read (read): Geometria/Perímetros, Áreas y Volúmenes.md","read (read): Geometria/Trigonometria/Angulos.md","read (read): Geometria/Trigonometria/Funciones trigonométricas.md","read (read): Geometria/Trigonometria/Ley del Seno Y Coseno.md","read (read): Estadistica/Combinaciones y permutaciones/Combinación/Combinación.md","read (read): Estadistica/Combinaciones y permutaciones/Permutación/Permutación.md","read (read): Estadistica/Combinaciones y permutaciones/Permutación/permutación lineal.md","[21 more tool calls]"]} -->
 [Timestamp: 2026/12/14 18:14:09]

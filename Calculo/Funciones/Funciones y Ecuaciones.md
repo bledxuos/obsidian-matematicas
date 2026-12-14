@@ -65,9 +65,7 @@ $$
 
 Para hallar $b$, se observa el punto donde la recta corta al eje $y$. También se puede despejar:
 
-$$
-b = y - mx
-$$
+- $b = y - mx$
 
 ![[Pasted image 20260903223250.png|293]]
 

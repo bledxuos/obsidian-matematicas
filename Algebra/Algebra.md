@@ -94,7 +94,7 @@ z no puede ser 1
 2. $\log_z{z}=1$ Es así ya que estas elevando la base a 1.
 3. $\log_z{(y\cdot v)} = \log_z{y}+\log_z{v}$  Para usar esta propiedad, si o si deben tener la misma base, no se puede separa el logaritmo si su interior tiene una suma o resta: $\log_z{(y\pm v)}$ 
 4. $\log_z{\frac {y}{v}} = \log_z{y} - \log_z{v}$ 
-5. \log_z{y^b}
+5. \log_z{y^b}=
 
 ---
 # Ecuaciones

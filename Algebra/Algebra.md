@@ -81,11 +81,11 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
    Ejemplo de suma: $4\sqrt[x]{y} + 5\sqrt[x]{y} = 4+5\sqrt[x]{y}=9\sqrt[x]{y}$ 
 ## Logaritmos
 Estos nos permiten encontrar la potencia de un termino cuando tenemos la base y el resultado de dicha potencia, permiten bajar las potencias y mas:
-$\log_z{y}=x$ $\leftirghtarrow$ 
+$\log_z{y}=x$ $\leftrightarrow$ $z^x=y$  
 Es como la raíz, pero ahora buscamos al índice, donde:
-- z es la base del logaritmo.
-- y es el resultado de haber elevado x veces a y. También se conoce como argumento.
-- x es la potencia que buscamos.
+- z: es la base del logaritmo.
+- y: es el resultado de haber elevado x veces a y. También se conoce como argumento.
+- x: es la potencia que buscamos.
 Por ejemplo: $\log_3{9}=2$, el resultado es 2 ya que si elevamos 3 al cuadrado, obtendremos 9.
 Al momento de leer los log, los leemos de la siguiente manera: "logaritmo en base z de y es igual a x" o "logaritmo de y"
 ### Condiciones

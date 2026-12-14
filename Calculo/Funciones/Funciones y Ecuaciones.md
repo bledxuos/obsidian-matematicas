@@ -115,12 +115,9 @@ Los casos son:
    y = x^2 + 4x + 4
    $$
    al factorizar:
-   $$
-   x_1 = -2 \mid x_2 = -2
-   $$
+   $x_1 = -2 \mid x_2 = -2$
 3. **No tiene solución real:** se identifica fácilmente con la fórmula general. Si el discriminante
-   $$
-   \sqrt{b^2 - 4ac}$
+   - $\sqrt{b^2 - 4ac}$
    da un valor negativo, no tendrá solución dentro de los números reales ($\mathbb{R}$), ya que involucra números complejos.
 
 ### Relaciones de Vieta

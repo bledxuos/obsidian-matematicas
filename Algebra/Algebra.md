@@ -40,6 +40,8 @@ $m^3$ = m $\cdot$ m $\cdot$ m
    Esto aplica para cualquier proceso matemático que se este haciendo dentro del paréntesis, séase suma, resta, multiplicación, división, raíces, logaritmos, etc.
 6. Si tienes potencia 0, el producto es 1: $3^0=1$  
 
+# Reglas de las raices
+
 ---
 # Ecuaciones
 Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser pupirinices, con la llegada de las variables a las ecuaciones aritméticas que íbamos manejando. Pasamos de tener una igualdad matemáticas entre dos expresiones (a=b ; 2+2=4) a tener ahora incógnitas o variables dentro de las expresiones, las cuales pueden tomar cualquier valor (Conjunto solución) y se representan por medio de las letras, usualmente son: x, y, z.

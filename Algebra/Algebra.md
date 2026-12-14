@@ -47,6 +47,8 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
 ### Partes de la raíz
 ![[Partes de la raíz]]
 
+
+
 ---
 # Ecuaciones
 Este es el momento donde nuestras vidas dejaron de ser felices y pasaron a ser pupirinices, con la llegada de las variables a las ecuaciones aritméticas que íbamos manejando. Pasamos de tener una igualdad matemáticas entre dos expresiones (a=b ; 2+2=4) a tener ahora incógnitas o variables dentro de las expresiones, las cuales pueden tomar cualquier valor (Conjunto solución) y se representan por medio de las letras, usualmente son: x, y, z.

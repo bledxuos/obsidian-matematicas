@@ -195,9 +195,7 @@ Si cambiamos el valor de $x$, obtendremos un resultado que puede graficarse:
 
 En este caso, es una función cuadrática con $a > 0$, por lo que su gráfica forma una parábola cóncava hacia arriba.
 
-$$
-f(x) = y
-$$
+- $f(x) = y$
 
 En resumen: la variable dependiente depende de la variable independiente.
 

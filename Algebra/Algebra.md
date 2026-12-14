@@ -11,7 +11,7 @@
 - **Variable:** representada con letras, es un término cuyo valor puede cambiar. Suele ser el término que buscamos despejar.
 - **Exponente:** es el número que indica cuántas veces se multiplica una base por sí misma.
 
-![[Pasted image 20260919174436.png|198]]
+![Diagrama de términos algebraicos](../Adjuntos/Pasted%20image%2020260919174436.png)
 
 # Reglas de álgebra
 
@@ -75,7 +75,7 @@ La raíz cuadrada de cuatro es dos, ya que $2 \cdot 2 = 4$.
 
 ### Partes de la raíz
 
-![[Partes de la raíz]]
+[Partes de la raíz](../Excalidraw/Partes%20de%20la%20ra%C3%ADz.md)
 
 - **Índice:** indica cuántas veces ese número debe multiplicarse por sí mismo para obtener el radicando.
 - **Signo radical:** es el símbolo de la raíz. Si el índice es $2$, no se escribe.

@@ -89,5 +89,5 @@ Nota: en GitHub se pierde el ancho que Obsidian permitía en los embeds (por eje
 [Timestamp: 2026/12/14 18:34:04]
 
 **ai**: 
-<!-- copilot-message {"tools":["Get-ChildItem -Path . -Recurse -Include *.md | Where-Object { $_.FullName -notmatch '\\\\copilot\\\\' -and $_.FullName -notmatch '\\\\Excalidraw\\\\' } | Select-String -Pattern '!\\[\\[|\\[\\[' | Select-Object -First 60 | ForEach-Object { \"{0}:{1}:{2}\" -f $_.Path.Replace((Get-Location).Path + '\\',''), $_.LineNumber, $_.Line.Trim() } (execute)","python --version (execute)","where.exe py node ruby 2\u003e$null; $LASTEXITCODE (execute)"]} -->
+<!-- copilot-message {"tools":["Get-ChildItem -Path . -Recurse -Include *.md | Where-Object { $_.FullName -notmatch '\\\\copilot\\\\' -and $_.FullName -notmatch '\\\\Excalidraw\\\\' } | Select-String -Pattern '!\\[\\[|\\[\\[' | Select-Object -First 60 | ForEach-Object { \"{0}:{1}:{2}\" -f $_.Path.Replace((Get-Location).Path + '\\',''), $_.LineNumber, $_.Line.Trim() } (execute)","python --version (execute)","where.exe py node ruby 2\u003e$null; $LASTEXITCODE (execute)","edit (edit): Algebra/Algebra.md","edit (edit)"]} -->
 [Timestamp: 2026/12/14 18:34:04]

@@ -1,4 +1,4 @@
-		# Valor absoluto
+	# Valor absoluto
 
 El valor absoluto transforma un número a su valor no negativo; es decir, toma su magnitud sin considerar el signo.
 
@@ -200,7 +200,7 @@ Esta propiedad permite eliminar los valores absolutos y resolver la ecuación.
 El conjunto solución es:
 
 $$
-x = \{-\frac{2}{3},\; \frac{5}{2}\right\}
+x = \left\{-\frac{2}{3},\; \frac{5}{2}\right\}
 $$
 
 # Función $f(x)=|x|$

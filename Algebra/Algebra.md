@@ -68,8 +68,8 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
   - Si se tiene una división y las raíces tienen el mismo índice, se pueden juntar o separar: $\sqrt[x]{\frac{y}{a}}= \frac{\sqrt[x]{y}}{\sqrt[x]{a}}$ 
   - Si tienes una raíz dentro de otra raíz, multiplicas sus índices: $\sqrt[x]{\sqrt[b]{y}}=\sqrt[xb]{y}$ 
     Sin embargo, si por ejemplo tienes $\sqrt[x]{a\sqrt[b]{y}}$, NO multiplicas sus índices y radicandos, lo que haces es separar las raíces usando la propiedad de la multiplicación y ahí si, usas esta propiedad: $\sqrt[x]{a\sqrt[b]{y}}= \sqrt[x]{a}\cdot \sqrt[x]{\sqrt[x]{y}} \leftrightarrow \sqrt[xb]{y}$.
-  - Raíces con parentesis:
-     1. 
+  - Propiedades de los índices:
+     1. Si tienes la raíz encerrada en un parentesis, simplificas los índices (siempre que se pueda:)
 
 ---
 # Ecuaciones

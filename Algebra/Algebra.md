@@ -92,7 +92,7 @@ z no puede ser 1
 ### Propiedades
 1. $\log_z{1}=0$ Sucede que al tener como resultado de la potencia 1, ps la base fue elevada a 0.
 2. $\log_z{z}=1$ Es así ya que estas elevando la base a 1.
-3. $\log_z{(y\cdot v)} = \log_z{y}+\log_z{v}$  Para usar esta propiedad, si o si deben tener la misma base, no se puede separa el logaritmo si su interior tiene una suma: $\log_z{(y+v)}$ 
+3. $\log_z{(y\cdot v)} = \log_z{y}+\log_z{v}$  Para usar esta propiedad, si o si deben tener la misma base, no se puede separa el logaritmo si su interior tiene una suma o resta: $\log_z{(y+v)}$ 
 
 ---
 # Ecuaciones

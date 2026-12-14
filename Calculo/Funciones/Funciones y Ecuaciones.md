@@ -146,9 +146,7 @@ $$
 
 Fórmula:
 
-$$
-f(x) = ax^3
-$$
+- $f(x) = ax^3$
 
 - Si $a > 0$: la gráfica crece de izquierda a derecha.
 - Si $a < 0$: la gráfica decrece de izquierda a derecha.

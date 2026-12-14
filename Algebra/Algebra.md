@@ -54,7 +54,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
 - Resultado: Es la raíz o el resultado que elevado al numero que indique el índice da como resultado el radicando.
 ### Reglas
 - Condiciones:
-  - Si $y > 0$, entonces su raíz (z) es un numero real positivo: $z^x=y$. 
+  1. Si $y > 0$, entonces su raíz (z) es un numero real positivo: $z^x=y$. 
     Por ejemplo: $\sqrt{4}= 2^2=4$
   - Si $y < 0$ y x es impar, su raíz (z) es un numero real negativo: $z^x=-y$
     Por ejemplo: $\sqrt[3]{-27}=-3$, ya que $(-3)^3=-27$.

@@ -47,7 +47,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
 ### Partes de la raíz
 ![[Partes de la raíz]]
 
-- Índice: Indica cuantas veces ese numero debe multiplicarse por si mismo 
+- Índice: Indica cuantas veces ese numero debe multiplicarse por si mismo para produc
 
 ---
 # Ecuaciones

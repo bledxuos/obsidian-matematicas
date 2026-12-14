@@ -75,9 +75,7 @@ $$
 
 Fórmula:
 
-$$
-y = ax^2 + bx + c
-$$
+- $y = ax^2 + bx + c$
 
 - Si $a > 0$: la parábola abre hacia arriba (forma de «U»).
 - Si $a < 0$: la parábola abre hacia abajo (forma de «n»).

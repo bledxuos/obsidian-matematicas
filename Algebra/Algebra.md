@@ -85,7 +85,7 @@ Es como la raíz, pero ahora buscamos al índice, donde:
 - z es la base del logaritmo.
 - y es el resultado de haber elevado x veces a y.
 - x es la potencia que buscamos.
-Por ejemplo: $\log_3{9}=2$, es  
+Por ejemplo: $\log_3{9}=2$, el resultado e 
 
 ---
 # Ecuaciones

@@ -75,4 +75,5 @@ Si vas a publicar estas notas en GitHub, también ten en cuenta que los wikilink
 [Timestamp: 2026/12/14 18:32:08]
 
 **ai**: 
+<!-- copilot-message {"tools":["read (read): Conjuntos/Conjuntos.md","read (read): Conjuntos/Pertenencia.md","glob (search)"]} -->
 [Timestamp: 2026/12/14 18:32:08]

@@ -75,7 +75,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
         Pero si $y<0$ y x es par, la raíz tendrá valor absoluto: $\sqrt[x]{-y^x}=|-y|=y$
     * El proceso de simplificar los índices nace ya que los índices pueden ser representados también como una división, permitiendo aplicar sus propiedades: $\sqrt[x]{y^b}= y^{\frac{b}{x}}$, por eso la propiedades 1 a 2 de las propiedades de los índices se simplifican.
 5. Si sumas o restas las raíces, lo que haces es sumar o restar sus raíces, siempre y cuando tengan el mismo índice y radicando: $s\sqrt[x]{y}\pm i\sqrt[x]{y} = (s\pm i)\sqrt[x]{y}$ 
-   Por ejemplo: $3\sqrt[x]{y} - 4\sqrt[x]{y} =   
+   Por ejemplo: $3\sqrt[x]{y} - 4\sqrt[x]{y} = 3-4  
 
 ---
 # Ecuaciones

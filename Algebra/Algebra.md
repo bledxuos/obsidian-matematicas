@@ -53,7 +53,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
 - Vinculo: Este agrupa el radicando.
 - Resultado: Es la raíz o el resultado que elevado al numero que indique el índice da como resultado el radicando.
 ### Reglas
-- Si y 
+- Si y > 0 
 
 ---
 # Ecuaciones

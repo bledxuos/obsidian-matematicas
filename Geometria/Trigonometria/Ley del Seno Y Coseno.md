@@ -1,32 +1,67 @@
-Aclaración:
-Dentro de la trigonometria, al momento de marcar los lados de un triangulo, los angulos se denominaran por letras en mayuscula, tales como: A, B, C... Mientras que si es un lado del triangulo, se le denominara con una letra minuscula, como: d, e, f, g...
-# Ley del Seno
-Se puede usar cuando:
-1. Es un triangulo oblicuángulos
-2. Se conocen 2 de sus lados y su ángulo **opuesto**
-3. Se conocen los 2 valores de los ángulos y un valor externo **opuesto** a los ángulos. Si tienes esos 2 valores de ángulos, tienes el 3 dato ya que la suma de los ángulos internos de un triangulo debe dar 180°, así que suma los 2 que tienes y réstalos con 180° para saber el dato restante.
-## Formula de la L. Seno
-$$ \frac {sen A}{a} = \frac {sen B}{b} = \frac {sen C}{c}$$
-La ventaja de esa formula es que puedes usarla según los datos que tengas, si solo tenes A y C, podes usar:
-$$ \frac {sen A}{a} = \frac {sen C}{c} $$
-Ya que al ser A igual a B y B igual a C, por consecuente A será igual también a C y viceversa (como en los conjuntos). Ademas se pueden invertir los valores tambien segun la conveniencia:
-$$  \frac {a}{sen A} = \frac {b}{sen B} = \frac {c}{sen C} $$
-## Operación de la L.Seno
+# Ley del seno y del coseno
 
-Lo que se hace primero es asignar los ángulos a cada vértice, **ojo**, si en un vértice denomino un ángulo A, su lado opuesto será a, lo mismo con los otros dos ángulos restantes:
+## Aclaración
+
+En trigonometría, al nombrar los elementos de un triángulo, los ángulos se representan con letras mayúsculas, como $A$, $B$ y $C$. Los lados se representan con letras minúsculas, como $a$, $b$ y $c$, y cada lado se ubica opuesto al ángulo del mismo nombre.
+
+# Ley del seno
+
+Se puede usar cuando:
+
+1. El triángulo es oblicuángulo.
+2. Se conocen dos lados y el ángulo **opuesto** a uno de ellos.
+3. Se conocen dos ángulos y un lado **opuesto** a uno de ellos. Si se conocen dos ángulos, el tercero se puede calcular, ya que la suma de los ángulos internos de un triángulo es $180°$.
+
+## Fórmula de la ley del seno
+
+$$
+\frac{\sin A}{a} = \frac{\sin B}{b} = \frac{\sin C}{c}
+$$
+
+La ventaja de esta fórmula es que puedes usar solo la parte que necesites. Por ejemplo, si solo tienes datos de $A$ y $C$:
+
+$$
+\frac{\sin A}{a} = \frac{\sin C}{c}
+$$
+
+Además, según convenga, también se puede invertir:
+
+$$
+\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}
+$$
+
+## Aplicación de la ley del seno
+
+Primero se asignan los ángulos a cada vértice. **Ojo**: si en un vértice nombras el ángulo $A$, su lado opuesto será $a$. Lo mismo aplica para los otros dos ángulos.
+
 ![[Pasted image 20260828232948.png|296]]
 
-
 ---
-# Ley del Coseno
+
+# Ley del coseno
+
 Se puede usar cuando:
-1. Es un triangulo oblicuángulos.
-2. Conoces 2 de sus lados y el valor del ángulo entre estos dos.
-3. Conoces todos sus lados (permite encontrar sus ángulos).
-## Formula de la L. Coseno
-Si quieres saber el valor de a:
-$$ a^2 = b^2+c^2 - 2bc \cdot cos A $$
-Si quieres saber el valor de b:
-$$ b^2 = a^2+c^2 - 2ac \cdot cos B $$
-Si quieres saber el valor de c:
-$$ c^2 = a^2+b^2 - 2ab \cdot cos C $$
+
+1. El triángulo es oblicuángulo.
+2. Se conocen dos lados y el valor del ángulo comprendido entre ellos.
+3. Se conocen los tres lados (lo que permite encontrar los ángulos).
+
+## Fórmulas de la ley del coseno
+
+Si quieres hallar el valor de $a$:
+
+$$
+a^2 = b^2 + c^2 - 2bc \cdot \cos A
+$$
+
+Si quieres hallar el valor de $b$:
+
+$$
+b^2 = a^2 + c^2 - 2ac \cdot \cos B
+$$
+
+Si quieres hallar el valor de $c$:
+
+$$
+c^2 = a^2 + b^2 - 2ab \cdot \cos C
+$$

@@ -80,7 +80,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
    Ejemplo de suma: $4\sqrt[x]{y} + 5\sqrt[x]{y} = 4+5\sqrt[x]{y}=9\sqrt[x]{y}$ 
 ## Logaritmos
 Estos nos permiten encontrar la potencia de un termino cuando tenemos la base y el resultado de dicha potencia, permiten bajar las potencias y mas:
-$\log [y]{z}=x$ 
+$\log_y{z}=x$ 
 
 ---
 # Ecuaciones

@@ -22,11 +22,12 @@ Para la división restas los exponentes de la misma variable y divides o simplif
 ## El uno siempre esta ahi
 Como dice el titulo, los términos y elementos suelen estar acompañados por el numero 1: $x$ = $1x$ $\mid$ $m + n + c$ = $1m + 1n + 1c$
 
+#El 
 ## Regla de los exponentes
 Los vemos como un numero que esta en la parte superior derecha de un elemento (como en la imagen), los exponentes indican cuantas veces vamos a multiplicar ese elemento por si mismo:
 $3^2$ = 3 $\cdot$ 3 = 9
 $m^3$ = m $\cdot$ m $\cdot$ m 
-## Reglas
+### Reglas
 1. Si tienes un numero que no tiene exponente, significa que esta elevado a la 1: $m$ = $m^1$ 
    No se suele poner por comodidad o pereza, pero sigue estando ahí.
 2. Si tenes una multiplicación con mismas variables, mantienes la variable y sumas sus exponentes:

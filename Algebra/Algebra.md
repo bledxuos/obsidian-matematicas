@@ -59,7 +59,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
   - Si $y < 0$ y x es impar, su raíz (z) es un numero real negativo: $z^x=-y$
     Por ejemplo: $\sqrt[3]{-27}=-3$, ya que $(-3)^3=-27$.
   - Si $y<0$ y x es par, su raíz no es un numero real, es un numero imaginario ($\mathbb{i}$).
-    Por ejemplo: 
+    Por ejemplo: $\sqrt[3]{-27}=-3$
 
 ---
 # Ecuaciones

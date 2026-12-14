@@ -7,7 +7,7 @@ model: '{"baseModelId":"opencode/big-pickle","effort":null}'
 tags:
   - copilot-conversation
 topic: "Ortografía y puntuación de archivos"
-usage: '{"usedTokens":78833,"contextWindow":200000,"updatedAt":1797291084996}'
+usage: '{"usedTokens":83759,"contextWindow":200000,"updatedAt":1797291166768}'
 ---
 
 **user**: Ayudame corrigiendo la ortografia y signos de puntuación de todos los archivos por favor, de ser necesario, dales cohesion, te doy todos los permisos que necesites
@@ -74,6 +74,12 @@ Si vas a publicar estas notas en GitHub, también ten en cuenta que los wikilink
 <!-- copilot-message {"notes":["Calculo/Funciones/Funciones y Ecuaciones.md"]} -->
 [Timestamp: 2026/12/14 18:32:08]
 
-**ai**: 
+**ai**: Adaptación hecha en la carpeta `Conjuntos/` para que sea más compatible con GitHub:
+
+- [[Conjuntos/Conjuntos]]: cambié el wikilink `[[Pertenencia]]` por un enlace Markdown estándar `[Pertenencia](Pertenencia.md)`.
+- [[Conjuntos/Conjuntos]]: cambié los embeds de Obsidian `![[...]]` por imágenes Markdown estándar apuntando a `../Adjuntos/...`.
+- [[Conjuntos/Pertenencia]]: no requería cambios (ya no tenía wikilinks/embeds).
+
+Nota: en GitHub se pierde el ancho que Obsidian permitía en los embeds (por ejemplo `|502`), pero los enlaces e imágenes funcionan correctamente. Obsidian también reconoce estos enlaces/imágenes Markdown.
 <!-- copilot-message {"tools":["read (read): Conjuntos/Conjuntos.md","read (read): Conjuntos/Pertenencia.md","glob (search)","edit (edit): Conjuntos/Conjuntos.md"]} -->
 [Timestamp: 2026/12/14 18:32:08]

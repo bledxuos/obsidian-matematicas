@@ -165,14 +165,11 @@ Es una curva que se ubica en cuadrantes opuestos del plano cartesiano. Si decrec
 
 Dentro de las hipérbolas también se puede estudiar el área bajo la curva. Por ejemplo:
 
-$$
-f(x) = \frac{1}{x} \rightarrow A(x)$
+$f(x) = \frac{1}{x} \rightarrow A(x)$
 
 Donde $A(x)$ representa el área asociada y se relaciona con el logaritmo natural:
 
-$$
-A(x) = \ln(x)
-$$
+$A(x) = \ln(x)$
 
 Si se conoce el área y se quiere hallar $x$, se usa la función exponencial:
 

@@ -42,9 +42,7 @@ Otra forma es representar los puntos en una gráfica.
 
 ### Función lineal
 
-$$
-y = mx + b
-$$
+- $y = mx + b$
 
 Donde:
 

@@ -7,7 +7,7 @@ model: '{"baseModelId":"opencode/big-pickle","effort":null}'
 tags:
   - copilot-conversation
 topic: "Ortografía y puntuación de archivos"
-usage: '{"usedTokens":83759,"contextWindow":200000,"updatedAt":1797291166768}'
+usage: '{"usedTokens":91580,"contextWindow":200000,"updatedAt":1797291684090}'
 ---
 
 **user**: Ayudame corrigiendo la ortografia y signos de puntuación de todos los archivos por favor, de ser necesario, dales cohesion, te doy todos los permisos que necesites
@@ -91,6 +91,22 @@ Nota: en GitHub se pierde el ancho que Obsidian permitía en los embeds (por eje
 **ai**: Adaptación aplicada en todos los archivos de notas (fuera de `copilot/`, `.opencode/` y `.obsidian/`):
 
 - Reemplacé los embeds de imágenes de Obsidian `![[imagen|ancho]]` por imágenes Markdown estándar con rutas relativas a `Adjuntos/`.
-- Reemplacé los embeds de notas/Excalidraw (`![[...]]`) por enlaces
+- Reemplacé los embeds de notas/Excalidraw (`![[...]]`) por enlaces Markdown estándar.
+- Reemplacé los wikilinks `[[...]]` por enlaces Markdown estándar con rutas relativas.
+
+Archivos modificados:
+- [[Algebra/Algebra]]
+- [[Algebra/Valor absoluto]]
+- [[Calculo/Funciones/Funciones y Ecuaciones]]
+- [[Conjuntos/Conjuntos]] (ya lo habíamos adaptado antes)
+- [[Estadistica/Combinaciones y permutaciones/Combinación/Combinación]]
+- [[Estadistica/Combinaciones y permutaciones/Permutación/Permutación]]
+- [[Geometria/Geometria analitica]]
+- [[Geometria/Perímetros, Áreas y Volúmenes]]
+- [[Geometria/Trigonometria/Angulos]]
+- [[Geometria/Trigonometria/Funciones trigonométricas]]
+- [[Geometria/Trigonometria/Ley del Seno Y Coseno]]
+
+Verificación: ya no quedan `[[...]]` / `![[...]]` en las notas (solo quedarían, si existieran, dentro de carpetas del sistema como `copilot/` o `.obsidian/`).
 <!-- copilot-message {"tools":["Get-ChildItem -Path . -Recurse -Include *.md | Where-Object { $_.FullName -notmatch '\\\\copilot\\\\' -and $_.FullName -notmatch '\\\\Excalidraw\\\\' } | Select-String -Pattern '!\\[\\[|\\[\\[' | Select-Object -First 60 | ForEach-Object { \"{0}:{1}:{2}\" -f $_.Path.Replace((Get-Location).Path + '\\',''), $_.LineNumber, $_.Line.Trim() } (execute)","python --version (execute)","where.exe py node ruby 2\u003e$null; $LASTEXITCODE (execute)","edit (edit): Algebra/Algebra.md","edit (edit): Algebra/Valor absoluto.md","edit (edit): Calculo/Funciones/Funciones y Ecuaciones.md","edit (edit): Estadistica/Combinaciones y permutaciones/Combinación/Combinación.md","edit (edit): Estadistica/Combinaciones y permutaciones/Permutación/Permutación.md","edit (edit): Geometria/Trigonometria/Angulos.md","edit (edit): Geometria/Trigonometria/Funciones trigonométricas.md","edit (edit): Geometria/Trigonometria/Ley del Seno Y Coseno.md","edit (edit): Geometria/Geometria analitica.md","edit (edit): Geometria/Perímetros, Áreas y Volúmenes.md","Get-ChildItem -Path . -Recurse -Include *.md | Where-Object { $_.FullName -notmatch '\\\\copilot\\\\' -and $_.FullName -notmatch '\\\\.opencode\\\\' -and $_.FullName -notmatch '\\\\.obsidian\\\\' } | Select-String -Pattern '!\\[\\[|\\[\\[[^\\]]+\\]\\]' | Select-Object | ForEach-Object { \"{0}:{1}:{2}\" -f $_.Path.Replace((Get-Location).Path + '\\',''), $_.LineNumber, $_.Line.Trim() } (execute)"]} -->
 [Timestamp: 2026/12/14 18:34:04]

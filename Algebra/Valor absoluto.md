@@ -207,7 +207,7 @@ $$
 
 Como el resultado de $f(x)=|x|$ siempre es no negativo, su gráfica tiene forma de «V».
 
-![[Pasted image 20261208204611.png]]
+![Gráfica del valor absoluto](../Adjuntos/Pasted%20image%2020261208204611.png)
 
 Su fórmula es:
 

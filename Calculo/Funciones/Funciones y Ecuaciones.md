@@ -85,7 +85,7 @@ $$
 b = y - mx
 $$
 
-![[Pasted image 20260903223250.png|293]]
+![Función lineal](../../Adjuntos/Pasted%20image%2020260903223250.png)
 
 ### Funciones cuadráticas o parabólicas
 
@@ -114,7 +114,7 @@ $$
 f(x) = y = 0
 $$
 
-Esto permite encontrar los puntos donde la parábola corta al eje $x$. Para saber si la parábola tiene una, dos o ninguna solución real, se puede resolver mediante la [[formula general]] o cualquier otro [[metodo de despeje]].
+Esto permite encontrar los puntos donde la parábola corta al eje $x$. Para saber si la parábola tiene una, dos o ninguna solución real, se puede resolver mediante la [fórmula general](formula%20general.md) o cualquier otro [método de despeje](metodo%20de%20despeje.md).
 
 Los casos son:
 
@@ -166,7 +166,7 @@ $$
 x_1 \cdot x_2 = \frac{c}{a}
 $$
 
-![[Pasted image 20260903223453.png|176]]
+![Relaciones de Vieta](../../Adjuntos/Pasted%20image%2020260903223453.png)
 
 ### Función cúbica
 
@@ -179,7 +179,7 @@ $$
 - Si $a > 0$: la gráfica crece de izquierda a derecha.
 - Si $a < 0$: la gráfica decrece de izquierda a derecha.
 
-![[Pasted image 20260903223701.png|209]]
+![Función cúbica](../../Adjuntos/Pasted%20image%2020260903223701.png)
 
 ### Función hipérbola
 
@@ -209,7 +209,7 @@ $$
 x = e^{A(x)}
 $$
 
-![[Pasted image 20260903224156.png|336]]
+![Función hipérbola](../../Adjuntos/Pasted%20image%2020260903224156.png)
 
 ## Conclusión
 

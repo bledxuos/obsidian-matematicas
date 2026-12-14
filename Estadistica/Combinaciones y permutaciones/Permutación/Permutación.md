@@ -61,7 +61,7 @@ $$
 
 # Permutación
 
-La permutación [[nos permite ordenar las secuencias dadas]]. Se usa $n$ para el número total de datos a organizar.
+La permutación [nos permite ordenar las secuencias dadas](nos%20permite%20ordenar%20las%20secuencias%20dadas.md). Se usa $n$ para el número total de datos a organizar.
 
 ## Ejemplo
 
@@ -71,9 +71,9 @@ $$
 4! = 4 \cdot 3 \cdot 2 \cdot 1 = 24
 $$
 
-Esto se conoce como *[[permutación lineal]]*, con la forma $n!$. Se usa cuando el número total de datos a organizar es **igual** a la cantidad de lugares disponibles.
+Esto se conoce como *[permutación lineal](permutaci%C3%B3n%20lineal.md)*, con la forma $n!$. Se usa cuando el número total de datos a organizar es **igual** a la cantidad de lugares disponibles.
 
-## [[Permutación con k menor que n]]
+## [Permutación con k menor que n](Permutaci%C3%B3n%20con%20k%20menor%20que%20n.md)
 
 Si hay una diferencia entre los datos, donde $k < n$ (es decir, los *lugares disponibles son menores* que los datos a organizar), se usa la siguiente fórmula:
 
@@ -86,7 +86,7 @@ Donde:
 - $n$ es el número de datos a organizar.
 - $k$ es el número de lugares o formas de organización.
 
-## [[Permutación con repetición]]
+## [Permutación con repetición](Permutaci%C3%B3n%20con%20repetici%C3%B3n.md)
 
 Se usa cuando hay elementos que se repiten dentro del conjunto.
 
@@ -123,7 +123,7 @@ $$
 P^7_{2,1,3,1} = \frac{7 \cdot 6 \cdot 5 \cdot 4 \cdot 3!}{2! \cdot 1! \cdot 3! \cdot 1!} = \frac{7 \cdot 6 \cdot 5 \cdot 4}{2} = \frac{840}{2} = 420
 $$
 
-## [[Permutación circular]]
+## [Permutación circular](Permutaci%C3%B3n%20circular.md)
 
 Se usa cuando los datos se organizan alrededor de un objeto circular.
 

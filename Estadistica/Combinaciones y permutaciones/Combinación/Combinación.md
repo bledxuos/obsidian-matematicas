@@ -56,7 +56,7 @@ Si tienes un plato de comida con $5$ alimentos, pero solo puedes comer $3$ antes
    $$
 4. Rellena la parte inferior de manera ascendente desde $1$ hasta $k$, y la parte superior de manera descendente desde $n$:
 
-![[Pasted image 20261007191025.png|329]]
+![Método de combinación](../../../Adjuntos/Pasted%20image%2020261007191025.png)
 
 5. Opera como una fracción:
 

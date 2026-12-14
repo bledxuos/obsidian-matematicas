@@ -88,8 +88,8 @@ Es como la raíz, pero ahora buscamos al índice, donde:
 Por ejemplo: $\log_3{9}=2$, el resultado es 2 ya que si elevamos 3 al cuadrado, obtendremos 9.
 Al momento de leer los log, los leemos de la siguiente manera: "logaritmo en base z de y es igual a x" o "logaritmo de y"
 ### Condiciones
-z > 0 
-z no puede ser 1
+- z > 0 
+- z no puede ser 1
 ### Propiedades
 1. $\log_z{1}=0$ Sucede que al tener como resultado de la potencia 1, ps la base fue elevada a 0.
 2. $\log_z{z}=1$ Es así ya que estas elevando la base a 1.

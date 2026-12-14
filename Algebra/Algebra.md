@@ -50,7 +50,7 @@ La raíz cuadrada de cuatro es dos, ya que al multiplicar $2\cdot2$ obtenemos 4,
 - Índice: Indica cuantas veces ese numero debe multiplicarse por si mismo para crear el radicando.
 - Signo radical: Es el signo de la raíz y señala la operación.
 - Radicando: Es el numero que se extrae de la raíz.
-- Vinculo: 
+- Vinculo: Este agrupa los 
 
 ---
 # Ecuaciones

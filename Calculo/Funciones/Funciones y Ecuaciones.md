@@ -63,7 +63,9 @@ Donde el valor de x dara 0 como resultado de la función (osea del valor "y"). E
    Nos da un valor negativo, como -2, -3, -5... No tendrá solución dentro de los números reales ($\mathbb {R}$) ya que involucra los números imaginarios ($\mathbb{I}$).
 ### Relaciones de Vieta
 Son formas rápidas que te permiten encontrar las soluciones de una forma mas rapida, la primera formula es: Si quieres saber el resultado de la **suma de sus soluciones** 
+$$
 $$ \frac {-b}{a} $$
+$$
 Si quieres saber el producto de los terminos de la ecuación:
 $$ \frac {c}{a} $$
 

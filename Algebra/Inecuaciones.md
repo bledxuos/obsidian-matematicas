@@ -12,4 +12,5 @@ Prácticamente, en los primeros 2 símbolos, la variable x puede acercarse al va
 Estos tienen también un conjunto solución que puede ser expresado de 3 maneras:
 1. Algebraicamente: Es mostrar literalmente el despeje: $x+3>0$ $\rightarrow$ $x>-3$
 2. Gráficamente: Usas las rectas para mostrar el C.S. De la inecuación: ![[Ej. inecuación-grafica]]
-3. Con intervalos: El C.S. de  $x>-3$ $\rightarrow$ (-3,  +$\infty$)  
+3. Con intervalos: El C.S. de  $x>-3$ $\rightarrow$ (-3,  +$\infty$)
+   Al momento de representar los intervalos se hace de dos maneras según el resultado:

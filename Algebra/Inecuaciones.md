@@ -6,3 +6,6 @@ Estas operaciones desaparecemos el = para introducir los símbolos <, >, $\leq$,
 - $\geq$ Mayor o igual que, por ejemplo: $x \geq b$ y ahora x es mayor o igual que b.
 
 Prácticamente, en los primeros 2 símbolos, la variable x puede acercarse al valor de la variable b, pero NO llegara a tener el mismo valor que b y viceversa. Con los  últimos 2 x puede acercarse o tomar el mismo valor b y puede puede tomar el mismo valor que x.
+
+---
+# Formas de expresarlos

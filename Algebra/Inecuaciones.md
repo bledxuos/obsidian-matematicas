@@ -27,4 +27,4 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 - $x>-9$  
 
 1. Si $a<b$ y $b<c$, entonces $a<c$
-   Por ej
+   Por ejemplo: a =

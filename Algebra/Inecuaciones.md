@@ -1,1 +1,1 @@
-Estas operaciones desaparecemos el = para introducir los símbolos <, >, $\leq$, $\geq$ para establecer desigualdades, precisamente por eso ya no esta el igual, ya qie 
+Estas operaciones desaparecemos el = para introducir los símbolos <, >, $\leq$, $\geq$ para establecer desigualdades, precisamente por eso ya no esta el igual, ya que aca no hay una igualdad.

@@ -5,4 +5,4 @@ Estas operaciones desaparecemos el = para introducir los símbolos <, >, $\leq$,
 - $\leq$ Menor o igual que, por ejemplo $x \leq b$, x es menor o igual que b.
 - $\geq$ Mayor o igual que, por ejemplo: $x \geq b$ y ahora x es mayor o igual que b.
 
-Prácticamente, en los primeros 2 símbolos, la variable x puede acercarse al valor de la variable b, pero NO llegara a tener el mismo valor queb
+Prácticamente, en los primeros 2 símbolos, la variable x puede acercarse al valor de la variable b, pero NO llegara a tener el mismo valor que b y vicercersa.

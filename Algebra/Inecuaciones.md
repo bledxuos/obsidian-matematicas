@@ -11,5 +11,5 @@ Prácticamente, en los primeros 2 símbolos, la variable x puede acercarse al va
 # Formas de expresarlos
 Estos tienen también un conjunto solución que puede ser expresado de 3 maneras:
 1. Forma algebraica
-2. Forma gráfica
+2. Gráficamente
 3. Con intervalos

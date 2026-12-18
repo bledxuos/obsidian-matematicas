@@ -31,4 +31,4 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 2. Si $a<b$, entonces $a+c<b+c$.
    Por ejemplo: a = 3, b = 4 y c = 1: $3+1<5+1$ $\rightarrow$ $4<6$
 3. Si $a<b$ y $c>0$, entonces $ac<bc$.
-   Por ejemplo: a = 3, b = 5 y c = 2: $3<5 $
+   Por ejemplo: a = 3, b = 5 y c = 2: $3<5 ^ $

@@ -1,1 +1,1 @@
-Estas operaciones desaparecemos
+Estas operaciones desaparecemos el = 

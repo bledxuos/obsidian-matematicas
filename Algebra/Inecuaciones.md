@@ -15,4 +15,4 @@ Estos tienen también un conjunto solución que puede ser expresado de 3 maneras
 3. Con intervalos: El C.S. de  $x>-3$ $\rightarrow$ (-3,  +$\infty$)
    - Al momento de representar los intervalos se hace de dos maneras según el resultado:
      1. Usas los () para cuando es menor o mayor que (< y >).
-     2. Usas las []
+     2. Usas las [] para cuando es menor o mayor o i

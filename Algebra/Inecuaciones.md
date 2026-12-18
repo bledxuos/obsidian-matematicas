@@ -4,3 +4,4 @@ Estas operaciones desaparecemos el = para introducir los símbolos <, >, $\leq$,
 - > Mayor que, por ejemplo: $x>b$, ahora x es mayor que b.
 - $\leq$ Menor o igual que, por ejemplo $x \leq b$, x es menor o igual que b.
 - $\geq$ Mayor o igual que, por ejemplo: $x \geq b$ y ahora x es mayor o igual que b.
+Practicamente, en los primeros 2 simbolos, 

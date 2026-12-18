@@ -35,4 +35,4 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 4. Si $a<b$ y $c<0$, entonces $ac>bc$.
    Por ejemplo: a = 3, b = 5 y c = -2: $3<5 \text{ y } -2>0$ so $3(-2)>5(-2)$   
 5. Si $0<a<b$ so $\frac{1}{a}>\frac{1}{b}$.
-   Por ejemplo: a=3 y b= 5:  $0<3<5$, ent$\frac{1}{3}>\frac{1}{5}$ 
+   Por ejemplo: a=3 y b= 5:  $0<3<5$, entonces $\frac{1}{3}>\frac{1}{5}$  

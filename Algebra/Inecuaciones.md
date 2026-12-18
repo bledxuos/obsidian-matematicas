@@ -1,1 +1,1 @@
-Estas operaciones desap
+Estas operaciones desaparecemos

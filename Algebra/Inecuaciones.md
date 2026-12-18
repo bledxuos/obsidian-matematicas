@@ -9,3 +9,4 @@ Prácticamente, en los primeros 2 símbolos, la variable x puede acercarse al va
 
 ---
 # Formas de expresarlos
+Estos tienen tambi

@@ -19,4 +19,4 @@ Estos tienen también un conjunto solución que puede ser expresado de 3 maneras
 
 ---
 # Propiedades
-La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se multiplica o divide la ecuación por un termino negativo, la desigualdad cambia de posición
+La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se multiplica o divide la ecuación por un **termino negativo**, la desigualdad cambia de posición:

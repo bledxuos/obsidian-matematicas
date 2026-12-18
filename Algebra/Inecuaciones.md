@@ -25,3 +25,5 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 - $2x>-18$ 
 - $x> \frac {-18}{2}$ 
 - $x>-9$  
+
+1. 

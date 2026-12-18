@@ -26,4 +26,5 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 - $x> \frac {-18}{2}$ 
 - $x>-9$  
 
-1. Si $a<b$ y $b<c$
+1. Si $a<b$ y $b<c$, entonces $a<c$
+   Por ej

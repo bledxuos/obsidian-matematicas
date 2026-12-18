@@ -1,1 +1,1 @@
-Estas operaciones desaparecemos el = para introducir los símbolos <, >, $\leq$, $\qeg$
+Estas operaciones desaparecemos el = para introducir los símbolos <, >, $\leq$, $\geq$ par

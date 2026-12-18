@@ -28,4 +28,4 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 
 1. Si $a<b$ y $b<c$, entonces $a<c$
    Por ejemplo: a = 4, b = 3 y c = 2: $4<3$ y $3<2$, so $4<2$.
-2. Si $a<b$, entonces $a+c<b9c$
+2. Si $a<b$, entonces $a+c<b+c$.

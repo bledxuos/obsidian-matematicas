@@ -14,4 +14,4 @@ Estos tienen también un conjunto solución que puede ser expresado de 3 maneras
 2. Gráficamente: Usas las rectas para mostrar el C.S. De la inecuación: ![[Ej. inecuación-grafica]]
 3. Con intervalos: El C.S. de  $x>-3$ $\rightarrow$ (-3,  +$\infty$)
    - Al momento de representar los intervalos se hace de dos maneras según el resultado:
-     1. Usas los () 
+     1. Usas los () para cuando es

@@ -30,4 +30,4 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
    Por ejemplo: a = 4, b = 3 y c = 2: $4<3$ y $3<2$, so $4<2$.
 2. Si $a<b$, entonces $a+c<b+c$.
    Por ejemplo: a = 3, b = 4 y c = 1: $3+1<5+1$ $\rightarrow$ $4<6$
-3. Si $a<b$
+3. Si $a<b$ y 0>0

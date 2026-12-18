@@ -23,4 +23,5 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 - $\frac {2x}{-3}<6$  
 - $-3\cdot \frac {2x}{-3}>6(-3)$  
 - $2x>-18$ 
-- $x> \frac {-18}{2}$ $\rightarrow$ $x>-9$  
+- $x> \frac {-18}{2}$ 
+- $x>-9$  

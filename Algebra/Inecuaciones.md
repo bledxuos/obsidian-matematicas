@@ -19,4 +19,4 @@ Estos tienen también un conjunto solución que puede ser expresado de 3 maneras
 
 ---
 # Propiedades
-La mas importante de todas (seg)
+La mas importante de todas (según yo) y si puedes 

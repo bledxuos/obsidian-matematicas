@@ -26,4 +26,4 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 - $x> \frac {-18}{2}$ 
 - $x>-9$  
 
-1. 
+1. Si 

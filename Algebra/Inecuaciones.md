@@ -1,1 +1,1 @@
-Estas operaciones desaparecemos el = 
+Estas operaciones desaparecemos el = para introducir los simbolos 

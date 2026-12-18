@@ -19,4 +19,4 @@ Estos tienen también un conjunto solución que puede ser expresado de 3 maneras
 
 ---
 # Propiedades
-La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se **multiplica o divide** la ecuación por un **termino negativo**, la desigualdad cambia de posición: $\frac {2x}{-3}<6$ $\rightarrow$ $-3\cdot \frac {2x}{-3}>6(-3)$ $\rightarrow$ $2x>-18$ $\rightarrow$ $x> \frac {-18}{2}$ $\rightarrow$ $x>$ 
+La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se **multiplica o divide** la ecuación por un **termino negativo**, la desigualdad cambia de posición: $\frac {2x}{-3}<6$ $\rightarrow$ $-3\cdot \frac {2x}{-3}>6(-3)$ $\rightarrow$ $2x>-18$ $\rightarrow$ $x> \frac {-18}{2}$ $\rightarrow$ $x>-9$  

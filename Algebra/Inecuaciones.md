@@ -1,4 +1,4 @@
 Estas operaciones desaparecemos el = para introducir los símbolos <, >, $\leq$, $\geq$ para establecer desigualdades, precisamente por eso ya no esta el igual, ya que acá no hay una igualdad.
 # Símbolos
 - < Menor que, por ejemplo: $x<b$, donde x es menor que b.
-- 
+- > Mayor que

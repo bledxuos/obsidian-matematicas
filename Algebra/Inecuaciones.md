@@ -33,4 +33,4 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 3. Si $a<b$ y $c>0$, entonces $ac<bc$.
    Por ejemplo: a = 3, b = 5 y c = 2: $3<5 \text{ y } 2>0$ so $3\cdot2<5\cdot2$  
 4. Si $a<b$ y $c<0$, entonces $ac>bc$.
-   Por ejemplo: a = 3, b = 5 y c = -2: $3<5 \text{ y } -2>0$ so $3\cdot2<5\cdot2$ 
+   Por ejemplo: a = 3, b = 5 y c = -2: $3<5 \text{ y } -2>0$ so $3\cdot2<5(-2)$  

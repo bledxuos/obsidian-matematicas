@@ -16,3 +16,6 @@ Estos tienen también un conjunto solución que puede ser expresado de 3 maneras
    - Al momento de representar los intervalos se hace de dos maneras según el resultado:
      1. Usas los () para cuando es menor o mayor que (< y >).
      2. Usas las [] para cuando es menor o mayor e igual que ($\leq$, $\geq$).
+
+---
+# Propiedades

@@ -214,3 +214,5 @@ Son aquellos decimales que tienen una parte no periódica antes del período:
 
 - $8.3\overline{4}$
 - $9.5684\overline{2}$
+
+$$

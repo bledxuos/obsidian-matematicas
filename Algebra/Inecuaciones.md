@@ -40,4 +40,4 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 ---
 # Operación de desigualdades
 El proceso es similar a una igualdad en lo que respecta a los despejes, pero, ya hay unos cambios mas notables:
-1. Al momento de multiplicar o dividir la ecuación por un factor negativo, el símbolo de la desigualdad se cambia por su contraparte, por ejemplo: $-4x+3>$
+1. Al momento de multiplicar o dividir la ecuación por un factor negativo, el símbolo de la desigualdad se cambia por su contraparte, por ejemplo: $-4x+3>16$ Si dividimos la ecuación 

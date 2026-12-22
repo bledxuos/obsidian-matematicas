@@ -39,4 +39,4 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 
 ---
 # Operación de desigualdades
-El 
+El proceso es similar a una igualdad, sin emba

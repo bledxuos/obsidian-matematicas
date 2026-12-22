@@ -114,7 +114,6 @@ La raíz cuadrada de cuatro es dos, ya que $2 \cdot 2 = 4$.
   5. Si sumas o restas raíces, solo puedes hacerlo cuando tienen el mismo índice y el mismo radicando:
      $s\sqrt[x]{y} \pm i\sqrt[x]{y} = (s \pm i)\sqrt[x]{y}$
      Ejemplo de resta: $3\sqrt[x]{y} - 4\sqrt[x]{y} = -1\sqrt[x]{y}$
-
      Ejemplo de suma: $4\sqrt[x]{y} + 5\sqrt[x]{y} = 9\sqrt[x]{y}$
 
 ## Logaritmos

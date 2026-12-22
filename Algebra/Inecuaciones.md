@@ -41,4 +41,4 @@ La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se
 # Operación de desigualdades
 El proceso es similar a una igualdad en lo que respecta a los despejes, pero, ya hay unos cambios mas notables:
 1. Al momento de multiplicar o dividir la ecuación por un factor negativo, el símbolo de la desigualdad se cambia por su contraparte, por ejemplo: $-4x+3>16$ Si dividimos la desigualdad por -4, intercambiamos su signo mayor que, por menor que: $-4x + 3 > 16 \rightarrow x+3< \frac {16}{-4}$.
-2. Cuando se tiene la respuesta, el valor de la desigualdad indica el valor que es mayor o menor que puede tomar la variable, tomando el ejemplo anterior: $-4x + 3 > 16$ $\rightarrow$ $x<\frac {13}{-4}$ x tiene un valor inferior a -3.25, pudiendo ser -3, -2, -1, etc.   
+2. Cuando se tiene la respuesta, y valor de la desigualdad indica el valor que es mayor o menor que puede tomar la variable, tomando el ejemplo anterior: $-4x + 3 > 16$ $\rightarrow$ $x<\frac {13}{-4}$ x tiene un valor inferior a -3.25, pudiendo ser -3, -2, -1, etc.   

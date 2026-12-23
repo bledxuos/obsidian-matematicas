@@ -76,6 +76,6 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 1. Ahora buscamos los intervalos donde la recta se divide, en este caso, se obtienen 3:
      - El primero es con -4, en el cual se pueden tomar cualquier numero desde el -4, quedando como: $(-\infty, -4)$.
      - El segundo es el resultado de la factorización, donde podemos tomar cualquier numero desde el -4 hasta el 2: (-4, 2).
-     - El tercero es evaluando los valores que se pueden tomar desde el 2 en adelante, quedando como  $(2, \infty)$
+     - El tercero es evaluando los valores que se pueden tomar desde el 2 en adelante, quedando como  $(2, \infty)$.
      ![[Intervalo ejemplo inecuación cuadratica]]
-1. 
+2. Ahora, teniendo ya fac

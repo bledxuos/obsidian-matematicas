@@ -73,3 +73,4 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 3. Ahora revisamos los puntos donde se anulan cada factor:
    4. x+4 = 0 $\rightarrow$ x = -4
    5. x-2 = 0 $\rightarrow$ x = 2
+6. 

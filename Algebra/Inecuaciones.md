@@ -59,4 +59,4 @@ $$
 x< \frac  {-1}{3} =0. \overline {3}
 $$
 
-Como vemos, el valor de x es menor que 0.3 periódico (numero racional), para lo cual x puede tomar el valor de 0, -1, -2
+Como vemos, el valor de x es menor que 0.3 periódico (numero racional), para lo cual x puede tomar el valor de 0, -1, -2, -3 hasta le infinito negativo,

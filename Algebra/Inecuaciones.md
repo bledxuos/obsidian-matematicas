@@ -86,4 +86,4 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 | (x-2)     | -               | -       | +             |
 | Resultado | +               | -       | +             |
 - Explicación de la tabla: 
-  - Signos: E 
+  - Signos: Esos signos salen despues de tomar un valor cualquiera de la  

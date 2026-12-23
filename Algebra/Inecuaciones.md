@@ -47,4 +47,4 @@ El proceso es similar a una igualdad en lo que respecta a los despejes, pero, ya
 Estas tienen solamente potencias de 1:
 
 $$
-3x + 
+3x + 5 < 

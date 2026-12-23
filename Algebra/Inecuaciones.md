@@ -63,4 +63,4 @@ Como vemos, el valor de x es menor que 0.3 periódico (numero racional), para lo
 
 ## Cuadraticas
 
-Estas tienen potencias cuadradas
+Estas tienen potencias cuadradas y al 1, para resolverlas se necesita saber 

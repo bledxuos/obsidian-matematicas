@@ -71,4 +71,5 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 1. Factorizamos con el método de Ruffini, teniendo: (x+4)(x-2)
 2. Sustituimos la factorización con la ecuación: (x+4)(x-2) $\geq$ 0
 3. Ahora revisamos los puntos donde se anulan cada factor:
-   4. x+4: x= 
+   4. x+4: x= -4
+   5. 

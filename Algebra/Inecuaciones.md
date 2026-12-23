@@ -108,6 +108,6 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 Dentro de estas desigualdades se tiene una condición: Al momento de tener que dividir o multiplicar la desigualdad con con un numero negativo, no se hará, ya que de hacerlo el valor de la desigualdad se invierte y por consecuente su resultado también. 
 En vez de multiplicar o dividir la desigualdad con un factor negativo, lo que se hace es reducir los diferentes factores a su mínima expresión para después usar el método del cementerio:
 
-Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+2}>0$
+Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+5}>0$
 - Reducimos factores que podamos: $16x^2 + 4$ = (4x+2)(4x+2)
 

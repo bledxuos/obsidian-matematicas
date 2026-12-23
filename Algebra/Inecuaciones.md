@@ -1,5 +1,6 @@
 Estas operaciones desaparecemos el = para introducir los símbolos <, >, $\leq$, $\geq$ para establecer desigualdades, precisamente por eso ya no esta el igual, ya que acá no hay una igualdad.
 # Símbolos
+
 - < Menor que, por ejemplo: $x<b$, donde x es menor que b.
 - > Mayor que, por ejemplo: $x>b$, ahora x es mayor que b.
 - $\leq$ Menor o igual que, por ejemplo $x \leq b$, x es menor o igual que b.
@@ -9,6 +10,7 @@ Prácticamente, en los primeros 2 símbolos, la variable x puede acercarse al va
 
 ---
 # Formas de expresarlos
+
 Estos tienen también un conjunto solución que puede ser expresado de 3 maneras:
 1. Algebraicamente: Es mostrar literalmente el despeje: $x+3>0$ $\rightarrow$ $x>-3$
 2. Gráficamente: Usas las rectas para mostrar el C.S. De la inecuación: ![[Ej. inecuación-grafica]]
@@ -19,6 +21,7 @@ Estos tienen también un conjunto solución que puede ser expresado de 3 maneras
 
 ---
 # Propiedades
+
 La mas importante de todas (según yo) y si puedes tatúatela a fuego: Cuando se **multiplica o divide** la ecuación por un **termino negativo**, la desigualdad cambia de posición: 
 - $\frac {2x}{-3}<6$  
 - $-3\cdot \frac {2x}{-3}>6(-3)$  

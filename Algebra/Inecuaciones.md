@@ -49,4 +49,4 @@ Estas tienen solamente potencias de 1:
 $$
 3x + 5 < 4
 $$
-So
+Solo se debe despejar la variable 

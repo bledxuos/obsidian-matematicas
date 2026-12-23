@@ -110,3 +110,4 @@ En vez de multiplicar o dividir la desigualdad con un factor negativo, lo que se
 
 Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+2}>0$
 
+

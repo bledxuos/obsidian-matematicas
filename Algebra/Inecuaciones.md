@@ -73,4 +73,4 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 3. Ahora revisamos los puntos donde se anulan cada factor:
    - x+4 = 0 $\rightarrow$ x = -4
    - x-2 = 0 $\rightarrow$ x = 2
-1. Como vemos, los puntos criticos de x dividen la recta en 3 intervalos:  
+1. Como vemos, los puntos críticos de x dividen la recta en 3 intervalos:  

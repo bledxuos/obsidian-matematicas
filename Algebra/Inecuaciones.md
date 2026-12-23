@@ -51,10 +51,4 @@ $$
 $$
 Solo se debe despejar la variable y evaluar la ecuación en caso de querer confirmar:
 
-
-
-
-
-
-
-
+$$

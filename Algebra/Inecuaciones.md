@@ -78,4 +78,5 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
      - El segundo es el resultado de la factorización, donde podemos tomar cualquier numero desde el -4 hasta el 2: (-4, 2).
      - El tercero es evaluando los valores que se pueden tomar desde el 2 en adelante, quedando como  $(2, \infty)$.
      ![[Intervalo ejemplo inecuación cuadratica]]
-2. Ahora, teniendo ya factorizada la inecuación y sus intervalos, hacemos una tabla donde tomamos un valor del intervalo y lo comprobamos con la factorizaci
+2. Ahora, teniendo ya factorizada la inecuación y sus intervalos, hacemos una tabla donde tomamos un valor del intervalo y lo comprobamos con la factorización:
+   

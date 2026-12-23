@@ -87,4 +87,4 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 | Resultado | +               | -       | +             |
 - Explicación de la tabla: 
   - Signos: Esos signos salen después de tomar un valor cualquiera de los intervalos obtenidos y haberlo sustituido con x: Para el intervalo del medio (-4. 2) se toma por ejemplo 1, que al cambiarlo por x en ambas raíces dará como resultado los signos de la tabla:
-    
+    - x

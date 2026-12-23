@@ -82,6 +82,6 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 
 | Intervalo | $(-\infty, -4)$. | (-4, 2). | $(2, \infty)$. |
 | --------- | ---------------- | -------- | -------------- |
-| (x+4)     | -                | +        |                |
+| (x+4)     | -                | +        | +              |
 | (x-2)     |                  |          |                |
 | Resultado |                  |          |                |

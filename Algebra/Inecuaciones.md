@@ -85,3 +85,4 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 | (x+4)     | -               | +       | +             |
 | (x-2)     | -               | -       | +             |
 | Resultado | +               | -       | +             |
+- Explicaci

@@ -67,4 +67,4 @@ Estas tienen potencias cuadradas y al 1, para resolver las se pueden tomar difer
 - El método de Ruffini. 
 - Factorización.
 
-Evaluemos la siguiente inecuación: $3x^2 + 2x  + 5$ $\qeg$ 
+Evaluemos la siguiente inecuación: $3x^2 + 2x  + 5$ $\geq$ 0

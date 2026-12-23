@@ -69,4 +69,4 @@ Estas tienen potencias cuadradas y al 1, para resolver las se pueden tomar difer
 
 Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 1. Factorizamos con el método de Ruffini, teniendo: (x+4)(x-2)
-2. Sustituimos 
+2. Sustituimos la factorización con la ecuación: 

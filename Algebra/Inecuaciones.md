@@ -113,5 +113,5 @@ Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+5}>0$
 - Ahora como tenemos los factores reducidos, lo que hacemos es calcular sus raíces:
   - 4x+2 = 0 $\rightarrow$ $x = \frac {-1}{2}$
   - x+5 = 0 $\rightarrow$ $x=-5$ 
-- 
+- Teniendo estas raíces,
 

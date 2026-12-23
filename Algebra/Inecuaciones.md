@@ -63,7 +63,7 @@ Como vemos, el valor de x es menor que 0.3 periódico (numero racional), para lo
 
 ## Cuadraticas
 
-Estas tienen potencias cuadradas y al 1, para resolver las se pueden tomar diferentes caminos, lo ideal es que la ecuación tenga todos los factores en un solo lado, dejándola "igualadada" a 0. Para usar el método del cementerio, puedes usar: 
+Estas tienen potencias cuadradas y al 1, para resolver las se pueden tomar diferentes caminos, lo ideal es que la ecuación tenga todos los factores en un solo lado, dejándola "igualada" a 0. Para usar el método del cementerio, puedes usar: 
 - El método de Ruffini. 
 - Factorización.
 

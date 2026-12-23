@@ -53,3 +53,5 @@ Solo se debe despejar la variable y evaluar la ecuación en caso de querer confi
 
 $$
 3x < -1
+$$
+

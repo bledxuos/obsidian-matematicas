@@ -68,4 +68,4 @@ Estas tienen potencias cuadradas y al 1, para resolver las se pueden tomar difer
 - Factorización.
 
 Evaluemos la siguiente inecuación: $3x^2 + 2x  + 5$ $\geq$ 0
-1. Factorizamos la ecuación buscando 2 numeros que su multiplica
+1. Factorizamos la ecuación buscando 2 numeros que su multiplicación nos de 5 y su suma nos de 2

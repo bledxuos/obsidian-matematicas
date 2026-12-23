@@ -49,4 +49,4 @@ Estas tienen solamente potencias de 1:
 $$
 3x + 5 < 4
 $$
-Solo se debe despejar la variable y evaluar la ecuacion en caso de querer confirmar:
+Solo se debe despejar la variable y evaluar la ecuación en caso de querer confirmar:

@@ -109,5 +109,5 @@ Dentro de estas desigualdades se tiene una condición: Al momento de tener que d
 En vez de multiplicar o dividir la desigualdad con un factor negativo, lo que se hace es reducir los diferentes factores a su mínima expresión para después usar el método del cementerio:
 
 Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+2}>0$
-- Reducimos factores que podamos: 16x^2 + 4
+- Reducimos factores que podamos: $16x^2 + 4$ = 
 

@@ -80,12 +80,12 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
      ![[Intervalo ejemplo inecuación cuadratica]]
 2. Ahora, teniendo ya factorizada la inecuación y sus intervalos, hacemos una tabla donde tomamos un valor del intervalo y lo comprobamos con la factorización para revisar su signo resultante:
 
-| Intervalo | $(-\infty, -4)$ | (-4, 2) | $(2, \infty)$ |
-| --------- | --------------- | ------- | ------------- |
-| (x+4)     | -               | +       | +             |
-| (x-2)     | -               | -       | +             |
-| Resultado | +               | -       | +             |
-- Explicación de la tabla: 
+3. | Intervalo | $(-\infty, -4)$ | (-4, 2) | $(2, \infty)$ |
+4. | --------- | --------------- | ------- | ------------- |
+5. | (x+4)     | -               | +       | +             |
+6. | (x-2)     | -               | -       | +             |
+7. | Resultado | +               | -       | +             |
+8. Explicación de la tabla: 
   - ¿Por qué esos valores?: Los 3 primeros intervalos son los que se obtuvieron al momento de evaluar el intervalo de (-4, 2) en la recta real (paso 4) y se ponen en la tabla para saber en donde la inecuación se cumple. 
     Los otros 2 valores de la columna izquierda: (x+4) y (x-2) son la factorización de la desigualdad inicial que tomamos también para revisar donde se cumple dicha desigualdad.
   - Signos: Esos signos salen después de tomar un valor cualquiera de los intervalos obtenidos y haberlo sustituido con x: Para el intervalo del medio (-4. 2) se toma por ejemplo 1, que al cambiarlo por x en ambas raíces dará como resultado los signos de la tabla:

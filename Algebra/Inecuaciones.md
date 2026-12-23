@@ -92,4 +92,4 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
     - x + 4: Donde x es igual a 1, queda como 1 + 5 = 6. Ahora despreciamos el numero y tomamos su signo, que es positivo.
     - x - 2: Donde x es igual a 1, queda como 1 - 2 = -1. Mismo proceso, despreciamos el numero tomamos el signo, quedando -.
   - Resultado: Este se obtiene después de aplicar la ley de signos de manera vertical en cada columna donde están los signos, por eso al final se tiene: +, - y  +. Como pro tip, en la columna final, el signo resultante siempre será +.
-6. El 
+6. El intervalo solución es 

@@ -114,5 +114,5 @@ Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+5}>0$
   - 4x+2 = 0 $\rightarrow$ $x = \frac {-1}{2}$
   - x+5 = 0 $\rightarrow$ $x=-5$ 
 - Teniendo estas raíces, dividimos la recta en los puntos que da la raíz:
-  !
+  ![]
 

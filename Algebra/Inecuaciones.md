@@ -65,5 +65,5 @@ Como vemos, el valor de x es menor que 0.3 periódico (numero racional), para lo
 
 Estas tienen potencias cuadradas y al 1, para resolver las se pueden tomar diferentes caminos, como el método del cementerio, para poder hacerlo puedes usar: 
 - El método de Ruffini. 
-- Factorizar.
+- Factorización.
 

@@ -80,6 +80,7 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
      ![[Intervalo ejemplo inecuación cuadratica]]
 2. Ahora, teniendo ya factorizada la inecuación y sus intervalos, hacemos una tabla donde tomamos un valor del intervalo y lo comprobamos con la factorización:
    
+
 |     |     |
 | --- | --- |
 |     |     |

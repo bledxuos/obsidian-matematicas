@@ -105,5 +105,6 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
 
 ## racionales
 
-Dentro de estas desigualdades se tiene una condición: Al momento de tener que dividir o multiplicar la desigualdad con con un numero negativo, no se hara, ya que de hacerlo el valor de la desigualdad se invierte y por consecuente su resultado también 
+Dentro de estas desigualdades se tiene una condición: Al momento de tener que dividir o multiplicar la desigualdad con con un numero negativo, no se hará, ya que de hacerlo el valor de la desigualdad se invierte y por consecuente su resultado también. 
+
 

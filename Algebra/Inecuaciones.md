@@ -62,3 +62,5 @@ $$
 Como vemos, el valor de x es menor que 0.3 periódico (numero racional), para lo cual x puede tomar el valor de 0, -1, -2, -3 hasta le infinito negativo, tal que así: C.S = $(-\infty, 0.2 )$.
 
 ## Cuadraticas
+
+Estas tienen potenias 

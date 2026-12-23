@@ -97,3 +97,4 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
    Se toman los intervalos con infinito pero no el del medio ya que la desigualdad pide ser mayor a 0, por eso el intervalo (-4, 2) no se toma y se representa con el símbolo "u" de unión, si la desigualdad pidiera que el resultado fuese menor a 0, si se tomaría.   
 
 ## racionales
+

@@ -44,4 +44,4 @@ El proceso es similar a una igualdad en lo que respecta a los despejes, pero, ya
 2. Cuando se tiene la respuesta, y la desigualdad indica el valor que es mayor o menor que puede tomar la variable, tomando el ejemplo anterior: $-4x + 3 > 16$ $\rightarrow$ $x<\frac {13}{-4}$ x tiene un valor inferior a -3.25, pudiendo ser -3, -2, -1, etc. Pero si fuese mayor o igual que o menor o igual que, ahí si podría tomar el valor de -3.25.
 
 ## Lineales
-Estas tienen solametn
+Estas tienen solamente potencias de 1

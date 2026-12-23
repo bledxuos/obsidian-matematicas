@@ -59,4 +59,4 @@ $$
 x< \frac  {-1}{3} =0. \overline {3}
 $$
 
-Como vemos, el valor de x es menor que 
+Como vemos, el valor de x es menor que 0.3 periódico (numero racional)

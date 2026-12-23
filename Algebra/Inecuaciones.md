@@ -74,6 +74,6 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
    - x+4 = 0 $\rightarrow$ x = -4
    - x-2 = 0 $\rightarrow$ x = 2
 1. Ahora buscamos los intervalos donde la recta se divide, en este caso, se obtienen 3:
-     - El primero es con -4 que
+     - El primero es con -4, en el cual se pueden
      ![[Intervalo ejemplo inecuación cuadratica]]
 1. 

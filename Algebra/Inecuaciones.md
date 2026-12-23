@@ -74,3 +74,4 @@ Evaluemos la siguiente inecuación: $x^2 + 2x  -8$ $\geq$ 0
    - x+4 = 0 $\rightarrow$ x = -4
    - x-2 = 0 $\rightarrow$ x = 2
 1. Como vemos, los puntos críticos de x dividen la recta en 3 intervalos:  ![[Intervalo ejemplo inecuación cuadratica]]
+2. 

@@ -123,4 +123,5 @@ Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+5}>0$
 | x+5       | -                | +              |
 | Resultado | -                | +              |
 - Explicación de la tabla:
-  - Como vemos, paso algo similar a la tabla anterior, la columna final dio 
+  - Como vemos, paso algo similar a la tabla anterior, la columna final dio siempre un resultado positivo.
+  - 

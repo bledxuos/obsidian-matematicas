@@ -125,4 +125,5 @@ Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+5}>0$
 - Explicación de la tabla:
   - Como vemos, paso algo similar a la tabla anterior, la columna final dio siempre un resultado positivo.
   - A pesar de que sabemos que $16x^2+4$ es siempre positivo, lo que hacemos es simplemente poner un signo positivo en la tabla, mientras que con x+5 ya se prueba el valor con -6 y 0 respectivamente en los intervalos $(-\infty, - 5)$ y $(-5, \infty)$.
-  - Ahora, como la expresión pide estrictamente que sea mayor a 0, el intervalo que tomamos es $(-5, \infty)$ 
+  - Ahora, como la expresión pide estrictamente que sea mayor a 0, el intervalo que tomamos es $(-5, \infty)$.
+- Sol

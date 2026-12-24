@@ -111,7 +111,7 @@ En vez de multiplicar o dividir la desigualdad con un factor negativo, lo que se
 Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+5}>0$
 - Reducimos factores que podamos: $16x^2 + 4$ = $4(4x^2+1)$
 - Ahora como tenemos los factores reducidos, lo que hacemos es calcular sus raíces:
-  - $4x^2+1$ = 0 $\rightarrow$  $x = \frac {1 \mathbb{i}}{2}$  
+  - $4x^2+1$ = 0 $\rightarrow$  $x = \frac {1 \mathbb{i}}{2}$. Como vemos, no tiene una   
   - x+5 = 0 $\rightarrow$ $x=-5$ 
 - Teniendo estas raíces, dividimos la recta en los puntos que da la raíz:
   ![]

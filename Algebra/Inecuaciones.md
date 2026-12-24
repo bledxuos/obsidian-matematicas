@@ -116,3 +116,7 @@ Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+5}>0$
   - x+5 = 0 $\rightarrow$ $x=-5$ 
 - Teniendo en cuenta que solamente x+5 tiene puntos críticos, será este quien nos defina los intervalos de la inecuación racional:
   ![[Ejemplo inecuación racional]]
+
+|     |     |
+| --- | --- |
+|     |     |

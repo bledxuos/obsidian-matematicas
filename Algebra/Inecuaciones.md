@@ -113,7 +113,7 @@ Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+5}>0$
 - Ahora como tenemos los factores reducidos, lo que hacemos es calcular sus raíces:
   - $4x^2+1$ = 0 $\rightarrow$  $x = \frac {1 \mathbb{i}}{2}$. Como vemos, no tiene una raíz real, para lo cual podemos evaluar la ecuación de otra manera:
     - Como sabemos, cualquier numero real elevado al cuadrado que sustituya a x, siempre dará positivo, quedaría así: $x^2 \geq 0$ y si multiplicas la ecuación por 16, seguiría quedando positivo:  $16x^2 \geq 0$ y ahora, si le sumas 4 a ambos lados, seguiría quedando positivo $16x^2 +4 \geq 4 > 0$, que por aparte, $4>0$, haciendo que la ecuación siga siendo positiva en todo caso. Prácticamente lo que se hizo fue de desarmarla y ir revisando factor a factor si seguía siendo igual o no. 
-    - Si el +4 hubiera sido -4, ahí si habría dado sus puntos 
+    - Si el +4 hubiera sido -4, ahí si habría dado sus puntos críticos y por 
   - x+5 = 0 $\rightarrow$ $x=-5$ 
 - Teniendo en cuenta que solamente x+5 tiene puntos críticos, será este quien nos defina los intervalos de la inecuación racional:
   ![[Ejemplo inecuación racional]]

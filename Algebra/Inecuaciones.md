@@ -119,4 +119,4 @@ Evaluemos la siguiente expresión: $\frac {16x^2+4}{x+5}>0$
 
 | Intervalo | $(-\infty, - 5)$ | $(-5, \infty)$ |
 | --------- | ---------------- | -------------- |
-| $16$      |                  |                |
+| $16x^2+4$ | +                | +              |
